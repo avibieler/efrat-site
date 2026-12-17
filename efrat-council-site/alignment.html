@@ -152,12 +152,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   `;
   tbl.appendChild(headRow);
 
-  const meetingShort = { mar31: '31.3.24', apr15: '15.4.24', jun3: '3.6.24', jun25app: '25.6·א', jun25arn: '25.6·ב', jun25bud: '25.6·ג', jun30: '30.6.24', jul9: '9.7.24', oct8: '8.10.24', nov5: '5.11.24', dec3: '3.12.24', dec23: '23.12.24', jan7: '7.1.25', feb4: '4.2', apr8: '8.4', may6: '6.5', jun10: '10.6', jul22: '22.7', sep9: '9.9', sep30: '30.9', nov4: '4.11', dec2: '2.12', jan6: '6.1', feb3: '3.2' };
-  votes.forEach(v => {
+  // Dates are derived from the meeting records, so newly added meetings need no map upkeep.
+  const meetingById = {}, meetingOrder = {};
+  COUNCIL_DATA.meetings.forEach((m, i) => { meetingById[m.id] = m; meetingOrder[m.id] = i; });
+  const sharedDate = {};
+  COUNCIL_DATA.meetings.forEach(m => { sharedDate[m.date] = (sharedDate[m.date] || 0) + 1; });
+
+  // Some dates carry more than one sitting (e.g. three extraordinary meetings on 25 Jun 2024).
+  // Tag those rows with the distinguishing part of the meeting title.
+  function meetingTag(m, lang) {
+    if (!m || sharedDate[m.date] < 2) return '';
+    const t = (lang === 'he' ? m.title.he : m.title.en) || '';
+    const parts = t.split(/\s[—–-]\s/);   // only a spaced dash splits, so "property-tax" stays intact
+    const tail = parts.length > 1 ? parts.slice(1).join(' - ').trim() : '';
+    return tail || (lang === 'he' ? 'מן המניין' : 'regular');
+  }
+
+  // Newest meeting first; votes within a meeting keep their protocol order.
+  const sortedVotes = votes.map((v, i) => ({ v, i })).sort((a, b) => {
+    const ma = meetingById[a.v.meeting], mb = meetingById[b.v.meeting];
+    const da = ma ? ma.date : '', db = mb ? mb.date : '';
+    if (da !== db) return db.localeCompare(da);
+    const oa = meetingOrder[a.v.meeting], ob = meetingOrder[b.v.meeting];
+    if (oa !== ob) return oa - ob;
+    return a.i - b.i;
+  }).map(x => x.v);
+
+  sortedVotes.forEach(v => {
+    const mtg = meetingById[v.meeting];
+    const iso = mtg ? mtg.date : '';
+    const tagHe = meetingTag(mtg, 'he'), tagEn = meetingTag(mtg, 'en');
     const tr = document.createElement('tr');
     tr.innerHTML = `
       <td class="title">
-        <div style="font-size:0.7rem;color:var(--muted);">${meetingShort[v.meeting]}</div>
+        <div style="font-size:0.7rem;color:var(--muted);">
+          <span class="inline-toggle-lang"><span data-lang="he"><span style="white-space:nowrap;">${EfratSite.fmtDateFull(iso, 'he')}</span>${tagHe ? ' · ' + tagHe : ''}</span><span data-lang="en"><span style="white-space:nowrap;">${EfratSite.fmtDateFull(iso, 'en')}</span>${tagEn ? ' · ' + tagEn : ''}</span></span>
+        </div>
         <span class="inline-toggle-lang"><span data-lang="he">${v.title.he}</span><span data-lang="en">${v.title.en}</span></span>
       </td>
       ${members.map(m => {

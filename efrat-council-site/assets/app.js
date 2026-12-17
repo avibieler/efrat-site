@@ -34,6 +34,17 @@
   // Expose helpers globally
   window.EfratSite = {
     fmtDate(iso) { if (!iso) return ''; var p = String(iso).split('-'); return p.length === 3 ? p[2] + '-' + p[1] + '-' + p[0].slice(2) : iso; },
+    // Unambiguous full date: "6-Oct-2026" / "6 באוק׳ 2026" — avoids the dd/mm vs mm/dd ambiguity
+    fmtDateFull(iso, lang) {
+      if (!iso) return '';
+      var p = String(iso).split('-');
+      if (p.length !== 3) return iso;
+      var mi = parseInt(p[1], 10) - 1, d = parseInt(p[2], 10);
+      if (!(mi >= 0 && mi < 12) || !d) return iso;
+      var EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      var HE = ['ינו׳','פבר׳','מרץ','אפר׳','מאי','יוני','יולי','אוג׳','ספט׳','אוק׳','נוב׳','דצמ׳'];
+      return lang === 'he' ? d + ' ב' + HE[mi] + ' ' + p[0] : d + '-' + EN[mi] + '-' + p[0];
+    },
     initials(name) {
       return name.split(/\s+/).map(n => n[0]).slice(0, 2).join('').toUpperCase();
     },
