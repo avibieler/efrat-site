@@ -5,9 +5,9 @@
 const COUNCIL_DATA = {
   metadata: {
     council: { he: "מועצה מקומית אפרת", en: "Efrat Local Council" },
-    meetings_analyzed: 35,
+    meetings_analyzed: 36,
     date_range: { from: "2024-03-31", to: "2026-11-03" },
-    last_updated: "2026-06-14",
+    last_updated: "2026-12-17",
     source: "Official meeting protocols (Hebrew)",
   },
 
@@ -18,8 +18,8 @@ const COUNCIL_DATA = {
       he: "דובי שפלר",
       en: "Dovi Shefler",
       role: { he: "ראש המועצה", en: "Mayor / Head of Council" },
-      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: false, nov4: true, dec2: true, jan6: true, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: true, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true },
-      speaker_turns: { dec3: 130, dec23: 85, jan7: 214, feb4: 216, apr8: 113, may6: 86, jun10: 193, jul22: 67, sep9: 94, sep30: 0, nov4: 107, dec2: 205, jan6: 60, feb3: 106, jun30: 72, jul9: 139, oct8: 292, nov5: 295, jun3: 47, jun25app: 38, jun25arn: 48, jun25bud: 51, mar31: 12, apr15: 81, sep26: 6, jan6b: 89, apr14: 34, may12: 78, jun9: 45, mar10: 110, mar4: 208, sep3: 147, may7: 117, jul7: 135, nov3: 74 },
+      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: false, nov4: true, dec2: true, jan6: true, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: true, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true , oct6: true },
+      speaker_turns: { dec3: 130, dec23: 85, jan7: 214, feb4: 216, apr8: 113, may6: 86, jun10: 193, jul22: 67, sep9: 94, sep30: 0, nov4: 107, dec2: 205, jan6: 60, feb3: 106, jun30: 72, jul9: 139, oct8: 292, nov5: 295, jun3: 47, jun25app: 38, jun25arn: 48, jun25bud: 51, mar31: 12, apr15: 81, sep26: 6, jan6b: 89, apr14: 34, may12: 78, jun9: 45, mar10: 110, mar4: 208, sep3: 147, may7: 117, jul7: 135, nov3: 74 , oct6: 126 },
       vote_alignment_with_mayor: 1.0,
       note: { he: "ראש המועצה; השתתף בכל הישיבות.", en: "Mayor; attended every meeting." }
     },
@@ -29,8 +29,8 @@ const COUNCIL_DATA = {
       he: "צורי דותן",
       en: "Tzuri Dotan",
       role: { he: "סגן ומ\"מ ראש המועצה", en: "Deputy Mayor" },
-      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: false, may6: true, jun10: true, jul22: false, sep9: true, sep30: true, nov4: true, dec2: true, jan6: false, feb3: false, jun30: true, jul9: true, oct8: false, nov5: false, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: false, apr14: true, may12: true, jun9: false, mar10: true, mar4: false, sep3: true, may7: false, jul7: true, nov3: true },
-      speaker_turns: { dec3: 72, dec23: 31, jan7: 142, feb4: 20, apr8: 0, may6: 50, jun10: 63, jul22: 0, sep9: 56, sep30: 129, nov4: 32, dec2: 16, jan6: 0, feb3: 0, jun30: 29, jul9: 98, oct8: 0, nov5: 0, jun3: 22, jun25app: 5, jun25arn: 10, jun25bud: 27, mar31: 2, apr15: 19, sep26: 4, jan6b: 0, apr14: 1, may12: 13, jun9: 0, mar10: 22, mar4: 0, sep3: 29, may7: 0, jul7: 102, nov3: 0 },
+      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: false, may6: true, jun10: true, jul22: false, sep9: true, sep30: true, nov4: true, dec2: true, jan6: false, feb3: false, jun30: true, jul9: true, oct8: false, nov5: false, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: false, apr14: true, may12: true, jun9: false, mar10: true, mar4: false, sep3: true, may7: false, jul7: true, nov3: true , oct6: true },
+      speaker_turns: { dec3: 72, dec23: 31, jan7: 142, feb4: 20, apr8: 0, may6: 50, jun10: 63, jul22: 0, sep9: 56, sep30: 129, nov4: 32, dec2: 16, jan6: 0, feb3: 0, jun30: 29, jul9: 98, oct8: 0, nov5: 0, jun3: 22, jun25app: 5, jun25arn: 10, jun25bud: 27, mar31: 2, apr15: 19, sep26: 4, jan6b: 0, apr14: 1, may12: 13, jun9: 0, mar10: 22, mar4: 0, sep3: 29, may7: 0, jul7: 102, nov3: 0 , oct6: 18 },
       vote_alignment_with_mayor: 0.5,
       note: { he: "סגן ראש המועצה. ניהל את ישיבת ספטמבר 30 (ראש המועצה נעדר) ועמד בראש הצבעת עדכון תקציב 2025 שבה הוא וחנני התייצבו בעד הקיצוץ. נעדר מישיבת התקציב ומישיבת פברואר. בדצמבר הצביע נגד עמדת ראש המועצה בהמלצת ועדת הביקורת.", en: "Deputy Mayor. Chaired the Sep 30 meeting (mayor absent) and led the 2025 budget-update vote in which he and Hanani voted for the cuts. Missed the budget meeting and the Feb 3 meeting. In Dec voted against the mayor's position on the audit-committee tax-offset recommendation." }
     },
@@ -40,8 +40,8 @@ const COUNCIL_DATA = {
       he: "חנני פייגין",
       en: "Hanani Feigin",
       role: { he: "חבר מועצה", en: "Council Member" },
-      attendance: { dec3: true, dec23: true, jan7: false, feb4: true, apr8: false, may6: true, jun10: true, jul22: true, sep9: true, sep30: true, nov4: true, dec2: true, jan6: false, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: true, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true },
-      speaker_turns: { dec3: 73, dec23: 52, jan7: 0, feb4: 169, apr8: 0, may6: 93, jun10: 81, jul22: 44, sep9: 55, sep30: 51, nov4: 58, dec2: 105, jan6: 0, feb3: 90, jun30: 11, jul9: 44, oct8: 171, nov5: 33, jun3: 28, jun25app: 1, jun25arn: 10, jun25bud: 28, mar31: 0, apr15: 0, sep26: 4, jan6b: 71, apr14: 10, may12: 39, jun9: 34, mar10: 59, mar4: 95, sep3: 63, may7: 0, jul7: 47, nov3: 17 },
+      attendance: { dec3: true, dec23: true, jan7: false, feb4: true, apr8: false, may6: true, jun10: true, jul22: true, sep9: true, sep30: true, nov4: true, dec2: true, jan6: false, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: true, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true , oct6: true },
+      speaker_turns: { dec3: 73, dec23: 52, jan7: 0, feb4: 169, apr8: 0, may6: 93, jun10: 81, jul22: 44, sep9: 55, sep30: 51, nov4: 58, dec2: 105, jan6: 0, feb3: 90, jun30: 11, jul9: 44, oct8: 171, nov5: 33, jun3: 28, jun25app: 1, jun25arn: 10, jun25bud: 28, mar31: 0, apr15: 0, sep26: 4, jan6b: 71, apr14: 10, may12: 39, jun9: 34, mar10: 59, mar4: 95, sep3: 63, may7: 0, jul7: 47, nov3: 17 , oct6: 70 },
       vote_alignment_with_mayor: 1.0,
       note: { he: "חבר מועצה בקואליציה. הצביע באופן עקבי עם ראש המועצה בנושא ההמלצה למניעת קיזוזי חובות. נמנע באישור פרוטוקול ישיבת התקציב משום שלא נכח בה (היה במילואים).", en: "Coalition member. Voted with the mayor on the disputed audit recommendation. Abstained on the Jan 6 budget protocol approval because he attended that meeting late (was on reserve duty)." }
     },
@@ -51,8 +51,8 @@ const COUNCIL_DATA = {
       he: "אבי חדידה",
       en: "Avi Hadida",
       role: { he: "חבר מועצה", en: "Council Member" },
-      attendance: { dec3: false, dec23: true, jan7: false, feb4: true, apr8: false, may6: true, jun10: false, jul22: false, sep9: true, sep30: true, nov4: true, dec2: true, jan6: true, feb3: false, jun30: true, jul9: true, oct8: false, nov5: true, jun3: false, jun25app: false, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: false, may12: false, jun9: false, mar10: false, mar4: true, sep3: true, may7: true, jul7: true, nov3: false },
-      speaker_turns: { dec3: 0, dec23: 42, jan7: 0, feb4: 57, apr8: 0, may6: 13, jun10: 0, jul22: 0, sep9: 22, sep30: 74, nov4: 50, dec2: 155, jan6: 45, feb3: 0, jun30: 52, jul9: 48, oct8: 0, nov5: 256, jun3: 0, jun25app: 0, jun25arn: 6, jun25bud: 17, mar31: 0, apr15: 67, sep26: 5, jan6b: 47, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 93, sep3: 48, may7: 73, jul7: 59, nov3: 0 },
+      attendance: { dec3: false, dec23: true, jan7: false, feb4: true, apr8: false, may6: true, jun10: false, jul22: false, sep9: true, sep30: true, nov4: true, dec2: true, jan6: true, feb3: false, jun30: true, jul9: true, oct8: false, nov5: true, jun3: false, jun25app: false, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: false, may12: false, jun9: false, mar10: false, mar4: true, sep3: true, may7: true, jul7: true, nov3: false , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 42, jan7: 0, feb4: 57, apr8: 0, may6: 13, jun10: 0, jul22: 0, sep9: 22, sep30: 74, nov4: 50, dec2: 155, jan6: 45, feb3: 0, jun30: 52, jul9: 48, oct8: 0, nov5: 256, jun3: 0, jun25app: 0, jun25arn: 6, jun25bud: 17, mar31: 0, apr15: 67, sep26: 5, jan6b: 47, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 93, sep3: 48, may7: 73, jul7: 59, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: 0.0,
       note: { he: "יו\"ר ועדת ביקורת. ההתנגדות הברורה ביותר לראש המועצה: ההצבעה היחידה נגד תקציב 2026 (7:1). הציג את עצמו בפירוש כאופוזיציה, וטען שלא הוזמן לישיבת ההכנה לתקציב.", en: "Chair of audit committee. The single 'no' vote on the 2026 budget (7-1). Explicitly positioned himself as opposition, saying he was not invited to budget-preparation meetings (\"is this a coalition meeting?\")." }
     },
@@ -62,8 +62,8 @@ const COUNCIL_DATA = {
       he: "דנה שפיגל",
       en: "Dana Spiegel",
       role: { he: "חברת מועצה", en: "Council Member" },
-      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: true, nov4: true, dec2: true, jan6: true, feb3: true, jun30: false, jul9: false, oct8: true, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: true, jan6b: true, apr14: true, may12: true, jun9: false, mar10: true, mar4: true, sep3: true, may7: false, jul7: true, nov3: false },
-      speaker_turns: { dec3: 3, dec23: 4, jan7: 43, feb4: 14, apr8: 16, may6: 3, jun10: 23, jul22: 7, sep9: 4, sep30: 8, nov4: 13, dec2: 6, jan6: 1, feb3: 32, jun30: 0, jul9: 0, oct8: 9, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 1, jan6b: 4, apr14: 3, may12: 13, jun9: 0, mar10: 21, mar4: 5, sep3: 7, may7: 0, jul7: 29, nov3: 0 },
+      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: true, nov4: true, dec2: true, jan6: true, feb3: true, jun30: false, jul9: false, oct8: true, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: true, jan6b: true, apr14: true, may12: true, jun9: false, mar10: true, mar4: true, sep3: true, may7: false, jul7: true, nov3: false , oct6: true },
+      speaker_turns: { dec3: 3, dec23: 4, jan7: 43, feb4: 14, apr8: 16, may6: 3, jun10: 23, jul22: 7, sep9: 4, sep30: 8, nov4: 13, dec2: 6, jan6: 1, feb3: 32, jun30: 0, jul9: 0, oct8: 9, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 1, jan6b: 4, apr14: 3, may12: 13, jun9: 0, mar10: 21, mar4: 5, sep3: 7, may7: 0, jul7: 29, nov3: 0 , oct6: 22 },
       vote_alignment_with_mayor: 1.0,
       note: { he: "הצטרפה למועצה בספטמבר 2024. הצביעה עם ראש המועצה בכל ההצבעות, כולל הצבעת ההמלצה המחלוקתית של ועדת הביקורת.", en: "Joined the council in September 2024. Voted with the mayor on every vote including the contested audit-committee recommendation." }
     },
@@ -74,8 +74,8 @@ const COUNCIL_DATA = {
       he: "מנחם שפיץ",
       en: "Menachem Spitz",
       role: { he: "חבר מועצה", en: "Council Member" },
-      attendance: { dec3: true, dec23: true, jan7: true, feb4: false, apr8: true, may6: false, jun10: true, jul22: true, sep9: false, sep30: true, nov4: false, dec2: true, jan6: true, feb3: false, jun30: false, jul9: false, oct8: true, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: true, apr15: true, sep26: true, jan6b: false, apr14: true, may12: true, jun9: true, mar10: false, mar4: true, sep3: true, may7: false, jul7: false, nov3: true },
-      speaker_turns: { dec3: 2, dec23: 44, jan7: 73, feb4: 0, apr8: 11, may6: 0, jun10: 77, jul22: 19, sep9: 0, sep30: 26, nov4: 0, dec2: 69, jan6: 51, feb3: 0, jun30: 0, jul9: 0, oct8: 88, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 1, jan6b: 0, apr14: 7, may12: 6, jun9: 31, mar10: 0, mar4: 61, sep3: 33, may7: 0, jul7: 0, nov3: 32 },
+      attendance: { dec3: true, dec23: true, jan7: true, feb4: false, apr8: true, may6: false, jun10: true, jul22: true, sep9: false, sep30: true, nov4: false, dec2: true, jan6: true, feb3: false, jun30: false, jul9: false, oct8: true, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: true, apr15: true, sep26: true, jan6b: false, apr14: true, may12: true, jun9: true, mar10: false, mar4: true, sep3: true, may7: false, jul7: false, nov3: true , oct6: true },
+      speaker_turns: { dec3: 2, dec23: 44, jan7: 73, feb4: 0, apr8: 11, may6: 0, jun10: 77, jul22: 19, sep9: 0, sep30: 26, nov4: 0, dec2: 69, jan6: 51, feb3: 0, jun30: 0, jul9: 0, oct8: 88, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 1, jan6b: 0, apr14: 7, may12: 6, jun9: 31, mar10: 0, mar4: 61, sep3: 33, may7: 0, jul7: 0, nov3: 32 , oct6: 8 },
       vote_alignment_with_mayor: 0.67,
       note: { he: "ביקש יחד עם אבי חדידה את הדיון על חוות עיטם. הצביע נגד עמדת ראש המועצה בנושא קיזוזי החובות, אך בעד תקציב 2026.", en: "Jointly with Avi Hadida requested the Eitam Farm discussion. Voted against the mayor's position on tax-offsets but supported the 2026 budget." }
     },
@@ -85,8 +85,8 @@ const COUNCIL_DATA = {
       he: "אביטל כהן",
       en: "Avital Cohen",
       role: { he: "חברת מועצה", en: "Council Member" },
-      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: false, nov4: true, dec2: true, jan6: true, feb3: false, jun30: true, jul9: true, oct8: true, nov5: false, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: false, jun9: true, mar10: false, mar4: true, sep3: true, may7: true, jul7: true, nov3: true },
-      speaker_turns: { dec3: 96, dec23: 17, jan7: 84, feb4: 96, apr8: 57, may6: 45, jun10: 60, jul22: 10, sep9: 75, sep30: 0, nov4: 24, dec2: 52, jan6: 3, feb3: 0, jun30: 35, jul9: 54, oct8: 72, nov5: 0, jun3: 53, jun25app: 12, jun25arn: 15, jun25bud: 24, mar31: 2, apr15: 31, sep26: 2, jan6b: 30, apr14: 7, may12: 0, jun9: 26, mar10: 0, mar4: 82, sep3: 24, may7: 86, jul7: 81, nov3: 4 },
+      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: false, nov4: true, dec2: true, jan6: true, feb3: false, jun30: true, jul9: true, oct8: true, nov5: false, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: false, jun9: true, mar10: false, mar4: true, sep3: true, may7: true, jul7: true, nov3: true , oct6: true },
+      speaker_turns: { dec3: 96, dec23: 17, jan7: 84, feb4: 96, apr8: 57, may6: 45, jun10: 60, jul22: 10, sep9: 75, sep30: 0, nov4: 24, dec2: 52, jan6: 3, feb3: 0, jun30: 35, jul9: 54, oct8: 72, nov5: 0, jun3: 53, jun25app: 12, jun25arn: 15, jun25bud: 24, mar31: 2, apr15: 31, sep26: 2, jan6b: 30, apr14: 7, may12: 0, jun9: 26, mar10: 0, mar4: 82, sep3: 24, may7: 86, jul7: 81, nov3: 4 , oct6: 71 },
       vote_alignment_with_mayor: 1.0,
       note: { he: "חברת מועצה תומכת בקואליציה. הצביעה עם ראש המועצה בנושא הקיזוזים (\"אני עושה מה שחנני עושה\").", en: "Coalition member. Voted with the mayor on the audit-committee dispute (\"I'll do what Hanani does\")." }
     },
@@ -96,8 +96,8 @@ const COUNCIL_DATA = {
       he: "אריאלה פרי",
       en: "Ariella Perry",
       role: { he: "חברת מועצה", en: "Council Member" },
-      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: false, jun10: true, jul22: true, sep9: true, sep30: true, nov4: true, dec2: true, jan6: true, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: false, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true },
-      speaker_turns: { dec3: 33, dec23: 3, jan7: 93, feb4: 54, apr8: 23, may6: 0, jun10: 36, jul22: 3, sep9: 9, sep30: 18, nov4: 10, dec2: 12, jan6: 4, feb3: 17, jun30: 11, jul9: 12, oct8: 40, nov5: 69, jun3: 5, jun25app: 0, jun25arn: 3, jun25bud: 1, mar31: 0, apr15: 12, sep26: 1, jan6b: 40, apr14: 2, may12: 32, jun9: 0, mar10: 12, mar4: 15, sep3: 15, may7: 5, jul7: 25, nov3: 10 },
+      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: false, jun10: true, jul22: true, sep9: true, sep30: true, nov4: true, dec2: true, jan6: true, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: false, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true , oct6: false },
+      speaker_turns: { dec3: 33, dec23: 3, jan7: 93, feb4: 54, apr8: 23, may6: 0, jun10: 36, jul22: 3, sep9: 9, sep30: 18, nov4: 10, dec2: 12, jan6: 4, feb3: 17, jun30: 11, jul9: 12, oct8: 40, nov5: 69, jun3: 5, jun25app: 0, jun25arn: 3, jun25bud: 1, mar31: 0, apr15: 12, sep26: 1, jan6b: 40, apr14: 2, may12: 32, jun9: 0, mar10: 12, mar4: 15, sep3: 15, may7: 5, jul7: 25, nov3: 10 , oct6: 0 },
       vote_alignment_with_mayor: 0.67,
       note: { he: "נוכחות גבוהה. הצביעה נגד עמדת ראש המועצה בהמלצת ועדת ביקורת, אך בעד תקציב 2026. העלתה את שאלת הנגישות בשפה האנגלית בנושא מדיניות הטעינה.", en: "High attendance. Voted against the mayor's position on the audit-committee recommendation, but supported the 2026 budget. Raised the accessibility-for-English-speakers concern during the EV-charging policy debate." }
     },
@@ -107,8 +107,8 @@ const COUNCIL_DATA = {
       he: "ישי יעקב פליישר",
       en: "Yishai Fleisher",
       role: { he: "חבר מועצה", en: "Council Member" },
-      attendance: { dec3: false, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: false, jul22: true, sep9: false, sep30: true, nov4: true, dec2: true, jan6: true, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: false, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: true, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true },
-      speaker_turns: { dec3: 0, dec23: 1, jan7: 22, feb4: 9, apr8: 16, may6: 14, jun10: 0, jul22: 13, sep9: 0, sep30: 4, nov4: 11, dec2: 21, jan6: 5, feb3: 18, jun30: 3, jul9: 7, oct8: 47, nov5: 30, jun3: 0, jun25app: 2, jun25arn: 3, jun25bud: 6, mar31: 0, apr15: 1, sep26: 2, jan6b: 3, apr14: 5, may12: 43, jun9: 8, mar10: 27, mar4: 17, sep3: 15, may7: 13, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: false, jul22: true, sep9: false, sep30: true, nov4: true, dec2: true, jan6: true, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: false, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: true, apr14: true, may12: true, jun9: true, mar10: true, mar4: true, sep3: true, may7: true, jul7: true, nov3: true , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 1, jan7: 22, feb4: 9, apr8: 16, may6: 14, jun10: 0, jul22: 13, sep9: 0, sep30: 4, nov4: 11, dec2: 21, jan6: 5, feb3: 18, jun30: 3, jul9: 7, oct8: 47, nov5: 30, jun3: 0, jun25app: 2, jun25arn: 3, jun25bud: 6, mar31: 0, apr15: 1, sep26: 2, jan6b: 3, apr14: 5, may12: 43, jun9: 8, mar10: 27, mar4: 17, sep3: 15, may7: 13, jul7: 0, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: 0.67,
       note: { he: "הצביע נגד עמדת ראש המועצה בקיזוזים אך בעד תקציב 2026.", en: "Voted against the mayor's position on tax-offsets but supported the 2026 budget." }
     },
@@ -118,8 +118,8 @@ const COUNCIL_DATA = {
       he: "שלמה בן צבי",
       en: "Shlomo Ben Tzvi",
       role: { he: "חבר מועצה", en: "Council Member" },
-      attendance: { dec3: false, dec23: true, jan7: false, feb4: false, apr8: true, may6: true, jun10: true, jul22: false, sep9: false, sep30: true, nov4: true, dec2: true, jan6: false, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: false, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: false, apr14: false, may12: false, jun9: true, mar10: false, mar4: true, sep3: true, may7: true, jul7: false, nov3: true },
-      speaker_turns: { dec3: 0, dec23: 41, jan7: 0, feb4: 0, apr8: 0, may6: 1, jun10: 24, jul22: 0, sep9: 0, sep30: 19, nov4: 7, dec2: 22, jan6: 0, feb3: 17, jun30: 11, jul9: 15, oct8: 154, nov5: 42, jun3: 0, jun25app: 4, jun25arn: 36, jun25bud: 6, mar31: 0, apr15: 15, sep26: 1, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 28, sep3: 6, may7: 36, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: true, jan7: false, feb4: false, apr8: true, may6: true, jun10: true, jul22: false, sep9: false, sep30: true, nov4: true, dec2: true, jan6: false, feb3: true, jun30: true, jul9: true, oct8: true, nov5: true, jun3: false, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: true, jan6b: false, apr14: false, may12: false, jun9: true, mar10: false, mar4: true, sep3: true, may7: true, jul7: false, nov3: true , oct6: true },
+      speaker_turns: { dec3: 0, dec23: 41, jan7: 0, feb4: 0, apr8: 0, may6: 1, jun10: 24, jul22: 0, sep9: 0, sep30: 19, nov4: 7, dec2: 22, jan6: 0, feb3: 17, jun30: 11, jul9: 15, oct8: 154, nov5: 42, jun3: 0, jun25app: 4, jun25arn: 36, jun25bud: 6, mar31: 0, apr15: 15, sep26: 1, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 28, sep3: 6, may7: 36, jul7: 0, nov3: 0 , oct6: 5 },
       vote_alignment_with_mayor: 0.5,
       note: { he: "החסיר את ישיבת התקציב. בחר במכוון \"לא משתתף\" באישור פרוטוקול ישיבת התקציב (לאחר שיונתן מרקוס הסביר את ההבדל בין \"נמנע\" ל\"לא משתתף\"). נמנע במדיניות הטעינה.", en: "Missed budget meeting. Deliberately chose \"not participating\" rather than \"abstain\" on approving the budget protocol (after the staff explained the procedural difference). Abstained on the EV-charging policy." }
     },
@@ -129,8 +129,8 @@ const COUNCIL_DATA = {
       he: "טליה מרכוס",
       en: "Talia Marcus",
       role: { he: "חברת מועצה", en: "Council Member" },
-      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: true, nov4: false, dec2: true, jan6: true, feb3: true, jun30: false, jul9: false, oct8: true, nov5: true, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: true, jan6b: true, apr14: true, may12: false, jun9: true, mar10: true, mar4: true, sep3: true, may7: false, jul7: true, nov3: true },
-      speaker_turns: { dec3: 66, dec23: 6, jan7: 42, feb4: 55, apr8: 28, may6: 40, jun10: 35, jul22: 4, sep9: 32, sep30: 25, nov4: 0, dec2: 8, jan6: 10, feb3: 20, jun30: 0, jul9: 0, oct8: 41, nov5: 39, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 1, jan6b: 9, apr14: 0, may12: 0, jun9: 38, mar10: 25, mar4: 28, sep3: 3, may7: 0, jul7: 30, nov3: 5 },
+      attendance: { dec3: true, dec23: true, jan7: true, feb4: true, apr8: true, may6: true, jun10: true, jul22: true, sep9: true, sep30: true, nov4: false, dec2: true, jan6: true, feb3: true, jun30: false, jul9: false, oct8: true, nov5: true, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: true, jan6b: true, apr14: true, may12: false, jun9: true, mar10: true, mar4: true, sep3: true, may7: false, jul7: true, nov3: true , oct6: true },
+      speaker_turns: { dec3: 66, dec23: 6, jan7: 42, feb4: 55, apr8: 28, may6: 40, jun10: 35, jul22: 4, sep9: 32, sep30: 25, nov4: 0, dec2: 8, jan6: 10, feb3: 20, jun30: 0, jul9: 0, oct8: 41, nov5: 39, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 1, jan6b: 9, apr14: 0, may12: 0, jun9: 38, mar10: 25, mar4: 28, sep3: 3, may7: 0, jul7: 30, nov3: 5 , oct6: 14 },
       vote_alignment_with_mayor: 0.67,
       note: { he: "החסירה את ישיבת התקציב המקורית אך נכחה באישור הפרוטוקול. הובילה את התפילה במליאה. הצביעה נגד עמדת ראש המועצה בקיזוזים אך בעד תקציב 2026.", en: "Missed the original budget meeting but was present at protocol approval. Led the opening prayer in Dec. Voted against the mayor's position on the audit dispute but supported the 2026 budget." }
     },
@@ -141,8 +141,8 @@ const COUNCIL_DATA = {
       en: "Oded Ravivi",
       role: { he: "חבר מועצה (לשעבר)", en: "Council Member (former)" },
       former: true,
-      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: true, jul9: true, oct8: false, nov5: false, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: true, jul7: false, nov3: false },
-      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 60, jul9: 35, oct8: 0, nov5: 0, jun3: 40, jun25app: 24, jun25arn: 35, jun25bud: 57, mar31: 6, apr15: 50, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 36, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: true, jul9: true, oct8: false, nov5: false, jun3: true, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: true, jul7: false, nov3: false , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 60, jul9: 35, oct8: 0, nov5: 0, jun3: 40, jun25app: 24, jun25arn: 35, jun25bud: 57, mar31: 6, apr15: 50, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 36, jul7: 0, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: 0.86,
       note: { he: "כיהן במועצה בשנת 2024 (מופיע בפרוטוקולים שלפני דצמבר 2024) — ראש המועצה לשעבר של אפרת. בישיבת 30.6.2024 היה ההצבעה היחידה נגד צו הארנונה החדש לחניון הקניון.", en: "Served on the council in 2024 (appears in the pre-December 2024 protocols) — a former mayor of Efrat. At the June 30, 2024 meeting he cast the only 'no' vote against the new mall-parking tax order." }
     },
@@ -153,8 +153,8 @@ const COUNCIL_DATA = {
       en: "Orit Samuels",
       role: { he: "חברת מועצה (לשעבר)", en: "Council Member (former)" },
       former: true,
-      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: true, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: true, jul7: false, nov3: false },
-      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: true, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: true, jul7: false, nov3: false , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: null,
       note: { he: "חברת מועצה בשנת 2024. נעדרה משתי הישיבות שתועדו בתקופת כהונתה (30.6 ו-9.7.2024).", en: "Council member in 2024. Was absent from both recorded meetings during her tenure (June 30 and July 9, 2024)." }
     },
@@ -165,8 +165,8 @@ const COUNCIL_DATA = {
       en: "Tamar Amar",
       role: { he: "חברת מועצה (לשעבר)", en: "Council Member (former)" },
       former: true,
-      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: true, oct8: false, nov5: false, jun3: false, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false },
-      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 21, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 2, jun25bud: 8, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: true, oct8: false, nov5: false, jun3: false, jun25app: true, jun25arn: true, jun25bud: true, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 21, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 2, jun25bud: 8, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: 1.0,
       note: { he: "חברת מועצה בשנת 2024. נכחה בישיבת 9.7.2024 והצביעה עם הרוב.", en: "Council member in 2024. Attended the July 9, 2024 meeting and voted with the majority." }
     },
@@ -177,8 +177,8 @@ const COUNCIL_DATA = {
       role: { he: "חבר מועצה (לשעבר)", en: "Council Member (former)" },
       former: true,
       council_from: "2024-01-01", council_to: "2024-05-01",
-      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false },
-      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: null,
       note: { he: "חברת מועצה במליאה שהושבעה במרץ 2024. נכחה בישיבת הכינון ובישיבת אפריל; אינה מופיעה בפרוטוקולים מיוני 2024 ואילך.", en: "A member of the council sworn in in March 2024. Attended the inaugural and April meetings; does not appear in the protocols from June 2024 onward." }
     },
@@ -189,8 +189,8 @@ const COUNCIL_DATA = {
       role: { he: "חבר מועצה (לשעבר)", en: "Council Member (former)" },
       former: true,
       council_from: "2024-01-01", council_to: "2024-05-01",
-      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false },
-      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: true, apr15: true, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: null,
       note: { he: "חבר מועצה במליאה שהושבעה במרץ 2024. נכח בישיבת הכינון ובישיבת אפריל; אינו מופיע בפרוטוקולים מיוני 2024 ואילך.", en: "A member of the council sworn in in March 2024. Attended the inaugural and April meetings; does not appear in the protocols from June 2024 onward." }
     },
@@ -201,8 +201,8 @@ const COUNCIL_DATA = {
       role: { he: "חבר מועצה (לשעבר)", en: "Council Member (former)" },
       former: true,
       council_from: "2024-01-01", council_to: "2024-05-01",
-      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false },
-      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 },
+      attendance: { dec3: false, dec23: false, jan7: false, feb4: false, apr8: false, may6: false, jun10: false, jul22: false, sep9: false, sep30: false, nov4: false, dec2: false, jan6: false, feb3: false, jun30: false, jul9: false, oct8: false, nov5: false, jun3: false, jun25app: false, jun25arn: false, jun25bud: false, mar31: false, apr15: false, sep26: false, jan6b: false, apr14: false, may12: false, jun9: false, mar10: false, mar4: false, sep3: false, may7: false, jul7: false, nov3: false , oct6: false },
+      speaker_turns: { dec3: 0, dec23: 0, jan7: 0, feb4: 0, apr8: 0, may6: 0, jun10: 0, jul22: 0, sep9: 0, sep30: 0, nov4: 0, dec2: 0, jan6: 0, feb3: 0, jun30: 0, jul9: 0, oct8: 0, nov5: 0, jun3: 0, jun25app: 0, jun25arn: 0, jun25bud: 0, mar31: 0, apr15: 0, sep26: 0, jan6b: 0, apr14: 0, may12: 0, jun9: 0, mar10: 0, mar4: 0, sep3: 0, may7: 0, jul7: 0, nov3: 0 , oct6: 0 },
       vote_alignment_with_mayor: null,
       note: { he: "חבר מועצה ותיק (יו\"ר ועדת הביטחון, כ-6 שנים) וסמנכ\"ל בארגון נפש בנפש. נכלל ברשימת חברי המועצה בישיבת הכינון (31.3.2024) ובאפריל 2024, אך נעדר משתיהן. עזב את המועצה במהלך 2024 וקיבל פרידה רשמית (באיחור) בישיבת 8.4.2025.", en: "A veteran council member (chair of the security committee, ~6 years) and a deputy CEO of Nefesh B\u2019Nefesh. Listed among the council members at the March 31, 2024 inaugural and in April 2024, but absent from both. He left the council during 2024 and received a (belated) formal farewell at the April 8, 2025 meeting." }
     }
@@ -1268,6 +1268,37 @@ const COUNCIL_DATA = {
           details: { he: "עיקרי העדכונים: חתימת האלוף על דמ\"צ לגבעה ד\u2019 והמאמץ להשיג לה תקציב; שינויים בקו העירוני 11; ושילוט חדש לכביש 60 שנקרא מעתה \"דרך התנ\"ך\".", en: "Highlights: the general\u2019s signature on the plan for Giva D and the effort to fund it; changes to the internal bus line 11; and new signage for Route 60, now named \"Derech HaTanach\"." } },
         { num: 8, he: "הצגת דו\"ח רבעוני", en: "Quarterly report presentation",
           details: { he: "הוצג דו\"ח רבעוני לחברי המליאה. ללא הצבעה.", en: "A quarterly report was presented to the plenum. No vote." } }
+      ]
+    },
+    {
+      id: "oct6",
+      date: "2026-10-06",
+      hebrew_date: "כ\"ה תשרי התשפ\"ז",
+      title: { he: "ישיבת מועצה מן המניין", en: "Regular Council Meeting" },
+      attendance_count: 8,
+      absent: ["Avi Hadida", "Yishai Fleisher", "Ariella Perry"],
+      total_speaker_turns: 334,
+      agenda: [
+        { num: 1, he: "דבר תורה", en: "Torah teaching",
+          details: { he: "דבר תורה לפתיחת הישיבה.", en: "An opening Torah teaching." } },
+        { num: 2, he: "אישור פרוטוקול 1.9.2026", en: "Approval of the 01/09/26 protocol",
+          details: { he: "אושר ברוב קולות. טליה מרכוס לא השתתפה בהצבעה משום שלא נכחה בישיבת ספטמבר. חנני פייגין ציין שהפעם נפלו בפרוטוקול טעויות רבות מהרגיל.", en: "Approved by majority. Talia Marcus did not vote because she had not attended the September meeting. Hanani Feigin noted the protocol contained unusually many errors this time." } },
+        { num: 3, he: "מכתב משרד הפנים - עדכון", en: "Interior Ministry letter — update",
+          details: { he: "ראש המועצה הקריא מכתב שהתקבל באותו יום ממנכ\"ל משרד הפנים ישראל אוזן, ולפיו אפרת סווגה \"רשות יציבה\" על בסיס הדו\"ח הכספי המבוקר לשנת 2025. הגזבר שרון הורוביץ ציין שהסיווג מחייב גם דוחות ביקורת נקיים, אפס חריגות שכר והגשה בזמן, ושהדרגה היחידה שמעליה — \"רשות איתנה\" — פתוחה רק לרשות שאינה מקבלת מענק איזון.", en: "The mayor read out a letter received that afternoon from Interior Ministry director-general Israel Ozen classifying Efrat as a \"stable authority\" on the basis of its audited 2025 financial report. Treasurer Sharon Horowitz noted the classification also requires clean audit reports, zero payroll overruns and on-time filing, and that the only higher grade — \"robust authority\" — is open only to authorities that receive no balancing grant." } },
+        { num: 4, he: "ניקיון בבית ספר עשה חיל", en: "Cleaning at the Ose Chayil school",
+          details: { he: "ארבע תושבות — אביטל מטלון, אירית רוזנפלד, אריאלה גבאי ודלית מרדכי — הוזמנו להציג את מצב הניקיון בבית הספר. לדבריהן מועסקת מנקה אחת בלבד לארבע שעות בבוקר על פני שטח גדול, השירותים אינם נקיים, ולעיתים בית הספר נמצא בבוקר פתוח ומואר. הגזבר הסביר שמשרד החינוך מתקצב ניקיון לפי מספר תלמידים וכיתות תקן ולא לפי שטח, ולכן המועצה מממנת בעשה חיל יותר מפי שניים מהתקן. לא התקיימה הצבעה.", en: "Four residents — Avital Matalon, Irit Rosenfeld, Ariella Gabai and Dalit Mordechai — were invited to describe the state of cleaning at the school. They said a single cleaner works four morning hours across a large campus, the toilets are not clean, and the building is sometimes found open and lit in the morning. The treasurer explained that the Education Ministry funds cleaning by pupil and classroom count rather than by floor area, so the council funds more than double the standard at Ose Chayil. No vote was held." } },
+        { num: 5, he: "הצגת מזכירות מועצת הנוער החדשה", en: "The new youth-council secretariat",
+          details: { he: "הוצגו חברי מזכירות מועצת הנוער הנבחרת. אורי שיין, יו\"ר מועצת הנוער היוצא, סיכם שנתיים בתפקיד, ומרחביה אפרתי, סגן היו\"ר הנכנס, הוצג למליאה. נמסר שתפקיד המשקיף במליאה ייבחר בשבועות הקרובים.", en: "The incoming youth-council secretariat was presented. Ori Shein, the outgoing youth-council chair, summed up two years in the role, and Merhavia Efrati, the incoming deputy chair, was introduced to the plenum. The plenum observer post was said to be due for election in the coming weeks." } },
+        { num: 6, he: "צירוף הורי ילדי צמי\"ד לוועדות המועצה", en: "Adding parents of special-needs children to council committees",
+          details: { he: "באפרת כ-200 משפחות של ילדי צמי\"ד. לאחר פגישה עם ועד ההורים סוכם שהוועד יציע נציגים לוועדות המועצה. אושרו פה אחד: שמואל יבלון לוועדת עלייה, רחל יבלון לוועדת רווחה, ואחינועם קלר ליברמן לוועדת חינוך כמשקיפה — משום שוועדת החינוך הוגדרה בתחילת הקדנציה כוועדה של בעלי תפקיד.", en: "Efrat has some 200 families of children with special needs. After a meeting with their parents committee it was agreed the committee would nominate representatives to council committees. Approved unanimously: Shmuel Yablon to the aliyah committee, Rachel Yablon to the welfare committee, and Achinoam Keller Liberman to the education committee as an observer — the education committee having been defined at the start of the term as a committee of office-holders." } },
+        { num: 7, he: "דיון - הצבת שמות רחובות ומספרי בתים על הבניינים", en: "Discussion — street names and house numbers on buildings",
+          details: { he: "ראש המועצה הציג את הנושא בעקבות פניות מתנדבי מד\"א, שמאבדים דקות יקרות באיתור בתים ללא מספר. עו\"ד מוטי מושלין מסר בשם היועמ\"ש עקיבא סילבצקי שהמועצה רשאית לקבוע מדיניות מספור (זוגי מול אי-זוגי) ולהטיל על התושב את האחריות והעלות. אושרה פה אחד הוצאת מכתב כללי לתושבים בנושא; לא נדרש חוק עזר חדש.", en: "The mayor raised the issue following approaches from Magen David Adom volunteers, who lose precious minutes locating unnumbered houses. Adv. Moti Mushlin, speaking for legal adviser Akiva Silvetzky, said the council may set a numbering policy (odd versus even sides) and place the duty and the cost on the resident. A general letter to residents was approved unanimously; no new by-law was required." } },
+        { num: 8, he: "תב\"רים", en: "Capital projects (TaBaRs)",
+          details: { he: "אושרו פה אחד שישה תב\"רים: 950 — שיפור המוכנות לחירום 2026, ₪59 אלף ממשרד הפנים (בעיקר גנרציה); 951 — מעלון הנגשה לתלמידה בעשה חיל, ₪112,100; 857 — תכנון צומת רחל אימנו, מוקטן מ-₪400 אלף ל-₪40 אלף לאחר שבישיבת יולי 2025 הוחלט על התוכנית המצומצמת של הזזת התחנה קדימה; 875 — שיפוץ אנדרטת שביל הגבורה, נסגר על ₪164,640 (ביטוח לאומי ₪42,640 במקום ₪51,440, בתוספת ₪10,000 מקרנות הרשות); 884 — תשתיות למטה הנוער, ₪25 אלף מוחזרים לקרן מבני ציבור מתוך ₪640 אלף שאושרו בעבר; 919 — קרנות ביוב, ₪1,311,000 ממשרד השיכון ועוד ₪1 מיליון מקרן הביוב, לאחר שמשרד הפנים דרש לסגור קרנות רב-שנתיות ולפתוח תב\"ר נפרד לכל פרויקט.", en: "Six TaBaRs were approved unanimously: 950 — improving emergency readiness for 2026, ₪59K from the Interior Ministry (mainly generators); 951 — an accessibility stair-lift for a pupil at Ose Chayil, ₪112,100; 857 — planning for the Rachel Imenu junction, cut from ₪400K to ₪40K after the July 2025 meeting opted for the narrower plan of moving the bus stop forward; 875 — refurbishing the Heroism Path monument, closed at ₪164,640 (National Insurance ₪42,640 instead of ₪51,440, plus ₪10,000 from council funds); 884 — infrastructure for the youth headquarters, returning ₪25K to the public-buildings fund out of ₪640K previously approved; 919 — sewage funds, ₪1,311,000 from the Housing Ministry plus ₪1M from the sewage fund, after the Interior Ministry required multi-year funds to be closed and a separate TaBaR opened per project." } },
+        { num: 9, he: "מיתוג", en: "Branding",
+          details: { he: "עדכון קצר בלבד: הצגת הסמל המוצע נדחתה משום שאיש המקצוע לא הגיע לישיבה. התקיים דיון קצר על ההבחנה בין סמל, לוגו וסלוגן.", en: "A brief update only: presentation of the proposed emblem was postponed because the professional did not arrive. A short exchange followed on the difference between an emblem, a logo and a slogan." } },
+        { num: 10, he: "עדכוני ראש מועצה", en: "Mayor’s updates",
+          details: { he: "הפינה החמה בדגן נפתחה כשבוע וחצי קודם לכן — פרויקט של תשעה חודשים של עמותת Just One חסד בהשקעה של למעלה מחצי מיליון שקל, פתוח 08:00-20:00; סלילת החניה באזור סיפתח ומרכז האומנים הושלמה. קו אוטובוס פנימי יחל לפעול בנובמבר לאחר שאפרת חצתה 20 אלף תושבים, בתדירות ממוצעת של כרבע שעה לשכונות. בציר 60 נפתח שיקוע צומת שיירות עציון. נחנך רחוב קדם בשכונת הקרוואנים בדקל — אביטל כהן ביקשה לרשום שהיא התנגדה לשם וביקשה \"מחר\". הועלתה ביקורת על הצבת מצלמות מהירות בכביש בגין ללא יידוע הציבור. נחנכה מועדונית בבית ספר עשה חיל בשיתוף עמותת שלווה.", en: "The Hapina Hachama warm corner in Dagan opened a week and a half earlier — a nine-month project by the Just One Chesed association with over half a million shekels invested, open 08:00–20:00; paving of the parking area by Siftach and the Artists Center was completed. An internal bus line will start running in November, now that Efrat has passed 20,000 residents, at an average of one service every quarter hour into the neighbourhoods. On Route 60 the Shayarot Etzion junction underpass opened. Kedem Street in the Dekel caravan neighbourhood was dedicated — Avital Cohen asked to record that she objected to the name and had requested \"Machar\". Criticism was raised over speed cameras installed on Begin road without notice to the public. An after-school club opened at the Ose Chayil school in cooperation with the Shalva association." } }
       ]
     }
   ],
@@ -3440,6 +3471,78 @@ const COUNCIL_DATA = {
       title: { he: "תב\"ר 917 — שיפור מוכנות לחירום (71 אלף ש\"ח, משרד הפנים)", en: "TaBaR 917 — emergency-readiness upgrade (₪71K, Interior Ministry)" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
+    },
+    {
+      id: "voc6a",
+      meeting: "oct6",
+      title: { he: "אישור פרוטוקול ישיבת מועצה מן המניין 1.9.2026", en: "Approval of the 01/09/26 council protocol" },
+      result: { he: "עבר ברוב קולות; טליה מרכוס לא השתתפה בהצבעה (לא נכחה בישיבת ספטמבר)", en: "Passed by majority; Talia Marcus did not vote (she was not present at the September meeting)" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "not_voting" }
+    },
+    {
+      id: "voc6b",
+      meeting: "oct6",
+      title: { he: "צירוף נציגי הורי ילדי צמי\"ד לוועדות המועצה", en: "Adding special-needs parent representatives to council committees" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+    },
+    {
+      id: "voc6c",
+      meeting: "oct6",
+      title: { he: "הוצאת מכתב בנושא הצבת מספרי בתים על הבניינים", en: "Issuing a letter on placing house numbers on buildings" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+    },
+    {
+      id: "voc6d",
+      meeting: "oct6",
+      title: { he: "תב\"ר 950 - שיפור המוכנות לחירום 2026 (₪59 אלף)", en: "TaBaR 950 — emergency readiness 2026 (₪59K)" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+    },
+    {
+      id: "voc6e",
+      meeting: "oct6",
+      title: { he: "תב\"ר 951 - מעלון הנגשה בעשה חיל (₪112,100)", en: "TaBaR 951 — accessibility stair-lift at Ose Chayil (₪112,100)" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+    },
+    {
+      id: "voc6f",
+      meeting: "oct6",
+      title: { he: "תב\"ר 857 - תכנון צומת רחל אימנו (מוקטן ל-₪40 אלף)", en: "TaBaR 857 — Rachel Imenu junction planning (reduced to ₪40K)" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+    },
+    {
+      id: "voc6g",
+      meeting: "oct6",
+      title: { he: "תב\"ר 875 - שיפוץ אנדרטת שביל הגבורה (₪164,640)", en: "TaBaR 875 — Heroism Path monument refurbishment (₪164,640)" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+    },
+    {
+      id: "voc6h",
+      meeting: "oct6",
+      title: { he: "תב\"ר 884 - תשתיות למטה הנוער (₪25 אלף מוחזרים לקרן)", en: "TaBaR 884 — youth-headquarters infrastructure (₪25K returned to the fund)" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+    },
+    {
+      id: "voc6i",
+      meeting: "oct6",
+      title: { he: "תב\"ר 919 - קרנות ביוב (₪1,311,000 משרד השיכון + ₪1 מיליון מקרן הביוב)", en: "TaBaR 919 — sewage funds (₪1,311,000 Housing Ministry + ₪1M from the sewage fund)" },
+      result: { he: "פה אחד", en: "Unanimous" },
+      controversy: 1,
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "absent", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "absent", "yishai-fleisher": "absent", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     }
   ],
 
@@ -3447,16 +3550,35 @@ const COUNCIL_DATA = {
   // transcripts (~394K words total): discussion turns matched by topic keywords,
   // extended over the surrounding exchange. Re-run analysis when adding meetings.
   topic_words: {
-    "capital-projects": 17748, "education-youth": 12966, "mall-parking-arnona": 10723,
-    "rabbi-selection": 9191, "youth-dept-review": 8715, "social-services": 8507,
-    "credit-sewage": 7523, "budget": 5894, "council-committees": 5841,
-    "tamar-water": 5723, "palestinian-workers": 5208, "budget-rounds": 4475,
-    "efrat-beclick": 4438, "welfare-dept-review": 3251, "budget-2025-approval": 3161,
-    "mordot-hazayit": 3076, "post-election-2024": 3037, "eitam-farm": 1993,
-    "synagogue-allocation": 1685, "audit-disputes": 1620, "procedure": 1604,
-    "youth-prayer": 1344, "security-gates": 1335, "ev-charging": 1198,
-    "social-solidarity": 858, "mifal-hapais": 794, "audit-change": 576,
-    "mayor-us-trip": 0, "education-director-extension": 0
+    "capital-projects": 19311,
+    "education-youth": 15561,
+    "mall-parking-arnona": 10723,
+    "rabbi-selection": 9191,
+    "youth-dept-review": 9753,
+    "social-services": 8507,
+    "credit-sewage": 7950,
+    "budget": 5894,
+    "council-committees": 6910,
+    "tamar-water": 5723,
+    "palestinian-workers": 5208,
+    "budget-rounds": 4475,
+    "efrat-beclick": 4438,
+    "welfare-dept-review": 3251,
+    "budget-2025-approval": 3161,
+    "mordot-hazayit": 3076,
+    "post-election-2024": 3037,
+    "eitam-farm": 1993,
+    "synagogue-allocation": 1685,
+    "audit-disputes": 1620,
+    "procedure": 2584,
+    "youth-prayer": 1344,
+    "security-gates": 1335,
+    "ev-charging": 1198,
+    "social-solidarity": 858,
+    "mifal-hapais": 794,
+    "audit-change": 576,
+    "mayor-us-trip": 0,
+    "education-director-extension": 0
   },
 
   topics: [
@@ -3682,7 +3804,7 @@ const COUNCIL_DATA = {
       he: "תב\"רים ופרויקטים",
       en: "Capital projects (TaBaRs)",
       summary: { he: "ב-24 הישיבות אושרו 40+ תב\"רים מתועדים. הגדול ביניהם: מרכז ספורט ובריכה ₪39.1 מ' ש\"ח. כולל גם שיקום כבישים (₪11.26M + ₪270K), צנרת (₪2.4M), LPR לשערים, מצלמות, חינוך מיוחד, ומוכנות לחירום.", en: "Across the 24 meetings, 40+ documented TaBaRs were approved. Largest: sports center &amp; pool ₪39.1M. Others include road rehab (₪11.26M + ₪270K), pipes (₪2.4M), LPR gates, cameras, special education, and emergency readiness." },
-      meetings: ["apr15", "jul9", "oct8", "nov5", "dec3", "jan7", "sep30", "nov4", "dec2", "feb3", "may12", "jun9", "mar10", "mar4", "sep3", "may7", "jul7"],
+      meetings: ["apr15", "jul9", "oct8", "nov5", "dec3", "jan7", "sep30", "nov4", "dec2", "feb3", "may12", "jun9", "mar10", "mar4", "sep3", "may7", "jul7", "oct6"],
       speakers: ["dovi-shefler", "tzuri-dotan", "avi-hadida"],
       detail: {
         he: "כל תב\"ר שנדון ב-14 הישיבות, לפי סדר כרונולוגי:<br><ul style='margin:8px 0 0 0;padding-right:18px;line-height:2;'><li><strong>תב\"ר 888</strong> — רכב לקב\"ט (פבר׳ 2025) — עלות לא פורטה — ברוב קולות (אביטל נגד)</li><li><strong>תב\"ר 903</strong> — טרקטורון כיבוי אש (פבר׳ 2025) — עלות לא פורטה — פה אחד</li><li><strong>תב\"ר שיקום דרכים</strong> — ₪11.26 מיליון (אפר׳ 2025) — פה אחד</li><li><strong>תב\"ר עיצוב חזית</strong> — עלות לא פורטה (אפר׳ 2025) — ברוב (7 בעד, 2 נמנעו)</li><li><strong>תב\"ר תנועת העזרא בתמר</strong> — ₪1,844,375 (יוני 2025) — פה אחד</li><li><strong>תב\"ר 927</strong> — מענק זהירות בדרכים ₪12,000 (ספט׳ 2025) — פה אחד</li><li><strong>תב\"ר 928</strong> — קייטנות חופש קיץ (ספט׳ 2025) — ברוב (אביטל נגד)</li><li><strong>תב\"ר 929</strong> — מערכות LPR לשערי היישוב (ספט׳ 2025) — פה אחד</li><li><strong>תב\"ר 924</strong> — הנגשת אמות המים העתיקות (נוב׳ 2025) — עלות לא פורטה — פה אחד</li><li><strong>תב\"ר 869</strong> — השמשת קומת המועצה בסנטר אפרת (נוב׳ 2025) — עלות לא פורטה — פה אחד</li><li><strong>תב\"ר 930</strong> — רכישת זכויות בבניין קומת המועצה (נוב׳ 2025) — עלות לא פורטה — פה אחד</li><li><strong>תב\"ר 840</strong> — שיקום כבישים ₪270,000 (דצמ׳ 2025) — צורי נמנע</li><li><strong>תב\"ר 873</strong> — חניון מול הבריכה ₪280,000 (דצמ׳ 2025) — פה אחד</li><li><strong>תב\"ר 919</strong> — שיקום צנרת ישן/חדש ₪2,400,000 (דצמ׳ 2025) — פה אחד</li><li><strong>תב\"ר 931</strong> — תוכניות מניעת התמכרויות ₪167,000 (דצמ׳ 2025) — פה אחד</li><li><strong>תב\"ר 572</strong> — מרכז ספורט ובריכה ₪39,100,000 (דצמ׳ 2025 + פבר׳ 2026) — פה אחד</li><li><strong>תב\"ר 809</strong> — פעולות למען קהילות ₪838,000 (דצמ׳ 2025) — פה אחד</li><li><strong>תב\"ר 932</strong> — מוגנות ₪120,000 (דצמ׳ 2025) — פה אחד</li><li><strong>מקדמת מפעל הפיס</strong> — ₪1,840,000 לצמצום גירעון (דצמ׳ 2025) — פה אחד</li><li><strong>תב\"ר 934</strong> — מצלמות ומרכיבים טכנולוגיים (פבר׳ 2026) — עלות לא פורטה — פה אחד</li><li><strong>תב\"ר 935</strong> — הצטיידות חינוך מיוחד ומתי\"א (פבר׳ 2026) — עלות לא פורטה — פה אחד</li><li><strong>תב\"ר 936</strong> — שיפור מוכנות לחירום (פבר׳ 2026) — עלות לא פורטה — פה אחד</li></ul>",
@@ -3744,7 +3866,7 @@ const COUNCIL_DATA = {
       he: "אשראי וחוקי עזר",
       en: "Credit & by-laws",
       summary: { he: "חידוש מסגרת אשראי ₪5.5M, חוק עזר אגרת ביוב 2026, חוק עזר היטל שמירה 2026-2029. כולם אושרו פה אחד.", en: "₪5.5M credit facility renewal, 2026 sewage by-law, 2026-2029 watch-tax by-law. All approved unanimously." },
-      meetings: ["nov4", "dec2", "may12", "sep3", "mar4", "jul7", "nov3"],
+      meetings: ["nov4", "dec2", "may12", "sep3", "mar4", "jul7", "nov3", "oct6"],
       speakers: ["dovi-shefler", "hanani-feigin", "avi-hadida", "shlomo-bentzvi"],
       detail: {
         he: "סעיפים תפעוליים: (1) מסגרת אשראי — בנק מזרחי בפריים מינוס 0.2%. (2) חוק העזר לאגרת ביוב — חברת \"מי שמש\" עומדת לקבל את הביוב במקום כפר עציון. (3) חוק עזר היטל שמירה — תעריף ₪13.18 למ\"ר עד 2029.",
@@ -3860,7 +3982,7 @@ const COUNCIL_DATA = {
       he: "פרוטוקול ודיני נוהל",
       en: "Procedure and protocol discipline",
       summary: { he: "ויכוחים חוזרים על איכות רישום הפרוטוקול, על ההבדל בין 'נמנע' ל'לא משתתף', ועל הזמנת חברי מועצה לישיבות הכנה.", en: "Recurring debates over protocol-transcription quality, the difference between 'abstain' and 'not participating,' and inviting members to prep meetings." },
-      meetings: ["sep30", "nov4", "feb3"],
+      meetings: ["sep30", "nov4", "feb3", "oct6"],
       speakers: ["hanani-feigin", "avi-hadida", "talia-marcus", "shlomo-bentzvi"],
       detail: {
         he: "נושא חוזר. חנני פייגין הקפיד לבדוק את הפרוטוקול ולמצוא טעויות. אבי הקפיד על דיוק הצבעות. בפברואר 3, רמ\"ט המועצה הסביר: 'נמנע זה אין לי דעה. לא משתתף זה לא הייתי. יש משמעות לנמנע כי זה יכול להפיל החלטות.' שלמה בן צבי בחר במכוון 'לא משתתף' באישור הפרוטוקול. טליה הציעה לעבור לישיבות ב-Teams עם תמלול אוטומטי במקום זום.",
@@ -3882,7 +4004,7 @@ const COUNCIL_DATA = {
       he: "ועדות ונציגי ציבור",
       en: "Committees and public representatives",
       summary: { he: "מינויים בוועדות: יו\"ר ועדת תחבורה, נציגי הנהגת הורים בוועדת חינוך, חברים נוספים לוועדת רווחה, ו-8 נציגי ציבור לבחירת רב.", en: "Committee appointments: Transportation chair, parent reps on Education, additional welfare-committee members, 8 public reps for rabbi selection." },
-      meetings: ["sep30", "nov4", "dec2", "sep3", "mar4", "mar10", "nov3"],
+      meetings: ["sep30", "nov4", "dec2", "sep3", "mar4", "mar10", "nov3", "oct6"],
       speakers: ["tzuri-dotan", "dovi-shefler", "avital-cohen"],
       detail: {
         he: "סדרת מינויים פורמליים שאושרו כמעט תמיד פה אחד: תמר שרייגר ליו\"ר ועדת תחבורה (ספטמבר), חמישה נציגי הנהגת הורים חדשים לוועדת חינוך (דצמבר), חברים נוספים לוועדת רווחה (נובמבר), ושמונה נציגי ציבור שיוצעו לשר הדתות לבחירת רב (נובמבר). הציבור הציע עצמו ב-50 מועמדים.",
@@ -3942,7 +4064,7 @@ const COUNCIL_DATA = {
       he: "סקירת מחלקת נוער",
       en: "Youth department review",
       summary: { he: "סקירת פעילות מחלקת הנוער ותכניות לשנת 2025, שהוצגה בישיבת דצמבר 2024.", en: "Review of youth department activities and plans for 2025, presented at the December 2024 meeting." },
-      meetings: ["dec3", "nov3"],
+      meetings: ["dec3", "nov3", "oct6"],
       speakers: ["dovi-shefler", "avital-cohen"],
       detail: {
         he: "מחלקת הנוער הציגה פעילויות השנה ותכניות לשנת 2025, כולל פעולות נוער בתקופת המלחמה.",
@@ -4020,7 +4142,7 @@ const COUNCIL_DATA = {
       he: "חינוך ונוער",
       en: "Education & youth",
       summary: { he: "נושא חוזר בכל 14 הישיבות: מינויי מנהלי חינוך, סקר מועצת הנוער, תב\"ר לתנועת העזרא, מחלוקת הקייטנות, מכינת נטע שורק, וסקירת שנת הלימודים. אחד הנושאים הבולטים בסדר היום.", en: "A recurring thread across the meetings: education director appointments, a youth-council needs survey, Ezra Youth Movement funding, a contested summer-camp TaBaR, Netah Sorek pre-army academy, and the school-year opening review." },
-      meetings: ["dec3", "jan7", "may6", "jun10", "jul22", "sep9", "feb3"],
+      meetings: ["dec3", "jan7", "may6", "jun10", "jul22", "sep9", "feb3", "oct6"],
       speakers: ["dovi-shefler", "avital-cohen", "ariella-perry", "dana-spiegel"],
       detail: {
         he: "חינוך ונוער צצו בחמישה הקשרים נפרדים לאורך השנה:<br><ul style='margin:8px 0 0 0;padding-right:18px;line-height:2;'><li><strong>סקירת מחלקת הנוער (דצמ׳ 2024)</strong> — סקירה כוללת של פעילות מחלקת הנוער ותכניות לשנת 2025.</li><li><strong>הארכת כהונת מנהל החינוך (ינו׳ 2025)</strong> — הארכת כהונתו של יוסי קרוטמר עד להתחלת כהונתו של מחליפו. אושר פה אחד.</li><li><strong>סקר מיפוי צרכי הנוער (מאי 2025)</strong> — אורי שיין, יו\"ר מועצת הנוער, הציג סקר מקיף על צרכי הנוער באפרת. נדונו המסקנות וההשלכות.</li><li><strong>תב\"ר תנועת העזרא בתמר ₪1,844,375 (יוני 2025)</strong> — מימון לתנועת הנוער הדתי-ציוני בשכונת תמר. אושר פה אחד.</li><li><strong>מכינת נטע שורק (יוני 2025)</strong> — המועצה אישרה פה אחד לפעול ב-3 מישורים מול המכינה הצבאית-קדם שמתכננת לפעול בתמר.</li><li><strong>מינוי אמיר בן גל ראש אגף חינוך (יולי 2025)</strong> — בן גל מונה רשמית להחליף את קרוטמר. אושר פה אחד.</li><li><strong>סקירת פתיחת שנת הלימודים (ספט׳ 2025)</strong> — אמיר בן גל סקר מספרי תלמידים, צוותי הוראה, ובניית כיתות חדשות.</li><li><strong>תב\"ר 928 — קייטנות קיץ (ספט׳ 2025)</strong> — אביטל כהן הצביעה נגד בטענה שרישום \"כל הקודם זוכה\" הוא \"זוועה\" ולא הוגן לילדים עם צרכים מיוחדים, חד-הוריות ומחוננים. עבר ברוב (אביטל נגד).</li><li><strong>תב\"ר 935 — הצטיידות חינוך מיוחד ומתי\"א (פבר׳ 2026)</strong> — ציוד למסגרות חינוך מיוחד. אושר פה אחד.</li></ul>",
