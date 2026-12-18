@@ -61,6 +61,12 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
   @keyframes wbob { 0%,100%{transform:translateY(0)} 50%{transform:translateY(6px)} }
   .wcta { background:var(--accent-soft); border-radius:14px; padding:26px; margin-top:8px; }
   .wcta a { color:var(--accent); font-weight:700; }
+  .wopen { margin-top:18px; }
+  .wopen .r { display:flex; gap:16px; align-items:baseline; padding:11px 0; border-bottom:1px solid var(--line); }
+  .wopen .r:last-child { border-bottom:none; }
+  .wopen .mo { flex:0 0 3.4em; font-size:.82rem; font-weight:700; color:var(--accent); letter-spacing:.04em; }
+  .wopen .tx { flex:1; font-size:.98rem; line-height:1.6; }
+  .wnum { unicode-bidi:isolate; direction:ltr; display:inline-block; }
   @media (prefers-reduced-motion: reduce) {
     .wcard { opacity:1; transform:none; transition:none; }
     .wscroll { animation:none; }
@@ -118,6 +124,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <button data-lang="en">EN</button>
     </div>
   </div>
+</header>
 
 <main>
   <div class="wr" id="wrapped">
@@ -159,6 +166,24 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </section>
 
     <section class="wcard">
+      <div class="wkicker"><span class="inline-toggle-lang"><span data-lang="he">אפרת מתנדבת</span><span data-lang="en">Efrat volunteers</span></span></div>
+      <div class="wbig" data-count="750">0</div>
+      <div class="wlabel"><span class="inline-toggle-lang"><span data-lang="he">מתנדבים רשומים באפרת — לפחות</span><span data-lang="en">registered volunteers in Efrat — at least</span></span></div>
+      <div class="wrow">
+        <div class="c"><div class="n" data-count="545">0</div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">מתנדבים רשומים מעל גיל 20</span><span data-lang="en">registered volunteers over 20</span></span></div></div>
+        <div class="c"><div class="n" data-count="442">0</div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">בני נוער מתנדבים (נתון של כל הגוש)</span><span data-lang="en">teenage volunteers (a Gush-wide figure)</span></span></div></div>
+      </div>
+      <p class="wsub"><span class="inline-toggle-lang">
+        <span data-lang="he">ועדת הרווחה הציגה את הנתונים במועצה ביולי. הם כוללים רק מי שנרשם — לא את כל ההתנדבות הספונטנית. ואת כל המערך הזה ריכזה אישה אחת, בחצי משרה.</span>
+        <span data-lang="en">The welfare committee brought these figures to the council in July. They count only people who registered, not the informal volunteering. And all of it was coordinated by one person in a half-time post.</span>
+      </span></p>
+      <p class="wnote"><span class="inline-toggle-lang">
+        <span data-lang="he">הנתונים מדצמבר 2024, כפי שהוצגו בישיבת 7 ביולי 2026. 442 בני הנוער הם ספירה של גוש עציון כולו; יו"ר ועדת הרווחה העריך שבאפרת לבדה היו "משהו כמו 750".</span>
+        <span data-lang="en">Figures from December 2024, as presented at the 7 July 2026 meeting. The 442 teenagers are a count for all of Gush Etzion; the welfare committee chair estimated Efrat alone at “something like 750”.</span>
+      </span></p>
+    </section>
+
+    <section class="wcard">
       <div class="wkicker"><span class="inline-toggle-lang"><span data-lang="he">מי דיבר הכי הרבה</span><span data-lang="en">Who spoke most</span></span></div>
       <div class="wlist" id="w-speakers"></div>
       <p class="wnote"><span class="inline-toggle-lang">
@@ -175,11 +200,48 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     </section>
 
     <section class="wcard">
+      <div class="wkicker"><span class="inline-toggle-lang"><span data-lang="he">כסף שהגיע מבחוץ</span><span data-lang="en">Money from outside</span></span></div>
+      <div class="wbig sm"><span class="wnum">₪4<span style="font-size:.45em">M</span></span></div>
+      <div class="wlabel"><span class="inline-toggle-lang"><span data-lang="he">בקירוב — מענק משרד התיירות לפרויקט אמות המים</span><span data-lang="en">roughly — the Tourism Ministry grant for the Amot HaMayim project</span></span></div>
+      <div class="wrow">
+        <div class="c"><div class="n"><span class="wnum">₪1.6M</span></div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">חלק המועצה במענק — קמ"ט ארכיאולוגיה הודיע שיממן את כולו, ויותר</span><span data-lang="en">the council’s share of it — the archaeology staff officer said he would fund all of it, and more</span></span></div></div>
+        <div class="c"><div class="n"><span class="wnum">$2.5M</span></div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">תרומה לבריכה — הגיעה במלואה</span><span data-lang="en">donation for the pool — now received in full</span></span></div></div>
+        <div class="c"><div class="n"><span class="wnum">₪300K</span></div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">עודף במרכז הספורט והבריכה ב-2025</span><span data-lang="en">surplus at the sports centre and pool in 2025</span></span></div></div>
+      </div>
+      <p class="wsub"><span class="inline-toggle-lang">
+        <span data-lang="he">גם כל הכסף של מפעל הפיס לבריכה הגיע. ראש המועצה: "ברור שזה עוזר לנו לצמצם את הגרעון שאתם מכירים מבניית הבריכה."</span>
+        <span data-lang="en">The full Mifal HaPayis payment for the pool arrived too. The mayor: “Clearly this helps us reduce the deficit you know about from building the pool.”</span>
+      </span></p>
+      <p class="wnote"><span class="inline-toggle-lang">
+        <span data-lang="he">מקורות: ישיבות 6 בינואר (מרכז הספורט), 10 במרץ (אמות המים) ו-3 בנובמבר (הבריכה).</span>
+        <span data-lang="en">Sources: the 6 January (sports centre), 10 March (aqueducts) and 3 November (pool) meetings.</span>
+      </span></p>
+    </section>
+
+    <section class="wcard">
       <div class="wkicker"><span class="inline-toggle-lang"><span data-lang="he">על מה דיברו</span><span data-lang="en">What they talked about</span></span></div>
       <div class="wlist" id="w-topics"></div>
       <p class="wnote"><span class="inline-toggle-lang">
         <span data-lang="he">לפי מספר הישיבות ב-2026 שבהן עלה הנושא.</span>
         <span data-lang="en">By the number of 2026 meetings in which the subject came up.</span>
+      </span></p>
+    </section>
+
+    <section class="wcard">
+      <div class="wkicker"><span class="inline-toggle-lang"><span data-lang="he">אפרת גדלה</span><span data-lang="en">Efrat has grown</span></span></div>
+      <div class="wbig sm" data-count="20000">0</div>
+      <div class="wlabel"><span class="inline-toggle-lang"><span data-lang="he">תושבים — הגודל שבו רשות מקבלת קו אוטובוס פנימי</span><span data-lang="en">residents — the size at which a town gets its own internal bus line</span></span></div>
+      <p class="wsub"><span class="inline-toggle-lang">
+        <span data-lang="he">ראש המועצה, באוקטובר: "קו פנימי מגיע רק לרשות של 20 אלף תושבים." קו 11 צפוי לצאת לדרך בדצמבר, עם אוטובוס עירוני נמוך — עולים בגובה המדרכה, בשתיים או שלוש דלתות.</span>
+        <span data-lang="en">The mayor, in October: “an internal line is only given to an authority of 20,000 residents.” Line 11 is due to start in December, with a low-floor city bus — level with the pavement, boarding through two or three doors.</span>
+      </span></p>
+      <div class="wrow">
+        <div class="c"><div class="n" data-count="4">0</div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">יציאות בשעה — פעמיים מכיכר התאנה, פעמיים מהדגן</span><span data-lang="en">departures an hour — twice from the Te’ena roundabout, twice from Dagan</span></span></div></div>
+        <div class="c"><div class="n"><span class="wnum">05:00</span></div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">ועד חצות</span><span data-lang="en">until midnight</span></span></div></div>
+      </div>
+      <p class="wnote"><span class="inline-toggle-lang">
+        <span data-lang="he">הקו תוכנן לנובמבר ונדחה לדצמבר (ישיבת 3 בנובמבר).</span>
+        <span data-lang="en">Planned for November, pushed back to December (3 November meeting).</span>
       </span></p>
     </section>
 
@@ -202,6 +264,40 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="c"><div class="n">₪6.73M</div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">העסקה היקרה — נחשון 10</span><span data-lang="en">priciest — Nahshon 10</span></span></div></div>
         <div class="c"><div class="n">זית שמן</div><div class="t"><span class="inline-toggle-lang"><span data-lang="he">הרחוב העסוק ביותר — 7 עסקאות</span><span data-lang="en">busiest street — 7 sales</span></span></div></div>
       </div>
+    </section>
+
+    <section class="wcard">
+      <div class="wkicker"><span class="inline-toggle-lang"><span data-lang="he">חדש ב-2026</span><span data-lang="en">New in 2026</span></span></div>
+      <div class="wopen">
+        <div class="r"><span class="mo"><span class="inline-toggle-lang"><span data-lang="he">ינו׳</span><span data-lang="en">Jan</span></span></span><span class="tx"><span class="inline-toggle-lang">
+          <span data-lang="he">מקום פתוח לבני נוער ב"מקום לצמוח" בזית, אחרי סקר של מועצת הנוער שבו 93% אמרו שהם צריכים מקום לשבת עם החברים. הציפייה הייתה שבחודש הראשון לא יגיעו; ביום חמישי הגיעו 20, ובמוצאי שבת המקום התמלא עד אפס מקום.</span>
+          <span data-lang="en">A drop-in space for teenagers at Makom Litzmoach in Zayit, after a youth-council survey in which 93% said they needed somewhere to sit with friends. The expectation was that nobody would come in the first month; 20 came on the Thursday, and on Saturday night it filled to capacity.</span>
+        </span></span></div>
+        <div class="r"><span class="mo"><span class="inline-toggle-lang"><span data-lang="he">אוק׳</span><span data-lang="en">Oct</span></span></span><span class="tx"><span class="inline-toggle-lang">
+          <span data-lang="he">הפינה החמה בדגן, ליד מרכז האומנים — תשעה חודשי עבודה ויותר מחצי מיליון ש"ח של עמותת Just One Chesed. פתוחה משמונה בבוקר עד שמונה בערב.</span>
+          <span data-lang="en">The warm corner in Dagan, by the Artists Center — nine months of work and over half a million shekels from the Just One Chesed association. Open 8 a.m. to 8 p.m.</span>
+        </span></span></div>
+        <div class="r"><span class="mo"><span class="inline-toggle-lang"><span data-lang="he">אוק׳</span><span data-lang="en">Oct</span></span></span><span class="tx"><span class="inline-toggle-lang">
+          <span data-lang="he">מועדונית של "שלווה" בבית הספר עשה חיל, ל-16 ילדים. לפתיחה הגיעו כ-200 איש.</span>
+          <span data-lang="en">A Shalva after-school club at the Ose Chayil school, for 16 children. About 200 people came to the opening.</span>
+        </span></span></div>
+        <div class="r"><span class="mo"><span class="inline-toggle-lang"><span data-lang="he">נוב׳</span><span data-lang="en">Nov</span></span></span><span class="tx"><span class="inline-toggle-lang">
+          <span data-lang="he">חוגי שחייה בבריכה לכל כיתות ה' בבתי הספר היסודיים של אפרת.</span>
+          <span data-lang="en">Swimming lessons at the pool for every fifth-grade class in Efrat’s primary schools.</span>
+        </span></span></div>
+        <div class="r"><span class="mo"><span class="inline-toggle-lang"><span data-lang="he">נוב׳</span><span data-lang="en">Nov</span></span></span><span class="tx"><span class="inline-toggle-lang">
+          <span data-lang="he">האלוף חתם על התוכנית לגבעה ד'. בפרוטוקול נרשם: "מחיאות כפיים". עכשיו עובדים על התקציב.</span>
+          <span data-lang="en">The general signed the plan for Giva D. The protocol records: “applause.” Next comes finding the budget.</span>
+        </span></span></div>
+        <div class="r"><span class="mo"><span class="inline-toggle-lang"><span data-lang="he">נוב׳</span><span data-lang="en">Nov</span></span></span><span class="tx"><span class="inline-toggle-lang">
+          <span data-lang="he">כביש 60 נקרא מעכשיו "דרך התנ״ך", והשלטים כבר מוצבים.</span>
+          <span data-lang="en">Route 60 is now “Derech HaTanach” — the signs are going up.</span>
+        </span></span></div>
+      </div>
+      <p class="wnote"><span class="inline-toggle-lang">
+        <span data-lang="he">החודש הוא מועד הדיווח בישיבת המועצה.</span>
+        <span data-lang="en">The month is when it was reported at a council meeting.</span>
+      </span></p>
     </section>
 
     <section class="wcard">
