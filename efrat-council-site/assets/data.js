@@ -3194,7 +3194,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn5_6", meeting: "nov5",
-      title: { he: "תב״ר 809", en: "TaBaR 809" },
+      title: { he: "תב״ר 908 — רפורמה ברישוי עסקים", en: "TaBaR 908 — business-licensing reform" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
