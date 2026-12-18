@@ -1,20 +1,25 @@
 // Renders the topics list + search (shared by index.html and index.html)
 (function() {
   const list = document.getElementById('topics-list');
-  const meetingLabels = {
-    feb4:  { he: '4.2.2025',  en: 'Feb 4, 2025' },
-    apr8:  { he: '8.4.2025',  en: 'Apr 8, 2025' },
-    may6:  { he: '6.5.2025',  en: 'May 6, 2025' },
-    jun10: { he: '10.6.2025', en: 'Jun 10, 2025' },
-    jul22: { he: '22.7.2025', en: 'Jul 22, 2025' },
-    sep9:  { he: '9.9.2025',  en: 'Sep 9, 2025' },
-    sep30: { he: '30.9.2025', en: 'Sep 30, 2025' },
-    nov4:  { he: '4.11.2025', en: 'Nov 4, 2025' },
-    dec2:  { he: '2.12.2025', en: 'Dec 2, 2025' },
-    jan6:  { he: '6.1.2026',  en: 'Jan 6, 2026' },
-    feb3:  { he: '3.2.2026',  en: 'Feb 3, 2026' }
-  };
-  COUNCIL_DATA.topics.forEach(t => {
+
+  // Order the list by what a resident is most likely to care about, not by the
+  // order the topics happen to sit in the dataset.
+  //   priority 3 = leads the page (housing, workers, Eitam, water, cleanliness, security)
+  //   priority 2 = substantive council business
+  //   priority 1 = procedural or closed/archival
+  // Within a tier, whatever was discussed most recently comes first.
+  const lastDiscussed = t => (t.meetings || [])
+    .map(id => { const m = COUNCIL_DATA.meetings.find(x => x.id === id); return m ? m.date : ''; })
+    .sort()
+    .pop() || '';
+
+  const orderedTopics = COUNCIL_DATA.topics.slice().sort((a, b) => {
+    const pa = a.priority || 2, pb = b.priority || 2;
+    if (pa !== pb) return pb - pa;
+    return lastDiscussed(b).localeCompare(lastDiscussed(a));
+  });
+
+  orderedTopics.forEach(t => {
     const speakers = t.speakers.map(id => COUNCIL_DATA.members.find(m => m.id === id)).filter(Boolean);
     const speakerPositions = (t.speaker_positions || []).map(sp => {
       const m = COUNCIL_DATA.members.find(x => x.id === sp.speaker_id);

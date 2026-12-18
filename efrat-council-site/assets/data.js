@@ -3541,15 +3541,15 @@ const COUNCIL_DATA = {
   // transcripts (~394K words total): discussion turns matched by topic keywords,
   // extended over the surrounding exchange. Re-run analysis when adding meetings.
   topic_words: {
-    "capital-projects": 19311,
-    "education-youth": 15561,
-    "mall-parking-arnona": 10723,
-    "rabbi-selection": 9191,
+    "capital-projects": 19129,
+    "education-youth": 15030,
+    "mall-parking-arnona": 10058,
+    "rabbi-selection": 9101,
     "youth-dept-review": 9753,
     "social-services": 8507,
-    "credit-sewage": 7950,
-    "budget": 5894,
-    "council-committees": 6910,
+    "credit-sewage": 7708,
+    "budget": 4782,
+    "council-committees": 6838,
     "tamar-water": 5723,
     "palestinian-workers": 5208,
     "budget-rounds": 4475,
@@ -3561,7 +3561,7 @@ const COUNCIL_DATA = {
     "eitam-farm": 1993,
     "synagogue-allocation": 1685,
     "audit-disputes": 1620,
-    "procedure": 2584,
+    "procedure": 2166,
     "youth-prayer": 1344,
     "security-gates": 1335,
     "ev-charging": 1198,
@@ -3569,12 +3569,14 @@ const COUNCIL_DATA = {
     "mifal-hapais": 794,
     "audit-change": 576,
     "mayor-us-trip": 0,
-    "education-director-extension": 0
+    "education-director-extension": 0,
+    "cleanliness": 14720
   },
 
   topics: [
     {
       id: "synagogue-allocation",
+      priority: 2,
       he: "הקצאת קרקע לבית כנסת על גג גן ילדים",
       en: "Synagogue land allocation on a kindergarten roof",
       summary: { he: "המועצה אישרה (7-1) להעביר את גג גן הילדים ברחוב נחמיה לוועדת הקצאות לטובת בית כנסת, לאחר פנייה של אנשי חב\"ד. אריאלה פרי הצביעה נגד מתוך התנגדות עקרונית לערבוב גן ילדים פעיל עם בית כנסת.", en: "The council approved (7-1) transferring the kindergarten roof on Nehemiah St. to the allocations committee for a synagogue, following a request from the local Chabad community. Ariella Perry voted against, opposing on principle the mixing of an active kindergarten with a synagogue." },
@@ -3598,6 +3600,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "mayor-us-trip",
+      priority: 1,
       he: "נסיעת ראש המועצה לארה\"ב",
       en: "Mayor's trip to the USA",
       summary: { he: "ישיבה מיוחדת שכונסה בספטמבר 2025 כדי לאשר את נסיעת ראש המועצה לארה\"ב במסגרת משלחת מועצת יש\"ע לקידום נושא הריבונות. אושר ברוב קולות (9 בעד), אבי חדידה ומנחם שפיץ נמנעו.", en: "A special meeting convened in September 2025 to approve the mayor's trip to the USA as part of a Yesha Council delegation promoting the sovereignty cause. Approved by majority (9 for); Avi Hadida and Menachem Spitz abstained." },
@@ -3618,6 +3621,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "palestinian-workers",
+      priority: 3,
       he: "פועלים פלסטינים במרחב הציבורי",
       en: "Palestinian workers in the public space",
       summary: { he: "האם פועלים פלסטינים נכנסים שוב לאפרת ולעסקים מקומיים? חנני פייגין דרש דיון ציבורי שקוף בנושא; ראש המועצה השיב שמדיניות ההכנסה לאתרי בנייה כבר הוכרזה ושלעת עתה אף חנות לא נעזרה בהיתר.", en: "Are Palestinian workers being permitted back into Efrat businesses? Hanani Feigin demanded a public, transparent discussion; the mayor responded that the construction-site policy was already announced and that, as of the meeting, no shop has used the new shop-and-renovation permission." },
@@ -3642,6 +3646,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "budget",
+      priority: 2,
       he: "תקציב 2026",
       en: "2026 Budget",
       summary: { he: "תקציב 144.258 מיליון ש\"ח, גידול של 20% מ-2023, עם דגש על שיפור פני העיר ונטיעת הכנסות עסקיות. אושר ברוב 7-1.", en: "₪144.258M total budget, 20% growth since 2023, emphasizing city beautification and growing business-tax revenue. Approved 7-1." },
@@ -3666,6 +3671,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "eitam-farm",
+      priority: 3,
       he: "חוות עיטם",
       en: "Eitam Farm",
       summary: { he: "דיון נרחב לבקשת מנחם שפיץ ואבי חדידה על מעמד החווה, התושבים, הישיבה והפעילות בה. החווה מוחזקת מאז 2022, כיום 11 משפחות, ישיבה (15 בחורים), מדרשה (17 בנות), חקלאות וכבשים.", en: "Extensive discussion requested by Menachem Spitz and Avi Hadida about the farm's status. Held since 2022, now home to ~11 families, a yeshiva (~15 students), a women's midrasha (~17), agriculture and livestock." },
@@ -3686,6 +3692,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "audit-disputes",
+      priority: 2,
       he: "דוחות מבקר וקיזוזי חובות",
       en: "Audit reports and debt offsets",
       summary: { he: "הצבעה שנויה במחלוקת 7-4: רוב המועצה אימץ את המלצת ועדת הביקורת למניעת קיזוזי חובות לספקים מול חובות ארנונה, בניגוד לדעת המבקרת. ראש המועצה הצביע נגד.", en: "Split 7-4: a majority adopted the audit committee's recommendation against offsetting supplier debts against property-tax debts, contradicting the (then) auditor's opinion. The mayor voted against." },
@@ -3711,6 +3718,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "ev-charging",
+      priority: 2,
       he: "מדיניות טעינת רכב חשמלי",
       en: "EV charging-station policy",
       summary: { he: "דיון על מדיניות חדשה לעמדות טעינה פרטיות במרחב הציבורי. אושר עם הסרת תנאי 8 השעות. שלמה בן צבי נמנע.", en: "New policy for private EV charging stations on public ground. Approved after the 8-hour rule was removed. Shlomo Ben Tzvi abstained." },
@@ -3738,6 +3746,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "mordot-hazayit",
+      priority: 3,
       he: "מורדות הזית - מאבק תכנוני",
       en: "Mordot HaZayit — planning battle",
       summary: { he: "פרויקט הבנייה הגדול של אפרת תקוע: משרד השיכון אישר לשיווק אך הודיע שחסר 200 מיליון ש\"ח לפיתוח. המועצה דורשת להעביר את הפרויקט אליה.", en: "Efrat's major construction project is stuck: Housing Ministry approved for marketing but reported a ₪200M shortfall. Council demands the project be transferred to it." },
@@ -3762,6 +3771,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "budget-rounds",
+      priority: 2,
       he: "סבבי תקציב — 2025 ו-2026",
       en: "Budget rounds — 2025 and 2026",
       summary: { he: "המועצה הצביעה על תקציב פעמיים בתוך 3 חודשים: עדכון תקציב 2025 בסוף ספטמבר (5-2-2) ותקציב 2026 בינואר (7-1). שניהם היו הצבעות שנויות במחלוקת.", en: "The council voted on budget twice in 3 months: 2025 update in late September (5-2-2) and 2026 budget in January (7-1). Both rounds were contested." },
@@ -3792,6 +3802,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "capital-projects",
+      priority: 2,
       he: "תב\"רים ופרויקטים",
       en: "Capital projects (TaBaRs)",
       summary: { he: "ב-24 הישיבות אושרו 40+ תב\"רים מתועדים. הגדול ביניהם: מרכז ספורט ובריכה ₪39.1 מ' ש\"ח. כולל גם שיקום כבישים (₪11.26M + ₪270K), צנרת (₪2.4M), LPR לשערים, מצלמות, חינוך מיוחד, ומוכנות לחירום.", en: "Across the 24 meetings, 40+ documented TaBaRs were approved. Largest: sports center &amp; pool ₪39.1M. Others include road rehab (₪11.26M + ₪270K), pipes (₪2.4M), LPR gates, cameras, special education, and emergency readiness." },
@@ -3812,6 +3823,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "social-services",
+      priority: 2,
       he: "רווחה והנחות",
       en: "Welfare and discounts",
       summary: { he: "הנחה בארנונה לנכים (תיקון 20), חברים נוספים לוועדת רווחה. שני הסעיפים אושרו פה אחד.", en: "Property-tax disability discount (amendment 20), additional welfare committee members. Both approved unanimously." },
@@ -3836,6 +3848,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "rabbi-selection",
+      priority: 2,
       he: "בחירת רב לאפרת",
       en: "Chief rabbi selection",
       summary: { he: "תהליך בחירת רב לאפרת. אסיפת הבחירה: 24 חברים (4 נציגי מועצה + 8 נציגי השר + 8 נציגי ציבור). 50 מועמדים נרשמו כנציגי ציבור.", en: "Process for selecting Efrat's chief rabbi. Selection assembly: 24 members (4 council reps + 8 ministerial + 8 public). 50 candidates registered as public reps." },
@@ -3854,6 +3867,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "credit-sewage",
+      priority: 2,
       he: "אשראי וחוקי עזר",
       en: "Credit & by-laws",
       summary: { he: "חידוש מסגרת אשראי ₪5.5M, חוק עזר אגרת ביוב 2026, חוק עזר היטל שמירה 2026-2029. כולם אושרו פה אחד.", en: "₪5.5M credit facility renewal, 2026 sewage by-law, 2026-2029 watch-tax by-law. All approved unanimously." },
@@ -3876,6 +3890,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "tamar-water",
+      priority: 3,
       he: "משבר המים בשכונת תמר",
       en: "Tamar neighborhood water crisis",
       summary: { he: "בימי שישי בין 13:00 ל-16:00 לחץ המים בשכונת תמר צונח מ-4.5 ל-1 אטמוספירות. לפי המהנדס היה צריך להקדים בריכת מים — אך הוחלט לאכלס תחילה.", en: "On Fridays between 1-4pm, water pressure in the Tamar neighborhood drops from 4.5 to 1 atmospheres. Per the engineer, a reservoir should have been built first — but the council chose to populate the neighborhoods anyway." },
@@ -3897,6 +3912,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "mifal-hapais",
+      priority: 2,
       he: "מפעל הפיס - כסף שנשכח",
       en: "Mifal HaPais — forgotten money",
       summary: { he: "בפגישה במפעל הפיס נחשפו שני דברים: מיליון ש\"ח שמחכה לקבלה משנת 2022, ועוד 1.84 מיליון שמוצע כמקדמה לצמצום הגירעון. \"כמה דברים כאלה עוד יש?\"", en: "A visit to the national lottery revealed two things: over ₪1M waiting to be claimed from a 2022 grant, plus another ₪1.84M offered as an advance to reduce the deficit. \"How many other such things are there?\"" },
@@ -3920,6 +3936,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "efrat-beclick",
+      priority: 2,
       he: "אפרת בקליק - הקניון הדיגיטלי",
       en: "Efrat BeClick — the digital marketplace",
       summary: { he: "פרויקט הדגל של המחלקה לקידום עסקים: אפליקציה וקניון דיגיטלי לעסקים מקומיים. מומן ממענק של משרד הפנים.", en: "Flagship project of the business-promotion department: an app and digital marketplace for local businesses, funded by an Interior Ministry grant." },
@@ -3936,6 +3953,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "audit-change",
+      priority: 1,
       he: "מבקרת חדשה למועצה",
       en: "New council auditor",
       summary: { he: "נעה דניאל הוצגה כמבקרת חדשה לאחר תקופה ארוכה ללא מבקר — ליקוי שצוין בדוח משרד הפנים. היא משמשת גם מבקרת בקריית ארבע-חברון.", en: "Noa Daniel was introduced as the new auditor after a long period without one — a deficiency flagged in the Interior Ministry's report. She also serves as auditor for the Kiryat Arba-Hebron council." },
@@ -3952,6 +3970,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "security-gates",
+      priority: 3,
       he: "אבטחה ומערכות בשערים",
       en: "Security and gate systems",
       summary: { he: "תב\"ר 929 — מערכות זיהוי לוחיות רישוי (LPR) לשערי היישוב, ותב\"ר 934 — מצלמות ומרכיבים טכנולוגיים נוספים. שניהם אושרו פה אחד.", en: "TaBaR 929 — license-plate recognition (LPR) systems at settlement gates, and TaBaR 934 — additional cameras and tech components. Both approved unanimously." },
@@ -3970,6 +3989,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "procedure",
+      priority: 1,
       he: "פרוטוקול ודיני נוהל",
       en: "Procedure and protocol discipline",
       summary: { he: "ויכוחים חוזרים על איכות רישום הפרוטוקול, על ההבדל בין 'נמנע' ל'לא משתתף', ועל הזמנת חברי מועצה לישיבות הכנה.", en: "Recurring debates over protocol-transcription quality, the difference between 'abstain' and 'not participating,' and inviting members to prep meetings." },
@@ -3992,6 +4012,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "council-committees",
+      priority: 1,
       he: "ועדות ונציגי ציבור",
       en: "Committees and public representatives",
       summary: { he: "מינויים בוועדות: יו\"ר ועדת תחבורה, נציגי הנהגת הורים בוועדת חינוך, חברים נוספים לוועדת רווחה, ו-8 נציגי ציבור לבחירת רב.", en: "Committee appointments: Transportation chair, parent reps on Education, additional welfare-committee members, 8 public reps for rabbi selection." },
@@ -4012,6 +4033,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "youth-prayer",
+      priority: 1,
       he: "ענייני קהילה ותפילה",
       en: "Community and ceremonial items",
       summary: { he: "תפילה לחללים ולחטופים, דברי תורה, אישור פרוטוקולים.", en: "Opening prayers, Torah teachings, protocol approvals." },
@@ -4034,6 +4056,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "welfare-dept-review",
+      priority: 1,
       he: "סקירת מחלקת רווחה",
       en: "Welfare department review",
       summary: { he: "סקירת פעילות מחלקת הרווחה ותכניות לשנת 2025, שהוצגה בישיבת ינואר 2025.", en: "Review of welfare department activities and plans for 2025, presented at the January 2025 meeting." },
@@ -4052,6 +4075,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "youth-dept-review",
+      priority: 2,
       he: "סקירת מחלקת נוער",
       en: "Youth department review",
       summary: { he: "סקירת פעילות מחלקת הנוער ותכניות לשנת 2025, שהוצגה בישיבת דצמבר 2024.", en: "Review of youth department activities and plans for 2025, presented at the December 2024 meeting." },
@@ -4070,6 +4094,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "budget-2025-approval",
+      priority: 1,
       he: "אישור תקציב 2025",
       en: "Budget 2025 approval",
       summary: { he: "הישיבה הדחופה של דצמבר 23 כונסה לשם אישור תקציב 2025. כל 11 חברי המועצה נכחו.", en: "The extraordinary December 23 meeting was convened solely to approve the 2025 budget. All 11 council members were present." },
@@ -4090,6 +4115,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "social-solidarity",
+      priority: 1,
       he: "סולידריות חברתית",
       en: "Social solidarity",
       summary: { he: "דיון בהעמקת תחושת הסולידריות החברתית בקהילת אפרת בתקופת המלחמה.", en: "Discussion on deepening community solidarity in Efrat during wartime." },
@@ -4110,6 +4136,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "education-director-extension",
+      priority: 1,
       he: "הארכת כהונת מנהל חינוך",
       en: "Extension of education director term",
       summary: { he: "הצעה לאישור הארכת כהונת מנהל החינוך, שעלתה בישיבת ינואר 2025.", en: "Proposal to extend the education director's term, raised at the January 2025 meeting." },
@@ -4130,6 +4157,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "education-youth",
+      priority: 2,
       he: "חינוך ונוער",
       en: "Education & youth",
       summary: { he: "נושא חוזר בכל 14 הישיבות: מינויי מנהלי חינוך, סקר מועצת הנוער, תב\"ר לתנועת העזרא, מחלוקת הקייטנות, מכינת נטע שורק, וסקירת שנת הלימודים. אחד הנושאים הבולטים בסדר היום.", en: "A recurring thread across the meetings: education director appointments, a youth-council needs survey, Ezra Youth Movement funding, a contested summer-camp TaBaR, Netah Sorek pre-army academy, and the school-year opening review." },
@@ -4152,6 +4180,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "mall-parking-arnona",
+      priority: 2,
       he: "ארנונת חניון הקניון (בזית)",
       en: "Mall-parking property tax (Bazit)",
       summary: { he: "ביוני 2024 אישרה המועצה תעריף ארנונה מוזל לחניון המקורה בקניון אפרת סנטר (בזית) כדי להקל על בעלי העסקים. עודד רביבי הצביע נגד ואבי חדידה נמנע — וחזר לנושא פעמיים (אוקטובר ונובמבר 2024) בטענה שההנחה צריכה להגיע גם לתושבים ולא רק לעסקים.", en: "In June 2024 the council approved a reduced property-tax tariff for the covered parking lot at the Efrat Center (Bazit) mall to ease costs for shop owners. Oded Ravivi voted against and Avi Hadida abstained — and Hadida brought it back twice (October and November 2024), arguing the discount should also reach residents, not only businesses." },
@@ -4174,6 +4203,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "post-election-2024",
+      priority: 1,
       he: "צוהר 2024: מינויים, ארנונה ותקציב אחרי הבחירות",
       en: "Post-election 2024: appointments, property tax and budget",
       summary: { he: "מיד אחרי הבחירות התכנסה המועצה ב-25 ביוני 2024 לשלוש ישיבות מיוחדות ברצף — מינוי יו״רים ודירקטוריונים, מינוי צורי דותן לסגן, תוספת ארנונה חריגה ואישור תקציב 2024. בכולן נחשף קו שבר ברור: קואליציה של שישה (דובי שפלר, צורי דותן, חנני פייגין, אביטל כהן, אריאלה פרי וישי פליישר) מול גוש אופוזיציה (עודד רביבי, שלמה בן צבי, אבי חדידה ותמר עמר).", en: "Right after the elections, the council met on June 25, 2024 for three back-to-back special meetings — appointing committee and board chairs, naming Tzuri Dotan deputy mayor, levying an exceptional property-tax surcharge, and approving the 2024 budget. All revealed a clear fault line: a six-member coalition (Dovi Shefler, Tzuri Dotan, Hanani Feigin, Avital Cohen, Ariella Perry and Yishai Fleisher) against an opposition bloc (Oded Ravivi, Shlomo Ben Tzvi, Avi Hadida and Tamar Amar)." },
@@ -4196,6 +4226,31 @@ const COUNCIL_DATA = {
           position: { he: "נמנעה במינויים והצביעה נגד התקציב; אמרה שבתקציב שהיא מאשרת לא ברור לאן הכסף הולך.", en: "Abstained on the appointments and voted against the budget; said that in the budget she was asked to approve it was unclear where the money goes." } }
       ]
     },
+    {
+      id: "cleanliness",
+      priority: 3,
+      he: "ניקיון, גינון ושפ\"ע",
+      en: "Cleanliness, landscaping and sanitation",
+      summary: { he: "ניקיון הוא מהנושאים שחוזרים הכי הרבה לשולחן המועצה — מניקיון בתי הספר, דרך גינון ופארקים וכלבים משוטטים, ועד מחזור. באוקטובר 2026 הגיעו ארבע תושבות למליאה כדי לדבר על הניקיון בעשה חיל, וחודש לאחר מכן נמנתה חריגה בהוצאות הניקיון כאחת מסיבות הגירעון של ₪1.29 מיליון במחצית הראשונה של 2026.", en: "Cleanliness is one of the subjects that returns most often to the council table — from school cleaning, through landscaping, parks and stray dogs, to recycling. In October 2026 four residents came to the plenum to speak about cleaning at the Ose Chayil school, and a month later an overrun on cleaning costs was named as one of the causes of the ₪1.29M deficit in the first half of 2026." },
+      meetings: ["oct8", "nov5", "jan6", "mar4", "oct6", "nov3"],
+      speakers: ["avital-cohen", "talia-marcus", "dovi-shefler", "dana-spiegel", "menachem-spitz"],
+      detail: { he: "הנושא נוגע בשלושה מעגלים שונים. <strong>בתי הספר:</strong> באוקטובר 2026 הוזמנו ארבע תושבות להציג את מצב הניקיון בעשה חיל: מנקה אחת בלבד לארבע שעות בבוקר על פני שטח גדול, שירותים שאינם נקיים, ובית ספר שנמצא לעיתים בבוקר פתוח ומואר. הגזבר הסביר שמשרד החינוך מתקצב ניקיון לפי מספר תלמידים וכיתות תקן ולא לפי שטח, ולכן המועצה מממנת שם יותר מפי שניים מהתקן. <strong>המרחב הציבורי:</strong> באוקטובר 2024 ביקשה טליה מרכוס דיון בניקיון הפארקים, בגינון ובכלבים המשוטטים, ובנובמבר 2024 הציג אורי צדוק את אגף שפ\"ע ואת תקציבו. <strong>העלות:</strong> במרץ 2025 אושר תב\"ר מרכז מחזור (₪240 אלף מהמשרד להגנת הסביבה ועוד ₪26 אלף מאצ׳ינג), ובנובמבר 2026 מנה הגזבר חריגה גדולה בהוצאות הניקיון — בשטחים הפתוחים ובמוסדות החינוך — כאחת הסיבות לגירעון החציוני.", en: "The subject touches three separate circles. <strong>Schools:</strong> in October 2026 four residents were invited to describe the state of cleaning at the Ose Chayil school — a single cleaner for four morning hours across a large campus, toilets that are not clean, and a building sometimes found open and lit in the morning. The treasurer explained that the Education Ministry funds cleaning by pupil and classroom count rather than by floor area, so the council funds more than double the standard there. <strong>The public realm:</strong> in October 2024 Talia Marcus asked for a discussion of park cleanliness, landscaping and stray dogs, and in November 2024 Uri Tzadok presented the sanitation department and its budget. <strong>The cost:</strong> in March 2025 a recycling-centre capital budget was approved (₪240K from the Environmental Protection Ministry plus ₪26K of matching), and in November 2026 the treasurer named a large overrun on cleaning — in open areas and in school buildings — as one of the causes of the half-year deficit." },
+      speaker_positions: [
+        {
+          speaker_id: "avital-cohen",
+          position: { he: "הובילה את הדיון מול התושבות וחידדה שהמועצה מספקת שעות ניקיון על חשבונה מעבר לתקן משרד החינוך.", en: "Led the exchange with the residents and pinned down that the council funds cleaning hours out of its own pocket beyond the Education Ministry standard." },
+          quote: { he: "חריגה משמעותית שהמועצה מספקת יותר שעות על חשבונה.", en: "A significant excess — the council supplies more hours at its own expense." }
+        },
+        {
+          speaker_id: "talia-marcus",
+          position: { he: "ביקשה את הדיון על ניקיון הפארקים, הגינון והכלבים המשוטטים באוקטובר 2024.", en: "Requested the October 2024 discussion of park cleanliness, landscaping and stray dogs." }
+        },
+        {
+          speaker_id: "dovi-shefler",
+          position: { he: "הזמין את התושבות למליאה והבהיר שהקושי בניקיון אינו חדש ואינו פשוט מאז המלחמה.", en: "Invited the residents to the plenum and acknowledged the cleaning difficulty is neither new nor simple since the war." }
+        }
+      ]
+    }
   ],
 
   // Notable on-record quotations (paraphrased translations from the Hebrew, kept short)
