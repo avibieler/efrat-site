@@ -1,0 +1,212 @@
+# Harei Efrat — project guide
+
+Volunteer bilingual (Hebrew/English) transparency site for the Efrat local
+council, at **hareiefrat.com**. Built from official council protocols, Israel
+Land Registry data and WhatsApp real-estate groups.
+
+Deployed to Vercel from GitHub (`avibieler/efrat-site`, branch `main`).
+**Pure static — no build step, no framework, no package.json.** Pushing to
+`main` deploys.
+
+Site root is `efrat-council-site/`. The repo root also holds the raw WhatsApp
+export folders (`נדל_ן *`) used for the real-estate supply chart.
+
+---
+
+## Layout
+
+```
+efrat-council-site/
+  index.html              homepage — election countdown, latest-meeting strip,
+                          two topic bar charts, then the topic list
+  meetings.html           all meetings, newest first, collapsible agenda + votes
+  members.html            member index;  members/<id>.html  per-member profiles
+  alignment.html          full vote matrix, every vote × every member
+  real-estate.html        land-registry prices (top) + WhatsApp supply (bottom)
+  budget-2026.html        2026 budget & demographics
+  wrapped-2026.html       scroll-through year in review
+  about.html contact.html
+  assets/
+    data.js               ← the whole dataset. Single source of truth.
+    app.js                EfratSite helpers + the language toggle
+    style.css
+    topics-render.js      homepage topic list + search
+    member-profile.js     renders members/<id>.html
+    housing-data.js  housing-chart.js     land-registry sales
+    supply-data.js   supply-chart.js      WhatsApp listings
+    population-data.js population-chart.js
+    outage-data.js   outage-calendar.js
+  meetings - reference/   the source protocol PDFs
+```
+
+`assets/data.js` defines one global, `COUNCIL_DATA`, with keys in this order:
+`metadata`, `members[]`, `meetings[]`, `votes[]`, `topic_words{}`, `topics[]`,
+`key_moments[]`.
+
+Current scale: **36 meetings, 270 agenda items, 217 votes, 17 members,
+30 topics.** Keep `metadata.meetings_analyzed` in step with `meetings.length`.
+
+---
+
+## The bilingual convention — read this before editing any page
+
+Every user-visible string exists twice, wrapped in a toggle:
+
+```html
+<span class="inline-toggle-lang">
+  <span data-lang="he">עברית</span><span data-lang="en">English</span>
+</span>
+```
+
+CSS hides both and reveals one by a class on the wrapper (`.he` or `.en`).
+Use `.toggle-lang` for block-level pairs, `.inline-toggle-lang` for inline.
+Language is persisted in `localStorage['efrat-lang']`, default `he`.
+
+Three rules that matter:
+
+1. **Never put an inline `display:` on a toggle wrapper.** It overrides the
+   hiding rule and both languages render at once. This has broken the site before.
+2. **Anything injected by JS after load needs the language class applied**, e.g.
+   `document.querySelectorAll('.toggle-lang, .inline-toggle-lang').forEach(el => el.classList.add(saved))`.
+3. Hebrew is the default and the page is RTL. Check both directions.
+
+English uses the transliterations residents actually say — **shmira** (not
+"guard levy" or "watch tax"), **arnona**, **TaBaR** — not literal translations.
+
+---
+
+## Traps that have cost real time
+
+**1. Writing large files can corrupt them.** Writing `data.js` (≈500 KB)
+directly has intermittently truncated it mid-string or injected null bytes.
+Build to a scratch path, `node --check` it, then copy into place. Always
+verify after writing, whatever the surface.
+
+**2. Hebrew gershayim.** `תב"ר`, `יו"ר`, `מנכ"ל` contain a quote. The file
+mixes the ASCII `"` (escaped `\"` inside JS strings) and the Hebrew gershayim
+`״` (U+05F4, needs no escaping). **Check which one a string uses before
+matching on it** — they look almost identical and a wrong guess silently
+fails or produces invalid JS.
+
+**3. Don't bracket-walk to find the end of an array.** Topic and agenda text
+contains `[` and `]`, so depth-counting from `topics: [` lands in the wrong
+place. Anchor on the next top-level key instead (`\n  key_moments:`), then
+walk back.
+
+**4. RTL digit reversal in the 2024 data.** TaBaR numbers were stored
+reversed — 493 as 394, 773 as 377, 905 as 509. All known cases are fixed, but
+**verify any number against the protocol before trusting it.** A reversed
+budget number makes the record unusable for anyone looking it up.
+
+**5. Member attendance anchors move.** `attendance` and `speaker_turns` are
+flat objects keyed by meeting id, and new meetings are appended, so the *last*
+key changes every time. Assert on it rather than hard-coding.
+
+**6. Trailing commas make array holes.** Inserting after an element that
+already has a trailing comma produces `},,` — a `null` entry. Check with
+`arr.filter(x => !x).length === 0`.
+
+---
+
+## Verify before every commit
+
+```bash
+node --check assets/*.js                     # each file individually
+```
+Then parse `data.js` and assert:
+- counts: meetings / votes / members / topics match expectations
+- no agenda item missing `details.he` or `details.en`
+- no topic pointing at a non-existent meeting or member
+- no `<`, `>` or `&` in text that gets interpolated into `innerHTML`
+- every `.html` ends with `</html>`; no null bytes anywhere
+
+A render check is worth it for anything touching the templates: rebuild the
+innerHTML string the page builds, confirm tags balance and no text was lost.
+
+---
+
+## Common jobs
+
+### Adding a meeting
+
+1. `pdftotext -layout "meetings - reference/<file>.pdf" out.txt`, then strip
+   RTL control chars (`U+200E/200F/202A–202E/2066–2069`).
+2. Pull agenda items, decisions, attendance, speaker turns per member.
+3. Insert the meeting object and its votes into `data.js`.
+4. Add the new meeting id to `attendance` **and** `speaker_turns` for **all 17
+   members** — including former members, who get `false` / `0`.
+5. Wire the meeting into the relevant `topics[].meetings`.
+6. Bump `metadata.meetings_analyzed` and `date_range.to` if newer.
+7. Update the counts that are hard-coded elsewhere: `about.html` source lists
+   (Hebrew **and** English), `alignment.html` (3 places), `meetings.html` schema.
+8. Recompute `topic_words`.
+
+Decisions read `פה אחד` / `Unanimous`, or
+`עבר ברוב קולות; נגד: X` / `Passed by majority; against: X`.
+Vote positions are `for | against | abstain | not_voting | absent`.
+
+### Recomputing topic_words
+
+`topicwords2.py` (kept in the working-session outputs, not the repo) attributes
+transcript words to topics by keyword, **scoped to each topic's own meetings** —
+that scoping is what keeps generic words like מים or ועדה from over-attributing.
+It runs over a corpus of cleaned transcripts, one per meeting id.
+
+Caveat worth knowing: the Sept 26 2025 protocol is a **scanned image**, so it
+yields no text and sits outside the corpus. That's why `mayor-us-trip` shows
+0 estimated words.
+
+### Refreshing real-estate data
+
+`nadlan.gov.il` is a client-rendered SPA — `web_fetch` returns an empty shell,
+so this needs a real browser. Efrat is settlement id **3650**.
+
+- Keep only `דירה בבית קומות` and `דירת גן`. Cottages and shops are excluded.
+- **Exclude the gush 6705 twins.** The registry records some new-build sales
+  twice — once against the building parcel (63650) and once against the land
+  parcel (6705), same price, a day apart, type `לא ידוע`. Only the first is real.
+- Diff the whole recent window, not just the tail: deals are registered late
+  and appear *behind* the last date you pulled.
+
+### Date formats
+
+ISO in the data (`2026-11-03`). `EfratSite.fmtDate` renders `03-11-26`;
+`fmtDateFull(iso, lang)` renders `3-Nov-2026` / `3 בנוב׳ 2026` and is used on
+the alignment page, where month names avoid dd/mm vs mm/dd ambiguity.
+
+### Homepage topic ordering
+
+Each topic has `priority`: **3** leads the page (housing, Palestinian workers,
+Eitam, water, cleanliness, security), **2** is substantive council business,
+**1** is procedural or closed. Within a tier, most recently discussed first.
+
+---
+
+## Editorial stance
+
+It's a transparency site, so the record has to be defensible:
+
+- Every claim traceable to a protocol. Quote rather than characterise where
+  the wording matters.
+- State what the source says, including when it's unflattering or unresolved.
+- Where a figure is an estimate, say so visibly — the member focus summaries
+  and the topic word counts both carry a caveat explaining the method.
+- Calibrate confidence to evidence. A member who speaks little gets a
+  description of that pattern, not an invented focus area.
+- Don't infer beyond the record. A past error here removed a real council
+  member on an inference from a farewell speech; it took protocols from the
+  user to catch.
+
+---
+
+## Open items
+
+- **Sept 1, 2026 meeting is missing.** Referenced by the Oct 6 protocol, which
+  approves it. Avi is chasing the transcript from a council member. It will be
+  meeting 37.
+- `fmtDate` renders dashes (`03-11-26`) though dd/mm/yy was originally asked
+  for; deliberate change at some point, unconfirmed.
+- Queued: Reddit-style topic upvotes (Upstash Redis + a Vercel serverless
+  function in `api/`, IP-hash dedup — the repo is public, so the token must
+  live in Vercel env vars); a "how well do you know Efrat" quiz; polish on
+  `wrapped-2026.html`.
