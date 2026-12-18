@@ -218,14 +218,34 @@ const COUNCIL_DATA = {
       absent: ["Avi Hadida", "Yishai Fleisher", "Shlomo Ben Tzvi"],
       total_speaker_turns: 210,
       agenda: [
-        { num: 1, he: "אישור פרוטוקולים קודמים", en: "Approval of previous protocols",
-          details: { he: "אושרו פרוטוקולים של ישיבות קודמות פה אחד.", en: "Previous meeting protocols approved unanimously." } },
-        { num: 2, he: "סקירת מחלקת נוער", en: "Youth department review",
-          details: { he: "הוצגה סקירה מקיפה של פעילות מחלקת הנוער ותכניות לשנת 2025.", en: "Comprehensive review of youth department activities and plans for 2025." } },
-        { num: 3, he: "דיון בסולידריות חברתית", en: "Social solidarity discussion",
-          details: { he: "דיון בהעמקת תחושת הסולידריות החברתית בקהילת אפרת בעת המלחמה.", en: "Discussion on strengthening community solidarity in Efrat during the war." } },
-        { num: 4, he: "תב\"רים שונים", en: "Various capital budgets",
-          details: { he: "אושרו מספר תב\"רים פה אחד.", en: "Several capital budgets approved unanimously." } }
+        { num: 1, he: "דבר תורה", en: "Torah teaching",
+          details: { he: "ראש המועצה על פרשת ויצא וחלום הסולם: \"והנה סולם מוצב ארצה וראשו מגיע השמימה\". הוא שאל שאלה תחבירית — מדוע נכתב \"השמימה\" ולא \"לשמים\" — והציע שהכיוון, השאיפה כלפי מעלה, הוא הסמל; אך מיד לאחר החלום מפנה הקדוש ברוך הוא את יעקב חזרה אל הארץ ואל המעשה.", en: "The mayor on Parashat Vayetze and the dream of the ladder: \"and behold a ladder set up on the earth, and its top reaching toward heaven.\" He raised a grammatical question — why \"toward heaven\" rather than \"to heaven\" — and suggested that the direction, the aspiration upward, is the symbol; yet immediately after the dream God turns Jacob back to the land and to action." } },
+        { num: 2, he: "תפילה לשלום הפצועים והחטופים", en: "Prayer for the wounded and the hostages",
+          details: { he: "טליה דיטשר מרכוס הקריאה את התפילה לשלום השבויים והחטופים.", en: "Talia Ditcher Marcus read the prayer for the captives and the hostages." } },
+        { num: 3, he: "הצגת אגף הנוער והצעירים — אברהם פולק", en: "Youth and young-adults department — Avraham Polak",
+          details: { he: "אברהם פולק, מנהל מטות הנוער והצעירים, פתח בשאלה לחברי המליאה על הדילמה החינוכית של זוג צעיר עם ילד ראשון, וניהל את הסקירה כדיון פתוח ולא כמצגת חד-כיוונית — לדבריו היתרון של זוג צעיר הוא ש\"הם לא מקובעים\". הסקירה כיסתה את פעילות מטה הנוער ומטה הצעירים ואת התוכניות לשנת 2025. ללא הצבעה.", en: "Avraham Polak, who heads both the youth and the young-adults units, opened by asking plenum members about the educational dilemma facing a young couple with their first child, and ran the review as an open discussion rather than a one-way presentation — the advantage of a young couple, he said, being that \"they are not set in their ways.\" The review covered the work of both units and their plans for 2025. No vote." } },
+        { num: 4, he: "מינוי יו\"רים וחברי ועדות", en: "Appointing committee chairs and members",
+          details: { he: "אושר פה אחד מינוי יושבי ראש וחברי הוועדות. הרכב ועדת ההנהלה אושר ברוב קולות — אביטל כהן הצביעה נגד.", en: "The appointment of committee chairs and members was approved unanimously. The composition of the executive committee passed by majority — Avital Cohen voted against." } },
+        { num: 5, he: "הצבעה על מינוי חברי המועצה הדתית", en: "Vote on religious council members",
+          details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
+        { num: 6, he: "הצבעה על חברי ועדת החינוך", en: "Vote on education committee members",
+          details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
+        { num: 7, he: "אישור פרוטוקול ישיבת המליאה 15.4.2024", en: "Approval of the 15/04/24 plenum protocol",
+          details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
+        { num: 8, he: "אישור פרוטוקול ישיבת המליאה 5.11.2024", en: "Approval of the 05/11/24 plenum protocol",
+          details: { he: "אושר ברוב קולות; חנני פייגין, צורי דותן ואביטל כהן הצביעו נגד.", en: "Approved by majority; Hanani Feigin, Tzuri Dotan and Avital Cohen voted against." } },
+        { num: 9, he: "הארכת תוקף חוקי עזר אגרת והיטל ביוב עד 30.6.2025", en: "Extending the sewage fee and levy by-laws to 30/06/2025",
+          details: { he: "אושרה פה אחד הארכה זמנית של חוקי העזר עד 30 ביוני 2025.", en: "A temporary extension of the by-laws to 30 June 2025 was approved unanimously." } },
+        { num: 10, he: "החלפת מורשה חתימה — חטיבה צעירה", en: "Change of signatory — the junior division school",
+          details: { he: "יהודית גבל מחליפה את שרה שוקרון כמורשית חתימה בבית הספר. אושר פה אחד.", en: "Yehudit Gabel replaces Sara Shukrun as a signatory at the school. Approved unanimously." } },
+        { num: 11, he: "תב\"רים", en: "Capital budgets",
+          details: { he: "אושרו פה אחד שני תב\"רים: 909 — שיקום חמ\"לי צח\"ש אפרת, ו-910 — פיתוח יחידות צעירים.", en: "Two capital budgets were approved unanimously: 909 — rehabilitating Efrat’s emergency operations rooms, and 910 — developing young-adult housing units." } },
+        { num: 12, he: "אישור נתן ירון כחבר ועדת התנועה", en: "Approving Natan Yaron to the traffic committee",
+          details: { he: "אושר ברוב קולות; צורי דותן הצביע נגד.", en: "Approved by majority; Tzuri Dotan voted against." } },
+        { num: 13, he: "עדכוני ראש מועצה", en: "Mayor’s updates",
+          details: { he: "עדכונים שוטפים של ראש המועצה.", en: "The mayor’s routine updates." } },
+        { num: 14, he: "נושאים חברתיים בחברה הישראלית — טליה מרכוס ורננה פרל חסדאי", en: "Social issues in Israeli society — Talia Marcus and Renana Perl Chasdai",
+          details: { he: "טליה מרכוס הציגה נושא שבנתה \"ממש מאפס\" יחד עם רננה פרל חסדאי, שנעדרה בשל מחלה, בסיוע נילי רשלבך. השאלה שהעמידה במרכז: האם למועצה יש תפקיד או מחויבות לעסוק בנושאים חברתיים בוערים בישראל — ולא רק בהקשר המלחמה. צורי דותן השיב שההגדרה של \"חברתי\" תלויה מאוד בתקופה, ושיש נושאים שלמועצה דווקא טוב שלא להתערב בהם. דיון, ללא הצבעה פורמלית.", en: "Talia Marcus presented a subject she had built \"entirely from scratch\" with Renana Perl Chasdai, who was absent through illness, with help from Nili Reshelbach. The question she put at its centre: does the council have a role or an obligation to engage with pressing social issues in Israel — and not only in the context of the war. Tzuri Dotan replied that what counts as \"social\" depends very much on the period, and that there are subjects the council is better off not entering. A discussion, with no formal vote." } }
       ]
     },
     {
@@ -238,7 +258,7 @@ const COUNCIL_DATA = {
       total_speaker_turns: 134,
       agenda: [
         { num: 1, he: "אישור תקציב 2025", en: "Budget 2025 approval",
-          details: { he: "אושר תקציב 2025 בהצבעה. כל חברי המועצה נכחו.", en: "Budget 2025 approved by vote. All council members were present." } }
+          details: { he: "ישיבה שלא מן המניין שכונסה לאישור תקציב 2025 בלבד, ובה נכחו כל 11 חברי המועצה. התקציב אושר על מסגרת של ₪138.66 מיליון ותקן של 233.45 משרות. ההצבעה נחלקה: 8 בעד, 2 נגד — אבי חדידה ושלמה בן צבי — וישי פליישר, שהשתתף בזום, לא השתתף בהצבעה.", en: "An extraordinary meeting convened solely to approve the 2025 budget, attended by all 11 council members. The budget was approved at a framework of ₪138.66M and a staffing establishment of 233.45 posts. The vote was split: 8 in favour, 2 against — Avi Hadida and Shlomo Ben Tzvi — while Yishai Fleisher, taking part over Zoom, did not vote." } }
       ]
     },
     {
@@ -250,14 +270,28 @@ const COUNCIL_DATA = {
       absent: ["Hanani Feigin", "Avi Hadida", "Shlomo Ben Tzvi"],
       total_speaker_turns: 220,
       agenda: [
-        { num: 1, he: "אישור פרוטוקולים קודמים", en: "Approval of previous protocols",
-          details: { he: "אושרו פרוטוקולים של ישיבות קודמות.", en: "Previous meeting protocols approved." } },
-        { num: 2, he: "סקירת מחלקת רווחה", en: "Welfare department review",
-          details: { he: "סקירת פעילות מחלקת הרווחה ותכניות לשנת 2025.", en: "Welfare department activity review and plans for 2025." } },
-        { num: 3, he: "הארכת כהונת מנהל חינוך", en: "Extension of education director term",
-          details: { he: "הוצע ואושר הארכת כהונת מנהל החינוך.", en: "Extension of the education director's term proposed and approved." } },
-        { num: 4, he: "תב\"רים שונים", en: "Various capital budgets",
-          details: { he: "אושרו מספר תב\"רים פה אחד.", en: "Several capital budgets approved unanimously." } }
+        { num: 1, he: "דבר תורה", en: "Torah teaching",
+          details: { he: "צורי דותן על פרשת ויגש. הוא פתח בכך ש\"לפעמים מבאס שאנחנו יודעים את הסוף של הסיפור\" — הפרשה הקודמת נעצרת בשיא המתח, כשהגביע נמצא בשקו של בנימין והוא נעצר, ורק עכשיו מגיע ההמשך.", en: "Tzuri Dotan on Parashat Vayigash. He opened by remarking that \"sometimes it is a shame we know how the story ends\" — the previous portion breaks off at the height of the tension, with the goblet found in Benjamin’s sack and Benjamin seized, and only now does the continuation arrive." } },
+        { num: 2, he: "תפילה לשלום הפצועים והחטופים", en: "Prayer for the wounded and the hostages",
+          details: { he: "הוקראה התפילה לשלום הפצועים, השבויים והחטופים. הישיבה נפתחה בברכה לישי פליישר, ששב למליאה \"במתכונת מצומצמת\" לאחר תקופת היעדרות.", en: "The prayer for the wounded, the captives and the hostages was read. The meeting opened with a welcome back to Yishai Fleisher, returning to the plenum \"in a reduced format\" after a period of absence." } },
+        { num: 3, he: "סקירת האגף לשירותים חברתיים — יהודית אפללו", en: "Social services department review — Yehudit Aflalo",
+          details: { he: "יהודית אפללו, שצמחה בתוך האגף — תחילה ראש צוות ואחר כך סגנית — הציגה את עבודת האגף לשירותים חברתיים בישיבתה הראשונה כמנהלת. באגף 42 עובדים, מתוכם 33 עובדים סוציאליים, וכמעט כולם בחלקיות משרה. השירות הפסיכולוגי החינוכי (שפ\"ח) אינו שייך לאגף אלא לחינוך. נכון לסוף השנה הלועזית מנהל האגף 619 תיקי פונים, והקבוצה הגדולה ביותר היא בתחום המוגבלויות והצרכים המיוחדים; תחומים נוספים הם עלייה וקליטה וקשיים כלכליים. ללא הצבעה.", en: "Yehudit Aflalo, who rose through the department — first team leader, then deputy — presented the work of the social services department at her first meeting as its director. The department has 42 staff, 33 of them social workers, and almost all are part time. The educational psychology service does not belong to the department but to education. As of the end of the calendar year it manages 619 open case files, the largest group being disability and special needs; other areas are immigration and absorption, and financial hardship. No vote." } },
+        { num: 4, he: "אישור פרוטוקול ישיבת מליאה 3.12", en: "Approval of the 3 December plenum protocol",
+          details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
+        { num: 5, he: "מינוי יו\"רים לוועדות", en: "Appointing committee chairs",
+          details: { he: "מונו יושבי ראש לוועדות המועצה. בנוסף אושרה פה אחד דחיית ישיבת המועצה של אפריל מ-1.4 ל-8.4.", en: "Chairs were appointed to the council’s committees. In addition, moving the April council meeting from 1 to 8 April was approved unanimously." } },
+        { num: 6, he: "מינוי חברים לוועדת כספים ולוועדת מכרזים", en: "Members for the finance and tenders committees",
+          details: { he: "אושר פה אחד מינוי חברים לוועדת הכספים, וכן צירופה של דנה שפיגל לוועדת המכרזים.", en: "The appointment of members to the finance committee was approved unanimously, as was the addition of Dana Spiegel to the tenders committee." } },
+        { num: 7, he: "מינוי חברי מועצה דתית", en: "Appointing religious council members",
+          details: { he: "הובא למליאה מינוי חברי המועצה הדתית.", en: "The appointment of religious council members was brought to the plenum." } },
+        { num: 8, he: "הארכת כהונת מנהל אגף החינוך עד אוגוסט 2025", en: "Extending the education department head to August 2025",
+          details: { he: "אושרה ברוב קולות המשך העסקתו של מנהל אגף החינוך עד אוגוסט 2025; אביטל כהן הצביעה נגד.", en: "Continuing the employment of the education department head until August 2025 was approved by majority; Avital Cohen voted against." } },
+        { num: 9, he: "סקירה: חופש הדיבור של חברי מועצה — עקיבא סילבצקי", en: "Briefing: council members’ freedom of speech — Akiva Silvetzky",
+          details: { he: "היועץ המשפטי עקיבא סילבצקי נשא סקירה על גבולות הביטוי של נבחרי ציבור — \"איפה צריכות להידלק הנורות\" — בדגש על דיני לשון הרע בלבד ולא על דיני שמיים. הוא תיאר את האיזון שחוק איסור לשון הרע נועד לקיים: מצד אחד זכותו של אדם לשמו הטוב, שאותה אפשר לפגוע אפילו באמירת אמת; ומצד שני חופש הביטוי. לכך מתווסף משקל נוסף — חברי מועצה הם נבחרי ציבור האמורים למלא את תפקידם ללא מורא, להביע ביקורת ולבדוק דברים, והשקיפות היא אינטרס שיש להגן עליו. ההמלצה המעשית: לשמור על פרופורציה ולהפנות את הדברים לכתובת הנכונה — מי שמבחין במחדל בהתנהגות עובד ופונה למבקר המועצה יהיה מוגן גם אם יתברר בדיעבד שהתלונה לא הייתה מדויקת, משום שפעל במסגרת תפקידו.", en: "Legal adviser Akiva Silvetzky gave a briefing on the limits of elected members’ speech — \"where the warning lights should come on\" — confined to defamation law and not, as he put it, to the heavenly court. He described the balance the defamation law is meant to hold: on one side a person’s right to their good name, which can be injured even by a true statement; on the other, freedom of expression. To these is added a further weight — council members are elected representatives who are meant to carry out their role without fear, to voice criticism and to check things, and transparency is an interest deserving protection. His practical advice: keep a sense of proportion and direct matters to the right address — someone who notices a failing in an employee’s conduct and takes it to the council auditor will be protected even if the complaint later proves inaccurate, because they acted within their role." } },
+        { num: 10, he: "תב\"רים", en: "Capital budgets",
+          details: { he: "אושרו פה אחד שבעה תב\"רים: 911 — תוכנית המראה ארגונית, ₪250 אלף ממשרד הפנים; 912; 913; 914; 915 — מערכת מצלמות למורדות התאנה; 916; ו-917 — שיפור המוכנות לחירום, ₪71 אלף ממשרד הפנים. ישי פליישר עזב את הישיבה לפני ההצבעות.", en: "Seven capital budgets were approved unanimously: 911 — an organisational growth programme, ₪250K from the Interior Ministry; 912; 913; 914; 915 — a camera system for Mordot HaTe’ena; 916; and 917 — improving emergency readiness, ₪71K from the Interior Ministry. Yishai Fleisher left the meeting before the votes." } },
+        { num: 11, he: "עדכוני ראש המועצה", en: "Mayor’s updates",
+          details: { he: "עדכונים שוטפים, ובהם דחיית מועד ישיבת אפריל.", en: "Routine updates, including the rescheduling of the April meeting." } }
       ]
     },
     {
@@ -270,31 +304,31 @@ const COUNCIL_DATA = {
       total_speaker_turns: 690,
       agenda: [
         { num: 1, he: "דבר תורה", en: "Torah teaching",
-          details: { he: "דבר תורה לפתיחת הישיבה.", en: "An opening Torah teaching." } },
+          details: { he: "דבר תורה לפתיחת הישיבה, שנשא הגזבר שרון הורוביץ.", en: "An opening Torah teaching, given by treasurer Sharon Horowitz." } },
         { num: 2, he: "תפילה לשלום הפצועים והחטופים", en: "Prayer for the wounded and the hostages",
-          details: { he: "תפילה לשלום הפצועים והחטופים.", en: "A prayer for the wounded and the hostages." } },
+          details: { he: "הוקראה התפילה לשלום הפצועים, השבויים והחטופים.", en: "The prayer for the wounded, the captives and the hostages was read." } },
         { num: 3, he: "סקירת אגף הון אנושי — חגית שמואלי", en: "Human-resources department review — Hagit Shmueli",
-          details: { he: "מנהלת אגף ההון האנושי, חגית שמואלי, הציגה סקירה של פעילות האגף. ללא הצבעה.", en: "HR department head Hagit Shmueli presented a review of the department's work. No vote." } },
+          details: { he: "חגית שמואלי, מנהלת אגף ההון האנושי, הציגה את עבודת האגף: תהליכי גיוס ומכרזים — אביטל כהן העירה שמשרות ציבוריות מתפרסמות לעיתים רחוקות בפלטפורמות הרגילות — קליטה ושילוב של כל עובד חדש בפגישה אישית, ניהול מערך ההסכמים הקיבוציים (תומכות חינוך, עובדים סוציאליים, ההסכם הקיבוצי 2023 והסכם \"חרבות ברזל\"), עבודה שוטפת מול היועץ המשפטי בשימועים ובסיום יחסי עובד-מעביד, ועדכון שוטף של זכויות וחובות העובדים. בתחום ההכשרות תיארה שילוב בין הכשרות חובה לבין צרכים העולים מהשטח — למשל קורס דוגמי מים וקורס עבודה בגובה לעובדי אגף שפ\"ע. ללא הצבעה.", en: "Hagit Shmueli, head of the human resources department, presented its work: recruitment and tender processes — Avital Cohen remarked that public-sector posts are rarely advertised on the usual platforms — the induction of every new employee through a personal meeting, management of the collective agreements (education assistants, social workers, the 2023 collective agreement and the Iron Swords agreement), ongoing work with the legal adviser on hearings and terminations, and keeping staff rights and obligations up to date. On training she described a mix of mandatory courses and needs arising from the field — a water-sampling course and a working-at-height course for sanitation department staff, for instance. No vote." } },
         { num: 4, he: "מינוי יו\"ר לוועדת ביקורת", en: "Appoint audit-committee chair",
-          details: { he: "אבי חדידה נבחר ליו\"ר ועדת הביקורת ושלמה בן צבי כחבר. אושר פה אחד.", en: "Avi Hadida appointed audit-committee chair and Shlomo Ben Tzvi as a member. Approved unanimously." } },
+          details: { he: "אבי חדידה נבחר ליו\"ר ועדת הביקורת ושלמה בן צבי כחבר. אושר פה אחד.", en: "Avi Hadida was chosen as chair of the audit committee and Shlomo Ben Tzvi as a member. Approved unanimously." } },
         { num: 5, he: "מינוי חברי מועצה דתית וועדת פיקוח", en: "Appoint Religious-Council members and oversight committee",
-          details: { he: "אבי חדידה וישי יעקב פליישר מונו לוועדת הפיקוח (אושר פה אחד); כל חברי המועצה ישמשו בוועדת הבחירה לרב.", en: "Avi Hadida and Yishai Fleisher were appointed to the oversight committee (approved unanimously); all council members will serve on the rabbi-selection committee." } },
+          details: { he: "אבי חדידה וישי יעקב פליישר מונו פה אחד לוועדת הפיקוח. כן נקבע שכל חברי המועצה ישמשו בוועדת הבחירה לרב.", en: "Avi Hadida and Yishai Yaakov Fleisher were appointed unanimously to the supervisory committee. It was also established that all council members will sit on the rabbi-selection committee." } },
         { num: 6, he: "אישור פרוטוקול ישיבה שלא מן המניין 23.12.2024", en: "Approval of the Dec 23, 2024 extraordinary protocol",
           details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
         { num: 7, he: "אישור פרוטוקול ישיבת 07.01.2025", en: "Approval of the Jan 7, 2025 protocol",
-          details: { he: "אושר ברוב קולות; אבי חדידה וחנני פייגין נמנעו (שניהם לא נכחו באותה ישיבה).", en: "Approved by majority; Avi Hadida and Hanani Feigin abstained (neither had attended that meeting)." } },
+          details: { he: "אושר ברוב קולות; אבי חדידה וחנני פייגין נמנעו, שניהם משום שלא נכחו באותה ישיבה.", en: "Approved by majority; Avi Hadida and Hanani Feigin abstained, both because they had not attended that meeting." } },
         { num: 8, he: "שמות רחובות", en: "Street names",
-          details: { he: "המועצה התנגדה פה אחד לשינויי שמות הרחובות שהוצעו, וביקשה מוועדת השמות להמשיך עם השמות הקיימים.", en: "The council unanimously opposed the proposed street-name changes and asked the Names Committee to keep the existing names." } },
+          details: { he: "משרד הפנים העיר שהליך קביעת שמות הרחובות לא תועד בצורה ברורה בפרוטוקול, ולכן נדרשה המליאה להסדיר את התהליך ולהצביע מחדש. הנושא נגע לשכונת התמר ולרחובות עתידיים, ובהם \"רחוב המזמור\" — הרחוב מול בית הבחירה, בשטח ששווק וטרם נבנה, שייעשה הרחוב הראשי של ההרחבה. חנני פייגין מסר שקיבל הערות מתושבים על בחירת השמות. בסופו של דבר התנגדה המליאה פה אחד לשינויי השמות שהוצעו וביקשה מוועדת השמות להמשיך עם השמות הקיימים.", en: "The Interior Ministry had noted that the street-naming process was not clearly documented in the protocol, so the plenum had to regularise the procedure and vote again. The matter concerned the Tamar neighbourhood and future streets, among them \"HaMizmor Street\" — the road opposite the polling building, on land already marketed but not yet built, which will become the main street of the extension. Hanani Feigin reported receiving comments from residents about the choice of names. In the end the plenum unanimously opposed the proposed changes and asked the naming committee to proceed with the existing names." } },
         { num: 9, he: "חוק עזר אגרת שילוט", en: "Signage fee by-law",
-          details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
+          details: { he: "אושר פה אחד חוק עזר אגרת שילוט. בדיון עלו שאלות על היקף התחולה: יונתן מרקוס הצביע על הפוטנציאל בשילוט גדול הנשקף לכביש 60, למשל על גג מגרש הטניס, וחנני פייגין שאל אם הדבר חוקי. המנכ\"לית הבהירה ששלטי זמני תפילה לא ייגבו. אבי חדידה המליץ שלא להיכנס לנושא כלל.", en: "A signage-fee by-law was approved unanimously. The discussion raised questions about scope: Yonatan Marcus pointed to the potential in large signage visible from Route 60, for instance on the roof of the tennis court, and Hanani Feigin asked whether that would be legal. The director-general clarified that prayer-times signs would not be charged. Avi Hadida recommended not getting into the subject at all." } },
         { num: 10, he: "מסכי פרסום", en: "Advertising screens",
-          details: { he: "אושר פה אחד, למרות התלבטות אם הרשות מוותרת על הכנסות לטובת המתנ\"ס.", en: "Approved unanimously, despite debate over whether the council was foregoing revenue in favor of the community center." } },
+          details: { he: "אושרה פה אחד הסמכת החברה הכלכלית לצאת למכרז חדש להתקנת עד שני מסכי פרסום באפרת — אחד בכניסה הדרומית ואחד בצפונית. המודל: הקבלן בונה את הפרויקט מכספו, והמועצה — ולא החברה הכלכלית — מקבלת את ההכנסות: ₪35 אלף בשנה הראשונה, תוספת 25% בשנייה (₪43,750) ועוד 10% בשלישית (כ-₪48 אלף), לתקופה של עד חמש שנים.", en: "Authorising the economic development corporation to issue a fresh tender for up to two advertising screens in Efrat — one at the southern entrance and one at the northern — was approved unanimously. The model: the contractor builds the project at his own expense, and the council, not the corporation, receives the income: ₪35K in the first year, a further 25% in the second (₪43,750) and another 10% in the third (about ₪48K), over a period of up to five years." } },
         { num: 11, he: "טיוטת חזון למליאה", en: "Draft vision statement for the plenum",
-          details: { he: "הוצגה טיוטת חזון לדיון; חנני פייגין העיר על הערות שנכרכו בטקסט. דיון, ללא הצבעה פורמלית.", en: "A draft vision statement was presented for discussion; Hanani Feigin commented on remarks embedded in the text. Discussion, with no formal vote." } },
+          details: { he: "הוצגה הטיוטה הסופית של החזון והמטרות של המועצה, שנשלחה לחברים במייל. חנני פייגין הזכיר שחברי המועצה היו שותפים להגדרה ולכן התוכן לא הפתיע אותם; נרשם שלא התקבלו הערות לקראת קו הגמר, ונמסר שתתקיים עוד ישיבה אחת בנושא. דיון, ללא הצבעה פורמלית.", en: "The final draft of the council’s vision and objectives, circulated to members by email, was presented. Hanani Feigin recalled that members had taken part in drafting it and so the content came as no surprise; it was recorded that no comments had been received as it approached the finish line, and a further session on it was announced. A discussion, with no formal vote." } },
         { num: 12, he: "תב\"רים", en: "Capital budgets (TaBaRs)",
-          details: { he: "תב\"ר 888 (רכב קב\"ט ביטחון) אושר ברוב קולות — אביטל כהן נגד; תב\"ר 309 (טרקטורון כיבוי אש) אושר פה אחד.", en: "TaBaR 888 (security-officer vehicle) approved by majority — Avital Cohen against; TaBaR 309 (firefighting ATV) approved unanimously." } },
+          details: { he: "שני תב\"רים. 888 — רכב לקב\"ט הביטחון: אביטל כהן הצביעה נגד בנימוק אקולוגי, לאחר שעלה שהרכב מוחלף כל שלוש שנים — \"אז בטח שזה לא אקולוגי\"; אושר ברוב קולות. 903 — רכש טרקטורון כיבוי אש; אושר פה אחד.", en: "Two capital budgets. 888 — a vehicle for the security officer: Avital Cohen voted against on environmental grounds, after it emerged the vehicle is replaced every three years — \"then it certainly isn’t ecological\"; passed by majority. 903 — purchase of a firefighting quad bike; approved unanimously." } },
         { num: 13, he: "עדכוני ראש המועצה", en: "Mayor's updates",
-          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor's running updates." } }
+          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor’s routine round of updates." } }
       ]
     },
     {
@@ -758,23 +792,23 @@ const COUNCIL_DATA = {
       total_speaker_turns: 473,
       agenda: [
         { num: 1, he: "הצגת דו״חות כספים — מינהלת אזור תעשייה 2022", en: "Industrial-zone authority financial reports (2022)",
-          details: { he: "הצגה בלבד, ללא הצבעה.", en: "Presentation only, no vote." } },
+          details: { he: "הוצגו הדו\"חות הכספיים של מינהלת אזור התעשייה לשנת 2022. הצגה בלבד, ללא הצבעה.", en: "The financial reports of the industrial zone administration for 2022 were presented. A presentation only, with no vote." } },
         { num: 2, he: "דו״ח ביקורת 2021–2022 — אבטחת מידע ופרוטוקולים", en: "Audit report 2021–2022 — information security and protocols",
-          details: { he: "דו״ח ועדת הביקורת בנושא אבטחת מידע ופרוטוקולים אושר פה אחד.", en: "The audit-committee report on information security and protocols was approved unanimously." } },
+          details: { he: "ועדת הביקורת הציגה דו\"ח לשנים 2021–2022 בנושא אבטחת מידע ופרוטוקולים, יחד עם התייחסות הוועדה לדו\"ח. אושר פה אחד.", en: "The audit committee presented a report for 2021–2022 on information security and protocols, together with the committee’s response to it. Approved unanimously." } },
         { num: 3, he: "תב״רים", en: "Capital budgets (TaBaRs)",
-          details: { he: "אושרו פה אחד תב״ר 811 (פעולות למען קהילות), תב״ר 833 (בטיחות בדרכים 2024) ותב״ר 866 (סיוע לרשויות לצורכי הגנה). בתב״ר נוסף (כ-640 אלף ש״ח) צורי דותן נמנע.", en: "Approved unanimously: TaBaR 811 (community actions), TaBaR 833 (road safety 2024), and TaBaR 866 (assistance to authorities for defense). On a further TaBaR (~NIS 640K) Tzuri Dotan abstained." } },
+          details: { he: "ארבעה תב\"רים: 881 — הגדלת תב\"ר לפיתוח וביצוע פעולות למען קהילות; 883 — פעולות לבטיחות בדרכים לשנת 2024; 886 — סיוע לרשויות לצורכי הגנה ומרכיבי ביטחון; וכן תב\"ר נוסף בסך כ-₪640 אלף שלא הופיע בסדר היום, שאושר אף הוא — צורי דותן נמנע בהצבעה עליו. שלושת הראשונים אושרו פה אחד.", en: "Four capital budgets: 881 — an increase to the budget for developing and carrying out community activities; 883 — road-safety activity for 2024; 886 — assistance to local authorities for defence and security components; and a further budget of about ₪640K that did not appear on the agenda but was approved too — Tzuri Dotan abstaining on that one. The first three passed unanimously." } },
         { num: 4, he: "פתיחת חשבון בנק בבנק המזרחי", en: "Open a bank account at Bank Mizrahi",
-          details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
+          details: { he: "אושרה פה אחד פתיחת חשבון בנק בבנק המזרחי.", en: "Opening a bank account at Bank Mizrahi was approved unanimously." } },
         { num: 5, he: "אישור פרוטוקול 3.6.2024", en: "Approval of the June 3, 2024 protocol",
-          details: { he: "אושר; אבי חדידה נמנע משום שלא נכח באותה ישיבה.", en: "Approved; Avi Hadida abstained because he had not attended that meeting." } },
+          details: { he: "אושר; אבי חדידה לא השתתף בהצבעה משום שנעדר מישיבת 3.6.", en: "Approved; Avi Hadida did not take part in the vote, having missed the 3 June meeting." } },
         { num: 6, he: "מינוי נציגים למועצה דתית", en: "Appoint representatives to the Religious Council",
-          details: { he: "דיון על נציגי המועצה למועצה הדתית.", en: "Discussion of the council's representatives to the Religious Council." } },
+          details: { he: "דיון על מינוי נציגי המועצה למועצה הדתית — נושא שחזר למליאה פעמים רבות בחודשים שלאחר מכן.", en: "A discussion of appointing council representatives to the religious council — a subject that returned to the plenum many times in the months that followed." } },
         { num: 7, he: "בקשת שלמה בן צבי — דיון בארנונה 2026–2029", en: "Shlomo Ben Tzvi's request — discussion of Arnona 2026–2029",
-          details: { he: "שלמה בן צבי ביקש דיון מוקדם על מדיניות הארנונה לשנים הבאות.", en: "Shlomo Ben Tzvi requested an early discussion of property-tax policy for the coming years." } },
+          details: { he: "שלמה בן צבי ביקש לקיים דיון מוקדם על מדיניות הארנונה לשנים 2026–2029, שנים לפני המועד שבו תידרש ההחלטה.", en: "Shlomo Ben Tzvi asked for an early discussion of arnona policy for 2026–2029, years before the decision would be required." } },
         { num: 8, he: "מינוי תושבים לחברי ועדות", en: "Appoint residents to committees",
-          details: { he: "אושר ברוב קולות; אבי חדידה ושלמה בן צבי נמנעו. התקיימה גם הצבעה נפרדת על הרכב ועדת החינוך.", en: "Approved by majority; Avi Hadida and Shlomo Ben Tzvi abstained. A separate vote was also held on the education-committee composition." } },
+          details: { he: "אושר ברוב קולות מינוי תושבים כחברי ועדות; אבי חדידה ושלמה בן צבי נמנעו. התקיימה גם הצבעה נפרדת על הרכב ועדה.", en: "The appointment of residents as committee members passed by majority; Avi Hadida and Shlomo Ben Tzvi abstained. A separate vote was also held on one committee’s composition." } },
         { num: 9, he: "עדכוני ראש המועצה", en: "Mayor's updates",
-          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor's running updates." } }
+          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor’s routine round of updates." } }
       ]
     },
     {
@@ -787,31 +821,31 @@ const COUNCIL_DATA = {
       total_speaker_turns: 914,
       agenda: [
         { num: 1, he: "תפילה לשלום החטופים", en: "Prayer for the hostages",
-          details: { he: "טליה מרכוס נשאה תפילה לשלום החטופים.", en: "Talia Marcus recited a prayer for the hostages." } },
+          details: { he: "טליה מרכוס הקריאה את התפילה לשלום החטופים.", en: "Talia Marcus read the prayer for the hostages." } },
         { num: 2, he: "אישור פרוגרמה להקמת מלון במגרש 328 בדגן", en: "Program to build a hotel on plot 328 in Dagan",
-          details: { he: "דיון בפרוגרמה להקמת מלון בשכונת דגן.", en: "Discussion of a program to build a hotel in the Dagan neighborhood." } },
+          details: { he: "מהנדס המועצה משה בן אלישע הציג פרוגרמה להקמת מלון בדגן, באזור שמעל גני אמות המים ומתחת לישיבת שיח יצחק, בעקבות המלצת יועץ התיירות ובדיקה של יועץ מלונאות. המתחם מאחד את מגרשים 8233 ו-8234 — כ-15 דונם — ומיועד ל-250 יחידות נופש, בתוספת כ-30 אחוז מהשטח למגורים וכ-1,000 מ\"ר למסחר. סך הבנוי בפרוגרמת המלון כ-77,000 מ\"ר, ופרוגרמת המגורים כ-11,000 מ\"ר.", en: "Council engineer Moshe Ben Elisha presented a programme for a hotel in Dagan, on the area above the Amot HaMayim gardens and below the Siach Yitzhak yeshiva, following a recommendation from the tourism adviser and an assessment by a hotel consultant. The site combines plots 8233 and 8234 — about 15 dunams — and is designed for 250 holiday units, plus some 30 percent of the area for housing and around 1,000 m² of commercial space. The hotel programme totals roughly 77,000 m² built, and the residential programme about 11,000 m²." } },
         { num: 3, he: "דבר תורה", en: "Torah teaching",
           details: { he: "דבר תורה לפתיחת הישיבה.", en: "An opening Torah teaching." } },
         { num: 4, he: "חכ״ל — פרויקטים ודו״ח כספי 2023", en: "Economic company (CHC) — projects and 2023 financials",
-          details: { he: "מנכ״ל החכ״ל הציג את הפרויקטים ואת הדו״ח הכספי לשנת 2023.", en: "The economic-company CEO presented its projects and the 2023 financial report." } },
+          details: { he: "מנכ\"ל החברה הכלכלית הציג את פרויקטי החכ\"ל ואת הדו\"ח הכספי לשנת 2023. ללא הצבעה.", en: "The economic development corporation’s director presented its projects and the 2023 financial report. No vote." } },
         { num: 5, he: "תביעת נופי כרמים ואישור הלוואה למימון הוצאות משפט", en: "Nofei Kramim lawsuit and loan approval for legal costs",
-          details: { he: "סטטוס התביעה ואישור עקרוני ללקיחת הלוואה למימון הוצאות המשפט.", en: "Status of the lawsuit and in-principle approval to take a loan to finance the legal expenses." } },
+          details: { he: "הוצג סטטוס תביעת נופי כרמים, והמליאה רשמה לפניה את העדכון וכן אישור עקרוני ללקיחת הלוואה למימון הוצאות המשפט.", en: "The status of the Nofei Karmim lawsuit was presented, and the plenum noted the update along with an in-principle approval to take a loan to finance the legal costs." } },
         { num: 6, he: "אישור פרוטוקול ישיבת 3.9.2024", en: "Approval of the Sep 3, 2024 protocol",
           details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
         { num: 7, he: "ניקיון הפארקים, גינון וכלבים משוטטים", en: "Park cleanliness, gardening and stray dogs",
-          details: { he: "דיון לבקשת טליה מרכוס בנושא ניקיון הפארקים, הגינון והכלבים המשוטטים.", en: "Discussion, at Talia Marcus's request, of park cleanliness, gardening and stray dogs." } },
+          details: { he: "דיון לבקשת טליה מרכוס על ניקיון הפארקים, הגינון והכלבים המשוטטים ביישוב. ללא הצבעה.", en: "A discussion at Talia Marcus’s request on the cleanliness of the parks, the landscaping and stray dogs in the town. No vote." } },
         { num: 8, he: "החלפת מורשי חתימה — אורות עציון בנים", en: "Change of signatories — Orot Etzion Boys school",
-          details: { he: "אושר פה אחד; משה גוטליב נכנס במקום צבי נאמן.", en: "Approved unanimously; Moshe Gottlieb replaced Tzvi Neeman." } },
+          details: { he: "משה גוטליב נכנס כמורשה חתימה במקום צבי נאמן בבית ספר אורות עציון בנים. אושר פה אחד.", en: "Moshe Gottlieb replaces Zvi Neeman as a signatory at the Orot Etzion Boys school. Approved unanimously." } },
         { num: 9, he: "שקיפות ועדת תכנון ובנייה", en: "Transparency of the Planning & Building Committee",
-          details: { he: "דיון בנוהל ההצבעות והשקיפות של ועדת התכנון והבנייה.", en: "Discussion of the planning committee's voting procedure and transparency." } },
+          details: { he: "דיון בנוהל ההצבעות ובשקיפות של ועדת התכנון והבנייה. ללא הצבעה.", en: "A discussion of the voting procedure and transparency of the planning and building committee. No vote." } },
         { num: 10, he: "לבקשת אבי חדידה: הנחת ארנונה לחניון הקניון", en: "At Avi Hadida's request: the mall-parking Arnona discount",
-          details: { he: "הנושא נדון אף שאבי חדידה נעדר מהישיבה.", en: "The matter was discussed even though Avi Hadida was absent." } },
+          details: { he: "הנושא עלה לדיון למרות שאבי חדידה, שביקש אותו, נעדר מהישיבה; הוא חזר אליו בישיבת נובמבר.", en: "The item was taken up even though Avi Hadida, who had requested it, was absent; he returned to it at the November meeting." } },
         { num: 11, he: "ועדת הנצחה ומינוי יו״רים לוועדות", en: "Commemoration committee and committee-chair appointments",
-          details: { he: "הסמכת ועדת ההנצחה אושרה פה אחד; במינוי אביטל כהן ליו״ר ועדה — מנחם שפיץ ודנה שפיגל נמנעו. במינוי נציגי המועצה הדתית — מנחם שפיץ ושלמה בן צבי הצביעו נגד וטליה מרכוס נמנעה.", en: "The commemoration committee's mandate was approved unanimously; on appointing Avital Cohen as a committee chair, Menachem Spitz and Dana Spiegel abstained. On the Religious-Council nominees, Menachem Spitz and Shlomo Ben Tzvi voted against and Talia Marcus abstained." } },
+          details: { he: "הוסמכה פה אחד ועדת ההנצחה לדון בפתיחת פרוטוקול ההנצחה. במינוי אביטל כהן ליו\"ר ועדה נמנעו מנחם שפיץ ודנה שפיגל. בנוסף אושר ברוב קולות מינוי ארבעה נציגים למועצה הדתית — שניים נגד ואחד נמנע.", en: "The commemoration committee was authorised unanimously to consider reopening the commemoration protocol. On appointing Avital Cohen as a committee chair, Menachem Spitz and Dana Spiegel abstained. In addition, the appointment of four representatives to the religious council passed by majority — two against and one abstention." } },
         { num: 12, he: "תב״רים", en: "Capital budgets (TaBaRs)",
-          details: { he: "אושרו פה אחד תב״ר 394 (חידוש מבני ציבור), 845 (אורות עציון בנים), 377 (חווה חקלאית), 597 (נגישות פרטנית לראייה), 328 (כיתת ותיקים), 875 (שביל הגבורה) ו-902 (הלוואת נופי כרמים).", en: "Approved unanimously: TaBaR 394 (public-building renewal), 845 (Orot Etzion Boys), 377 (agricultural farm), 597 (individual vision accessibility), 328 (seniors classroom), 875 (Heroism Trail) and 902 (Nofei Kramim loan)." } },
+          details: { he: "תשעה תב\"רים, כולם אושרו פה אחד: 493 — חידוש מבני ציבור; 548 — אורות עציון בנים; 773 — חווה חקלאית; 795 — הנגשת ראייה פרטנית; 823 — כיתת ותיקים; 875 — שביל הגבורה; 879; 901 — גנרטור למרכיבי ביטחון; ו-902 — הלוואת נופי כרמים.", en: "Nine capital budgets, all approved unanimously: 493 — renewal of public buildings; 548 — Orot Etzion Boys; 773 — the agricultural farm; 795 — individual visual accessibility; 823 — a seniors’ classroom; 875 — the Heroism Path; 879; 901 — a generator for security components; and 902 — the Nofei Karmim loan." } },
         { num: 13, he: "עדכוני ראש המועצה", en: "Mayor's updates",
-          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor's running updates." } }
+          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor’s routine round of updates." } }
       ]
     },
     {
@@ -824,21 +858,21 @@ const COUNCIL_DATA = {
       total_speaker_turns: 764,
       agenda: [
         { num: 1, he: "דבר תורה — שלמה בן צבי", en: "Torah teaching — Shlomo Ben Tzvi",
-          details: { he: "שלמה בן צבי נשא דבר תורה לפתיחה.", en: "Shlomo Ben Tzvi gave an opening Torah teaching." } },
+          details: { he: "שלמה בן צבי נשא את דבר התורה לפתיחת הישיבה.", en: "Shlomo Ben Tzvi gave the opening Torah teaching." } },
         { num: 2, he: "תפילה לשלום הפצועים והחטופים", en: "Prayer for the wounded and the hostages",
-          details: { he: "תפילה לשלום הפצועים והחטופים.", en: "A prayer for the wounded and the hostages." } },
+          details: { he: "הוקראה התפילה לשלום הפצועים, השבויים והחטופים.", en: "The prayer for the wounded, the captives and the hostages was read." } },
         { num: 3, he: "אישור פרוטוקול ישיבת 8.10.2024", en: "Approval of the Oct 8, 2024 protocol",
-          details: { he: "אושר ברוב קולות; אבי חדידה נמנע.", en: "Approved by majority; Avi Hadida abstained." } },
+          details: { he: "אושר; אבי חדידה לא השתתף בהצבעה משום שנעדר מישיבת 8.10.", en: "Approved; Avi Hadida did not take part in the vote, having missed the 8 October meeting." } },
         { num: 4, he: "תב״רים", en: "Capital budgets (TaBaRs)",
-          details: { he: "אושרו פה אחד תב״ר חמ״לי צח״ש, תב״ר 509 (תצפית ניידת), 609 (גרור סולר), 709 (ציוד צח״ש אפרת) ו-809.", en: "Approved unanimously: an emergency-command TaBaR, TaBaR 509 (mobile observation post), 609 (diesel trailer), 709 (Efrat rescue equipment) and 809." } },
+          details: { he: "חמישה תב\"רים ביטחוניים ואחד ברישוי עסקים, כולם אושרו פה אחד: 904 — גנרטור לחמ\"לי צח\"ש; 905 — מערכת תצפית ניידת; 906 — גרור סולר לאפרת; 907 — ציוד לצח\"י אפרת; ו-908 — רפורמה ברישוי עסקים. בדיון על הגנרטורים הבהיר ראש המועצה, בתשובה לאבי חדידה, שלא מדובר בגנרטור המפעיל בניין שלם אלא בגנרטורים קטנים וניידים.", en: "Five security-related capital budgets and one on business licensing, all approved unanimously: 904 — a generator for the emergency operations rooms; 905 — a mobile observation system; 906 — a diesel trailer for Efrat; 907 — equipment for the Efrat emergency response team; and 908 — business-licensing reform. During the discussion of the generators the mayor clarified, in answer to Avi Hadida, that these are not generators capable of running a whole building but small portable units." } },
         { num: 5, he: "הצגת אגף שפ״ע — אורי צדוק", en: "Sanitation & maintenance (Shafa) department presentation — Uri Tzadok",
-          details: { he: "אורי צדוק, מנהל אגף שפ״ע, הציג את מודל העבודה והתקציב של האגף.", en: "Uri Tzadok, head of the sanitation & maintenance department, presented its work model and budget." } },
+          details: { he: "אורי צדוק, מנהל אגף שפ\"ע (שיפור פני העיר), הציג את האגף במסגרת הסבב שבו כל מנהל אגף מציג את עבודתו בפני המליאה בשנה הראשונה לקדנציה. הסקירה כיסתה את מודל העבודה של האגף ואת תקציבו. ללא הצבעה.", en: "Uri Tzadok, head of the sanitation and environment department, presented it as part of the round in which each department head presents their work to the plenum during the term’s first year. The review covered the department’s operating model and budget. No vote." } },
         { num: 6, he: "לבקשת אבי חדידה: הנחת ארנונה לחניון הקניון", en: "At Avi Hadida's request: the mall-parking Arnona discount",
-          details: { he: "אבי חדידה הסביר שנמנע ביוני משום שביקש שההנחה תינתן גם לתושבים ולא רק לעסקים.", en: "Avi Hadida explained that he had abstained in June because he wanted the discount extended to residents, not only businesses." } },
+          details: { he: "אבי חדידה ביקש לשוב לנושא ההנחה בארנונה לחניון הקניון בזית והסביר מדוע נמנע בהצבעת יוני: הוא ביקש שההנחה תינתן גם לתושבים ולא רק לעסקים. בדיון נמסר שסף דמי הניהול החודשיים, שעמד עד אז על ₪2,075, יעמוד מעתה על ₪1,926, ונחלקו הדעות על גודל ההנחה בפועל — ראש המועצה דיבר על ₪140–150 לחודש ואילו חדידה התעקש לבחון את התעריף למטר מרובע.", en: "Avi Hadida asked to return to the arnona discount for the Zayit mall car park and explained why he had abstained in the June vote: he had wanted the discount extended to residents and not only to businesses. In the discussion it emerged that the monthly management-fee threshold, previously ₪2,075, would now stand at ₪1,926, and opinions differed on the size of the discount in practice — the mayor spoke of ₪140–150 a month, while Hadida insisted on examining the rate per square metre." } },
         { num: 7, he: "מינוי יו״רים לוועדות", en: "Appoint committee chairs",
-          details: { he: "אריאלה פרי מונתה פה אחד ליו״ר ועדת הנחות.", en: "Ariella Perry was appointed unanimously as chair of the discounts committee." } },
+          details: { he: "אריאלה פרי מונתה פה אחד ליו\"ר ועדת ההנחות.", en: "Ariella Perry was appointed unanimously as chair of the discounts committee." } },
         { num: 8, he: "עדכוני ראש המועצה", en: "Mayor's updates",
-          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor's running updates." } }
+          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor’s routine round of updates." } }
       ]
     },
     {
@@ -851,13 +885,13 @@ const COUNCIL_DATA = {
       total_speaker_turns: 195,
       agenda: [
         { num: 1, he: "אישור פרוטוקול ישיבת 7.5.2024", en: "Approval of the May 7, 2024 protocol",
-          details: { he: "אושר ברוב קולות. עודד רביבי ואורית סמואלס הגיעו לאחר ההצבעה.", en: "Approved by majority. Oded Ravivi and Orit Samuels arrived after the vote." } },
+          details: { he: "אושר ברוב קולות. עודד רביבי ואורית סמואלס הגיעו לישיבה לאחר ההצבעה.", en: "Approved by majority. Oded Revivi and Orit Samuels arrived after the vote." } },
         { num: 2, he: "הצגת איגוד ערים — אורי צדוק", en: "Cities Association presentation — Uri Tzadok",
-          details: { he: "הצגת פעילות איגוד הערים לאיכות הסביבה. עיקר הדיון: התנגדות המועצה למשרפה המתוכננת מעל צומת חוסאן.", en: "Presentation of the regional environmental Cities Association. The discussion centered on the council's opposition to a planned incinerator above the Husan junction." } },
+          details: { he: "אורי צדוק הציג את פעילות איגוד הערים לאיכות הסביבה. עיקר הדיון נסב על התנגדות המועצה למשרפה המתוכננת באזור.", en: "Uri Tzadok presented the work of the environmental cities association. The discussion centred on the council’s objection to the incinerator planned for the area." } },
         { num: 3, he: "דיון ושאלות בנושא ארנונה", en: "Discussion and questions on property tax",
-          details: { he: "הגזבר הציג את סוגיית ההעלאה החריגה בארנונה. הוצג כדיון ושאלות בלבד, ללא הצבעה.", en: "The treasurer presented the question of an exceptional property-tax increase. Held as discussion and Q&A only, with no vote." } },
+          details: { he: "הגזבר הציג את סוגיית ההעלאה החריגה בארנונה — הסעיף היחיד שהופיע בסדר היום הרשמי של הישיבה. הוצג כדיון ושאלות בלבד, ללא הצבעה.", en: "The treasurer set out the question of the exceptional arnona increase — the only item on the meeting’s formal agenda. It was presented for discussion and questions only, with no vote." } },
         { num: 4, he: "עדכוני ראש המועצה", en: "Mayor's updates",
-          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor's running updates." } }
+          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor’s routine round of updates." } }
       ]
     },
     {
@@ -870,13 +904,13 @@ const COUNCIL_DATA = {
       total_speaker_turns: 86,
       agenda: [
         { num: 1, he: "קביעת יו״ר לוועדות השונות", en: "Appoint chairs of the various committees",
-          details: { he: "אושר ברוב קולות. עודד רביבי ושלמה בן צבי הצביעו נגד; תמר עמר נמנעה. עודד רביבי ביקש הצבעה נפרדת על כל ועדה.", en: "Approved by majority. Oded Ravivi and Shlomo Ben Tzvi voted against; Tamar Amar abstained. Oded Ravivi had asked for a separate vote on each committee." } },
+          details: { he: "ישיבה שלא מן המניין שהוקדשה למינויים בפתח הקדנציה. נקבעו יושבי ראש לוועדות השונות; אושר ברוב קולות — 6 בעד, 2 נגד (עודד רביבי ושלמה בן צבי) ואחת נמנעת (תמר עמר).", en: "An extraordinary meeting devoted to appointments at the start of the term. Chairs were set for the various committees; approved by majority — 6 in favour, 2 against (Oded Revivi and Shlomo Ben Tzvi) and one abstention (Tamar Amar)." } },
         { num: 2, he: "מינוי חברי דירקטוריון לחכ״ל ולמתנ״ס", en: "Appoint board directors for the economic company (CHC) and community center",
-          details: { he: "אושר ברוב קולות בהצבעות נפרדות; עודד רביבי נגד ותמר עמר נמנעה.", en: "Approved by majority in separate votes; Oded Ravivi against and Tamar Amar abstained." } },
+          details: { he: "מונו חברי דירקטוריון לחברה הכלכלית ולהנהלת המתנ\"ס בהצבעות נפרדות. אושר ברוב קולות; עודד רביבי הצביע נגד ותמר עמר נמנעה.", en: "Board members were appointed to the economic development corporation and to the community-centre management in separate votes. Approved by majority; Oded Revivi voted against and Tamar Amar abstained." } },
         { num: 3, he: "מינוי יו״ר ועדת רפואה", en: "Appoint chair of the medical committee",
-          details: { he: "יהונתן מרקוס מונה במקום ראש המועצה. אושר ברוב קולות; עודד רביבי נגד, שלמה בן צבי ותמר עמר נמנעו.", en: "Yonatan Marcus appointed in place of the mayor. Approved by majority; Oded Ravivi against, Shlomo Ben Tzvi and Tamar Amar abstained." } },
+          details: { he: "יהונתן מרקוס מונה ליו\"ר ועדת הרפואה במקום ראש המועצה. אושר ברוב קולות; עודד רביבי הצביע נגד ושלמה בן צבי נמנע.", en: "Yehonatan Marcus was appointed chair of the medical committee in place of the mayor. Approved by majority; Oded Revivi voted against and Shlomo Ben Tzvi abstained." } },
         { num: 4, he: "מינוי סגן וממלא מקום ראש המועצה", en: "Appoint deputy and acting mayor",
-          details: { he: "צורי דותן מונה לסגן וממלא מקום ראש המועצה. אושר ברוב קולות; עודד רביבי, תמר עמר ושלמה בן צבי הצביעו נגד.", en: "Tzuri Dotan appointed deputy and acting mayor. Approved by majority; Oded Ravivi, Tamar Amar and Shlomo Ben Tzvi voted against." } }
+          details: { he: "צורי דותן מונה לסגן ראש המועצה וממלא מקומו. אושר ברוב קולות — 5 בעד, 3 נגד, ובהם עודד רביבי ותמר עמר.", en: "Tzuri Dotan was appointed deputy mayor and the mayor’s stand-in. Approved by majority — 5 in favour, 3 against, including Oded Revivi and Tamar Amar." } }
       ]
     },
     {
@@ -915,9 +949,9 @@ const COUNCIL_DATA = {
       total_speaker_turns: 22,
       agenda: [
         { num: 1, he: "פתיחת כהונת המועצה החדשה", en: "Opening of the new council's term",
-          details: { he: "הישיבה הראשונה של המועצה הנבחרת. ראש המועצה דובי שפלר נשא דברי פתיחה, והוענקו תעודות הוקרה לחברי המועצה היוצאים, ובהם ראש המועצה היוצא עודד רביבי וחבר המועצה היוצא אברהם בן צבי.", en: "The newly elected council's first meeting. Mayor Dovi Shefler delivered opening remarks, and certificates of appreciation were presented to outgoing members, including outgoing mayor Oded Ravivi and outgoing member Avraham Ben Tzvi." } },
+          details: { he: "הישיבה הראשונה של המועצה הנבחרת. הוענקו תעודות ושי לחברי המועצה היוצאים, ובהם אברהם בן צבי, שהודה ואמר שראה חשיבות רבה בפעילות חברי המועצה. עודד רביבי פתח בהערה שלא קיבל התראה מראש על כך שיתבקש לדבר, והמליץ שהישיבות יתחילו בזמן ולא באיחור של 45 דקות; הוא הודה לחברים היוצאים ואיחל לנכנסים, בתקווה שהממשיכים יהיו פעילים בוועדות יותר מאשר בקדנציה הקודמת.", en: "The first sitting of the newly elected council. Certificates and gifts were presented to the outgoing members, among them Avraham Ben Tzvi, who in thanks said he had seen great importance in the work of council members. Oded Revivi opened by noting he had been given no advance warning that he would be asked to speak, and recommended that meetings start on time rather than 45 minutes late; he thanked the outgoing members and wished the incoming ones well, hoping that those continuing would be more active on committees than in the previous term." } },
         { num: 2, he: "דיון בנושאי תכנון ובנייה", en: "Discussion of planning and building matters",
-          details: { he: "דיון פתיחה בנהלי הוועדה המקומית לתכנון ובנייה ובאופן הטיפול בהתנגדויות ובערעורים. לא התקיימו הצבעות פורמליות בישיבת הכינון.", en: "An opening discussion of the local planning-and-building committee's procedures and how objections and appeals are handled. No formal votes were taken at the inaugural session." } }
+          details: { he: "דיון פתיחה בנהלי הוועדה המקומית לתכנון ובנייה ובאופן הטיפול בהתנגדויות ובערעורים — נושא שחזר למליאה בהמשך הקדנציה, ובכלל זה דיון נפרד על שקיפות הוועדה באוקטובר 2024.", en: "An opening discussion of the local planning and building committee’s procedures and of how objections and appeals are handled — a subject that returned to the plenum later in the term, including a separate discussion of the committee’s transparency in October 2024." } }
       ]
     },
     {
@@ -930,21 +964,21 @@ const COUNCIL_DATA = {
       total_speaker_turns: 276,
       agenda: [
         { num: 1, he: "עדכוני יקל״ר ביטחון", en: "Security (RSO) updates",
-          details: { he: "תדרוך ביטחוני שוטף. ללא הצבעה.", en: "A routine security briefing. No vote." } },
+          details: { he: "הסעיף הארוך ביותר בישיבה — כעשרים עמודי פרוטוקול. עמית יצקין, מפקד יחידת היקל\"ר (יחידת קישור לרשויות) באפרת מזה כעשר שנים, הציג את היחידה: יחידה צבאית הקיימת בכל רשות בישראל, המשמשת בחירום כזרוע מסייעת ומייעצת למועצה ומהווה את הציר האג\"מי מול הפיקוד והצבא, ובשגרה מכינה את הרשות באימונים לחירום. היחידה מונה כשבעה חיילים וחיילות והיא יחידת מילואים מלאה; יצקין עצמו שוחרר וגויס שוב בצו 8 עם פרוץ המלחמה. עיקר התדרוך הוקדש ל\"תרחיש עלטה\" — התרחיש החמור ביותר שאליו נערכת המועצה, שבו חיזבאללה פותח במהלומה אגרסיבית של ירי טילים לעבר אתרים במדינה — ולמה שנעשה עד אז בהיערכות אליו. ללא הצבעה.", en: "The longest item of the meeting — some twenty pages of protocol. Amit Yitzkin, who has commanded Efrat’s military liaison unit for about ten years, presented it: a military unit attached to every local authority in Israel, which in an emergency acts as the council’s supporting and advisory arm and its operational link to the regional command and the army, and in normal times trains the authority for emergencies. The unit numbers some seven soldiers and is entirely a reserve unit; Yitzkin had himself been discharged and recalled under emergency orders when the war began. The bulk of the briefing was given over to the \"blackout scenario\" — the most severe contingency the council is preparing for, in which Hezbollah opens an aggressive missile barrage against sites across the country — and to what had been done so far to prepare. No vote." } },
         { num: 2, he: "אישור פרוטוקול ישיבת 4.12.2023", en: "Approval of the Dec 4, 2023 protocol",
-          details: { he: "אושר פה אחד (הצביעו החברים שנכחו באותה ישיבה).", en: "Approved unanimously (voted on by members who had attended that meeting)." } },
+          details: { he: "אושר פה אחד בידי החברים שנכחו באותה ישיבה.", en: "Approved unanimously by the members who had attended that meeting." } },
         { num: 3, he: "אישור פרוטוקול ישיבת 1.1.2024", en: "Approval of the Jan 1, 2024 protocol",
           details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
         { num: 4, he: "אישור דובי שפלר כנציג המועצה לאשכול יו״ש", en: "Approve Dovi Shefler as the council's rep to the Judea & Samaria regional cluster",
-          details: { he: "אושר פה אחד, לצד אישור הצטרפות המועצה לאשכול רשויות יהודה ושומרון.", en: "Approved unanimously, alongside approving the council's entry into the Judea & Samaria regional authorities cluster." } },
+          details: { he: "המליאה אישרה את כניסת מועצה מקומית אפרת לאשכול רשויות יהודה ושומרון ואת מינוי דובי שפלר כנציגה באשכול. אושר פה אחד.", en: "The plenum approved Efrat local council’s entry into the Judea and Samaria authorities cluster and the appointment of Dovi Shefler as its representative there. Approved unanimously." } },
         { num: 5, he: "אישור תאריכי ישיבות מועצה לשנת 2024", en: "Approve the 2024 council-meeting schedule",
-          details: { he: "אושר פה אחד לקיים ישיבות בימי שלישי בקביעות.", en: "Approved unanimously to hold meetings regularly on Tuesdays." } },
+          details: { he: "אושרו פה אחד תאריכי ישיבות המועצה לשנת 2024, בקביעה שהישיבות יתקיימו בימי שלישי באופן קבוע.", en: "The council meeting dates for 2024 were approved unanimously, establishing that meetings would be held on Tuesdays as a standing arrangement." } },
         { num: 6, he: "חוקי עזר — אגרה והיטל ביוב", en: "By-laws — sewage fee and levy",
-          details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
+          details: { he: "ועדת המשנה אישרה פה אחד את חוקי העזר — אגרת ביוב והיטל ביוב.", en: "The subcommittee approved the by-laws — the sewage fee and the sewage levy — unanimously." } },
         { num: 7, he: "תב״רים", en: "Capital budgets (TaBaRs)",
-          details: { he: "רשימת תב״רים אושרה פה אחד.", en: "A list of TaBaRs was approved unanimously." } },
+          details: { he: "רשימת התב\"רים אושרה פה אחד. בדיון הוסבר לחברים החדשים מהו תב\"ר: עודד רביבי הגדיר שתב\"ר מוכן הוא כזה שבו ידוע מאיפה הגיע הכסף, מה הסכום ולאן הוא מיועד, ונמסר שחלק גדול מתוכנית הפיתוח מאושר כתב\"רים כבר בתחילת השנה.", en: "The list of capital budgets was approved unanimously. During the discussion the new members were told what a TaBaR is: Oded Revivi defined a ready capital budget as one where it is known where the money came from, how much it is and what it is for, and it was explained that a large part of the development plan is approved as capital budgets at the start of the year." } },
         { num: 8, he: "עדכוני ראש המועצה", en: "Mayor's updates",
-          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor's running updates." } }
+          details: { he: "סקירת עדכונים שוטפים של ראש המועצה.", en: "The mayor’s routine round of updates." } }
       ]
     },
     {
@@ -1110,23 +1144,23 @@ const COUNCIL_DATA = {
       total_speaker_turns: 390,
       agenda: [
         { num: 1, he: "התפטרות אורית סמואלס", en: "Resignation of Orit Samuels",
-          details: { he: "אורית סמואלס הודיעה על התפטרותה; נכנסה לתוקף לאחר 48 שעות.", en: "Orit Samuels announced her resignation; it took effect after 48 hours." } },
+          details: { he: "ספיח מישיבת יולי: ראש המועצה דיווח אז על שני חברי מועצה שהתפטרו, ורק לאחר נעילת הישיבה גילה מכתב התפטרות נוסף — מחברת המועצה אורית סמואלס. ההתפטרות נכנסה לתוקף 48 שעות לאחר מכן.", en: "A loose end from the July meeting: the mayor had reported then on two council members resigning, and only after the meeting closed did he find a further resignation letter — from council member Orit Samuels. The resignation took effect 48 hours later." } },
         { num: 2, he: "הצגת חברי מועצה חדשים", en: "Introduction of new council members",
-          details: { he: "הצטרפו שלושה חברי מועצה חדשים: דנה שפיגל, טליה מרכוס ומנחם שפיץ.", en: "Three new members joined: Dana Spiegel, Talia Marcus and Menachem Spitz." } },
+          details: { he: "שלושה חברי מועצה חדשים הצטרפו למליאה. מנחם שפיץ — קדנציה שישית במועצה ורביעית ברציפות, תושב שכונת הרימון מאז 1984, ששימש בשלוש הקדנציות האחרונות כסגן ראש המועצה. דנה שפיגל וטליה דיטשר מרכוס הצטרפו אף הן; ראש המועצה ציין שטליה עושה היסטוריה — חברת המועצה הראשונה באפרת שנולדה באפרת.", en: "Three new council members joined the plenum. Menachem Spitz — his sixth term on the council and fourth consecutive, a resident of the Rimon neighbourhood since 1984, who served as deputy mayor for the last three terms. Dana Spiegel and Talia Ditcher Marcus also joined; the mayor noted that Talia was making history as the first Efrat council member born in Efrat." } },
         { num: 3, he: "דבר תורה", en: "Torah teaching",
-          details: { he: "דבר תורה — ישי פליישר.", en: "A Torah teaching by Yishai Fleisher." } },
+          details: { he: "דברי תורה — ישי פליישר.", en: "A Torah teaching by Yishai Fleisher." } },
         { num: 4, he: "מקלטים ציבוריים ברימון", en: "Public shelters in Rimon",
-          details: { he: "דיון לבקשת אבי חדידה על המקלטים הציבוריים בשכונת הרימון.", en: "A discussion, requested by Avi Hadida, on public shelters in the Rimon neighborhood." } },
+          details: { he: "דיון לבקשת אבי חדידה על מצב המקלטים הציבוריים בשכונת הרימון. ללא הצבעה.", en: "A discussion at Avi Hadida’s request on the state of the public bomb shelters in the Rimon neighbourhood. No vote." } },
         { num: 5, he: "מינויים וחוקי עזר", en: "Appointments and by-laws",
-          details: { he: "אושרו: מינוי יפה שטרית כנציגת עובדים (פה אחד); הצטרפות לאשכול יו\"ש (פה אחד); הארכת חוקי היטל שמירה עד 31.12.25 (ברוב קולות); מינוי מהנדסת המועצה רחל אשר-הרוש (ברוב קולות — שלמה בן צבי נמנע, אביטל כהן יצאה).", en: "Approved: Yaffa Shetrit as employee rep (unanimous); joining the Judea & Samaria cluster (unanimous); extending the guard-levy by-laws to Dec 31, 2025 (by majority); appointing council engineer Rachel Asher-Harush (by majority — Shlomo Ben Tzvi abstained, Avital Cohen stepped out)." } },
+          details: { he: "שלושה סעיפים. אושר פה אחד מינוי יפה שטרית כנציגת העובדים בחברה הכלכלית ובהנהלת המתנ\"ס. אושרה פה אחד הסדרת הצטרפות אפרת לאשכול יהודה ושומרון. והוארכו ברוב קולות חוקי העזר היטל שמירה והיטל שמירת פועלים עד 31.12.2025. בנוסף אושר מינויה וטווח שכרה של מהנדסת המועצה החדשה רחל אשר-הרוש — 85–95 אחוז משכר מנכ\"ל — ואישור עבודה נוספת; שלמה בן צבי נמנע ואביטל כהן יצאה מהישיבה.", en: "Three items. Yaffa Shitrit’s appointment as the employees’ representative on the economic development corporation and the community-centre board was approved unanimously. Efrat’s accession to the Judea and Samaria cluster was approved unanimously. The guard-levy and workers’-guard-levy by-laws were extended by majority to 31 December 2025. In addition, the appointment and salary range of the new council engineer, Rachel Asher-Harosh — 85 to 95 percent of the director-general’s salary — and approval of additional employment were confirmed; Shlomo Ben Tzvi abstained and Avital Cohen had left the meeting." } },
         { num: 6, he: "פתיחת שנת הלימודים", en: "School-year opening",
-          details: { he: "דיווח על פתיחת שנת הלימודים והצגת אגף החינוך.", en: "A report on the school-year opening and a presentation of the education department." } },
+          details: { he: "מנהל מחלקת החינוך דיווח על פתיחת שנת הלימודים והציג את אגף החינוך. ללא הצבעה.", en: "The head of the education department reported on the opening of the school year and presented the department. No vote." } },
         { num: 7, he: "תאריכי ישיבות 2025", en: "2025 meeting dates",
-          details: { he: "אושרו פה אחד תאריכי ישיבות המליאה ל-2025.", en: "The 2025 plenum meeting dates were approved unanimously." } },
+          details: { he: "אושרו פה אחד תאריכי ישיבות המליאה לשנת 2025.", en: "The plenum meeting dates for 2025 were approved unanimously." } },
         { num: 8, he: "תב\"רים", en: "TaBaRs",
-          details: { he: "אושרה סדרת תב\"רים — כולל תב\"ר 572 (תוספת משרד הפנים ₪821K, פה אחד) ותב\"ר 815 (ברוב קולות — שלמה בן צבי נגד); שאר התב\"רים אושרו.", en: "A series of TaBaRs were approved — including TaBaR 572 (Interior Ministry addition, unanimous) and TaBaR 815 (by majority — Shlomo Ben Tzvi against); the rest were approved." } },
+          details: { he: "שלושה-עשר תב\"רים. 572 — תוספת של ₪821 אלף ממשרד הפנים, אושר פה אחד. 815 אושר ברוב קולות, כשכולם בעד מלבד שלמה בן צבי שהצביע נגד. 836, 887, 889, 891, 892, 893, 894, 895, 896 ו-897 אושרו. תב\"ר 900 הורד תחילה מסדר היום בהחלטת המליאה, ובהמשך הישיבה הוחזר ואושר פה אחד.", en: "Thirteen capital budgets. 572 — an additional ₪821K from the Interior Ministry, approved unanimously. 815 passed by majority, with everyone in favour except Shlomo Ben Tzvi, who voted against. 836, 887, 889, 891, 892, 893, 894, 895, 896 and 897 were approved. Capital budget 900 was first removed from the agenda by decision of the plenum, then brought back later in the meeting and approved unanimously." } },
         { num: 9, he: "ארנונת חניון הקניון בזית", en: "Bazit mall-parking property tax",
-          details: { he: "דיון לבקשת אבי חדידה בנושא הנחת הארנונה לחניון הקניון בזית.", en: "A discussion, requested by Avi Hadida, on the property-tax discount for the Bazit mall parking." } }
+          details: { he: "דיון לבקשת אבי חדידה בנושא הנחת הארנונה לחניון הקניון בזית — נושא שחזר למליאה גם באוקטובר ובנובמבר.", en: "A discussion at Avi Hadida’s request on the arnona discount for the Zayit mall car park — a subject that returned to the plenum in both October and November." } }
       ]
     },
     {
@@ -1139,19 +1173,19 @@ const COUNCIL_DATA = {
       total_speaker_turns: 366,
       agenda: [
         { num: 1, he: "עדכון בריכת השחייה", en: "Swimming-pool update",
-          details: { he: "עדכון על מצב בריכת השחייה.", en: "An update on the swimming pool." } },
+          details: { he: "עדכון על מצב בריכת השחייה — הסעיף הראשון בסדר היום. ללא הצבעה.", en: "An update on the state of the swimming pool — the first item on the agenda. No vote." } },
         { num: 2, he: "אישור פרוטוקול 31.3.24", en: "Approval of the 31/03/24 protocol",
           details: { he: "אושר פה אחד.", en: "Approved unanimously." } },
         { num: 3, he: "אישור אורי צדוק כנציג המועצה", en: "Approve Uri Tzadok as council rep",
-          details: { he: "אושר פה אחד המשך כהונתו של אורי צדוק כנציג המועצה לאיגוד ערים לאיכות הסביבה.", en: "Uri Tzadok was approved unanimously to continue as council rep to the regional environmental association." } },
+          details: { he: "אושר פה אחד המשך כהונתו של אורי צדוק כנציג המועצה באיגוד ערים לאיכות הסביבה יהודה.", en: "Uri Tzadok’s continued service as the council’s representative to the Judea environmental cities association was approved unanimously." } },
         { num: 4, he: "עדכונים והסדרת כוח אדם", en: "HR updates and staffing",
-          details: { he: "אושר ברוב קולות שכר מנכ\"לית קבוע על פי חוק מ-1 במאי 2024; אורית סמואלס ועודד רביבי נמנעו.", en: "A permanent statutory CEO salary from May 1, 2024 was approved by majority; Orit Samuels and Oded Ravivi abstained." } },
+          details: { he: "אושר ברוב קולות קביעת שכר המנכ\"לית באופן קבוע על פי חוק, החל מ-1 במאי 2024; אורית סמואלס ועודד רביבי נמנעו.", en: "Fixing the director-general’s salary permanently in accordance with the law, from 1 May 2024, was approved by majority; Orit Samuels and Oded Revivi abstained." } },
         { num: 5, he: "תב\"רים", en: "TaBaRs",
-          details: { he: "אושרו פה אחד: תב\"ר 493 (אנדרטת שביל הגבורה), 876 (הנגשה פרטנית טכנולוגית), 877 (חינוך מיוחד ומתי\"א), 878 (סל מדע) ו-880 (נגישות אקוסטית).", en: "Approved unanimously: TaBaR 493 (Heroism Path monument), 876 (technological accessibility), 877 (special-education and MATIA equipment), 878 (science basket) and 880 (acoustic accessibility)." } },
+          details: { he: "חמישה תב\"רים, כולם אושרו פה אחד: 493 — שיפוץ אנדרטת שביל הגבורה; 876 — הנגשה פרטנית טכנולוגית; 877 — הצטיידות חינוך מיוחד ומתי\"א; 878 — פעילות סל מדע, במימון משרד המדע; ו-880 — נגישות אקוסטית בבית ספר עשה חיל.", en: "Five capital budgets, all approved unanimously: 493 — refurbishing the Heroism Path monument; 876 — individual technological accessibility; 877 — equipment for special education and the MATIA centre; 878 — science-basket activity, funded by the Science Ministry; and 880 — acoustic accessibility at the Ose Chayil school." } },
         { num: 6, he: "שונות", en: "Miscellaneous",
-          details: { he: "הוקדם מועד ישיבת המועצה הבאה (פה אחד).", en: "The next council meeting was moved earlier (unanimous)." } },
+          details: { he: "הוקדם פה אחד מועד ישיבת המועצה הבאה.", en: "Bringing forward the date of the next council meeting was approved unanimously." } },
         { num: 7, he: "כניסת פועלים", en: "Workers entry",
-          details: { he: "דיון בנושא כניסת פועלים ליישוב.", en: "A discussion on the entry of workers into the town." } }
+          details: { he: "דיון בנושא כניסת פועלים ליישוב — נושא שחזר לדיון במליאה גם בישיבות הבאות. ללא הצבעה.", en: "A discussion on the entry of workers into the town — a subject that returned to the plenum at later meetings. No vote." } }
       ]
     },
     {
@@ -3012,19 +3046,19 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj9_2", meeting: "jul9",
-      title: { he: "תב״ר 811 — פעולות למען קהילות", en: "TaBaR 811 — community actions" },
+      title: { he: "תב״ר 881 — פעולות למען קהילות", en: "TaBaR 881 — community actions" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
       id: "vj9_3", meeting: "jul9",
-      title: { he: "תב״ר 833 — בטיחות בדרכים 2024", en: "TaBaR 833 — road safety 2024" },
+      title: { he: "תב״ר 883 — בטיחות בדרכים 2024", en: "TaBaR 883 — road safety 2024" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
       id: "vj9_4", meeting: "jul9",
-      title: { he: "תב״ר 866 — סיוע לרשויות לצורכי הגנה", en: "TaBaR 866 — assistance to authorities for defense" },
+      title: { he: "תב״ר 886 — סיוע לרשויות לצורכי הגנה", en: "TaBaR 886 — assistance to authorities for defense" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
@@ -3088,31 +3122,31 @@ const COUNCIL_DATA = {
     },
     {
       id: "vo8_6", meeting: "oct8",
-      title: { he: "תב״ר 394 — חידוש מבני ציבור", en: "TaBaR 394 — public-building renewal" },
+      title: { he: "תב״ר 493 — חידוש מבני ציבור", en: "TaBaR 493 — public-building renewal" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vo8_7", meeting: "oct8",
-      title: { he: "תב״ר 845 — אורות עציון בנים", en: "TaBaR 845 — Orot Etzion Boys" },
+      title: { he: "תב״ר 548 — אורות עציון בנים", en: "TaBaR 548 — Orot Etzion Boys" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vo8_8", meeting: "oct8",
-      title: { he: "תב״ר 377 — חווה חקלאית", en: "TaBaR 377 — agricultural farm" },
+      title: { he: "תב״ר 773 — חווה חקלאית", en: "TaBaR 773 — agricultural farm" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vo8_9", meeting: "oct8",
-      title: { he: "תב״ר 597 — נגישות פרטנית לראייה", en: "TaBaR 597 — individual vision accessibility" },
+      title: { he: "תב״ר 795 — הנגשת ראייה פרטנית", en: "TaBaR 795 — individual vision accessibility" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vo8_10", meeting: "oct8",
-      title: { he: "תב״ר 328 — כיתת ותיקים", en: "TaBaR 328 — seniors classroom" },
+      title: { he: "תב״ר 823 — כיתת ותיקים", en: "TaBaR 823 — seniors classroom" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
@@ -3142,19 +3176,19 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn5_3", meeting: "nov5",
-      title: { he: "תב״ר 509 — תצפית ניידת", en: "TaBaR 509 — mobile observation post" },
+      title: { he: "תב״ר 905 — מערכת תצפית ניידת", en: "TaBaR 905 — mobile observation post" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vn5_4", meeting: "nov5",
-      title: { he: "תב״ר 609 — גרור סולר", en: "TaBaR 609 — diesel trailer" },
+      title: { he: "תב״ר 906 — גרור סולר", en: "TaBaR 906 — diesel trailer" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vn5_5", meeting: "nov5",
-      title: { he: "תב״ר 709 — ציוד צח״ש אפרת", en: "TaBaR 709 — Efrat rescue equipment" },
+      title: { he: "תב״ר 907 — ציוד לצח״י אפרת", en: "TaBaR 907 — Efrat rescue equipment" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
