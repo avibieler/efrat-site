@@ -30,7 +30,7 @@ const OUTAGE_EVENTS = [
     date: "2026-01-20", type: "water",
     neighborhoods: ["Zayit", "Tamar", "Dagan"],
     note_he: "הפסקת מים גדולה — מכליות מים הוצבו בבתי הספר אריאל, אלומים ואורות עציון לבנות. המים במכליות הוגדרו כלא ראויים לשתייה.",
-    note_en: "Major water outage — water tankers were placed at the Ariel, Alumim, and Orot Etzion Girls' schools. Tanker water designated for sanitation only, not drinking."
+    note_en: "Major water outage: water tankers were placed at the Ariel, Alumim, and Orot Etzion Girls' schools. Tanker water designated for sanitation only, not drinking."
   },
   {
     date: "2026-01-26", type: "water",

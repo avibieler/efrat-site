@@ -89,7 +89,7 @@
         <span class="inline-toggle-lang"><span data-lang="he">${m.focus.he}</span><span data-lang="en">${m.focus.en}</span></span>
       </p>
       <p style="font-size:0.82rem;color:var(--muted);line-height:1.6;margin-top:10px;">
-        <span class="inline-toggle-lang"><span data-lang="he">מבוסס על שיוך תורות הדיבור בתמלילי הישיבות לנושאים, לפי מילות מפתח. אומדן גס — לא כל משפט מסווג נכון, ואצל חברים שמדברים מעט המדגם קטן.</span><span data-lang="en">Based on matching speaking turns in the meeting transcripts to topics by keyword. A rough estimate — not every sentence is classified correctly, and for members who speak little the sample is small.</span></span>
+        <span class="inline-toggle-lang"><span data-lang="he">מבוסס על שיוך תורות הדיבור בתמלילי הישיבות לנושאים, לפי מילות מפתח. אומדן גס — לא כל משפט מסווג נכון, ואצל חברים שמדברים מעט המדגם קטן.</span><span data-lang="en">Based on matching speaking turns in the meeting transcripts to topics by keyword. A rough estimate: not every sentence is classified correctly, and for members who speak little the sample is small.</span></span>
       </p>
     </section>` : ''}
 
@@ -117,7 +117,7 @@
             <td class="title">
               <span class="inline-toggle-lang">
                 <span data-lang="he">${mt.title.he} — ${EfratSite.fmtDate(mt.date)}</span>
-                <span data-lang="en">${mt.title.en} — ${EfratSite.fmtDate(mt.date)}</span>
+                <span data-lang="en">${mt.title.en}, ${EfratSite.fmtDate(mt.date)}</span>
               </span>
             </td>
             <td>${m.attendance[mt.id] ? '✓' : '–'}</td>

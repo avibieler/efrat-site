@@ -164,7 +164,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   function meetingTag(m, lang) {
     if (!m || sharedDate[m.date] < 2) return '';
     const t = (lang === 'he' ? m.title.he : m.title.en) || '';
-    const parts = t.split(/\s[—–-]\s/);   // only a spaced dash splits, so "property-tax" stays intact
+    const parts = t.split(/\s[—–-]\s|:\s/);   // a spaced dash (Hebrew) or a colon (English) splits; "property-tax" stays intact
     const tail = parts.length > 1 ? parts.slice(1).join(' - ').trim() : '';
     return tail || (lang === 'he' ? 'מן המניין' : 'regular');
   }
