@@ -43,7 +43,7 @@ efrat-council-site/
 `metadata`, `members[]`, `meetings[]`, `votes[]`, `topic_words{}`, `topics[]`,
 `key_moments[]`.
 
-Current scale: **36 meetings, 270 agenda items, 217 votes, 17 members,
+Current scale: **37 meetings, 284 agenda items, 233 votes, 17 members,
 30 topics.** Keep `metadata.meetings_analyzed` in step with `meetings.length`.
 
 ---
@@ -130,16 +130,29 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
 ### Adding a meeting
 
 1. `pdftotext -layout "meetings - reference/<file>.pdf" out.txt`, then strip
-   RTL control chars (`U+200E/200F/202A–202E/2066–2069`).
+   RTL control chars (`U+200E/200F/202A–202E/2066–2069`). On Windows (Git
+   Bash's mingw build) add `-enc UTF-8` and write to a file, or every Hebrew
+   letter is silently dropped. That build also writes speaker labels as
+   `name ]role :]`; the corpus format is `name [role]:`, so convert before
+   counting turns or running the topic-words script. Numbers in the
+   transcript can come out scrambled (`075,4`); use only ones that read
+   unambiguously.
 2. Pull agenda items, decisions, attendance, speaker turns per member.
+   Count turns with the topic-words script's speaker pattern (one match per
+   `name [role]:` line, matched on surname); `total_speaker_turns` is the sum
+   over members. Votes list all 11 current members: a member who left
+   mid-meeting is `not_voting`, one who never came is `absent`.
 3. Insert the meeting object and its votes into `data.js`.
 4. Add the new meeting id to `attendance` **and** `speaker_turns` for **all 17
    members** — including former members, who get `false` / `0`.
 5. Wire the meeting into the relevant `topics[].meetings`.
 6. Bump `metadata.meetings_analyzed` and `date_range.to` if newer.
 7. Update the counts that are hard-coded elsewhere: `about.html` source lists
-   (Hebrew **and** English), `alignment.html` (3 places), `meetings.html` schema.
-8. Recompute `topic_words`.
+   (Hebrew **and** English), `alignment.html` (3 places), `meetings.html` schema,
+   and for a 2026 meeting the figures in `wrapped-2026.html` (protocols, agenda
+   items, votes, speaking turns, unanimity % and the sentence under it).
+8. Recompute `topic_words`. Link a meeting to a topic only if it was actually
+   discussed there: a passing mention inflates that topic's word count.
 
 Decisions read `פה אחד` / `Unanimous`, or
 `עבר ברוב קולות; נגד: X` / `Passed by majority; against: X`.
@@ -147,10 +160,15 @@ Vote positions are `for | against | abstain | not_voting | absent`.
 
 ### Recomputing topic_words
 
-`topicwords2.py` (kept in the working-session outputs, not the repo) attributes
+`topicwords2.py` (kept in the working-session outputs, not the repo; last found
+with its `corpus/` and `topic_meetings.json` under the desktop app's
+`local-agent-mode-sessions/.../outputs/` folder) attributes
 transcript words to topics by keyword, **scoped to each topic's own meetings** —
 that scoping is what keeps generic words like מים or ועדה from over-attributing.
-It runs over a corpus of cleaned transcripts, one per meeting id.
+It runs over a corpus of cleaned transcripts, one per meeting id. The Sept 1,
+2026 transcript is **not** in that corpus folder (it was added from a temporary
+copy): regenerate it from the PDF as in step 1 and map it to `sep1` before the
+next run, or that meeting's words drop out.
 
 Caveat worth knowing: the Sept 26 2025 protocol is a **scanned image**, so it
 yields no text and sits outside the corpus. That's why `mayor-us-trip` shows
@@ -201,9 +219,9 @@ It's a transparency site, so the record has to be defensible:
 
 ## Open items
 
-- **Sept 1, 2026 meeting is missing.** Referenced by the Oct 6 protocol, which
-  approves it. Avi is chasing the transcript from a council member. It will be
-  meeting 37.
+- **Speaker turns for Yishai Fleisher on Nov 3, 2026 are recorded as 0**, but
+  he gave that meeting's Torah teaching and the transcript has 10 turns for him.
+  Other stored counts differ from a regex recount by a few turns either way.
 - `fmtDate` renders dashes (`03-11-26`) though dd/mm/yy was originally asked
   for; deliberate change at some point, unconfirmed.
 - Queued: Reddit-style topic upvotes (Upstash Redis + a Vercel serverless
