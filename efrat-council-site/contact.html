@@ -200,7 +200,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <script>
           (function() {
             var el = document.getElementById('subject');
-            var lang = (function(){ try { return localStorage.getItem('efrat-lang') || 'he'; } catch(e){ return 'he'; }})();
+            var lang = (function(){ try { var q = new URLSearchParams(location.search).get('lang'); if (q === 'en' || q === 'he') return q; return localStorage.getItem('efrat-lang') || 'he'; } catch(e){ return 'he'; }})();
             el.placeholder = lang === 'he' ? 'נושא ההודעה' : 'Message subject';
           })();
         </script>

@@ -60,7 +60,9 @@ Every user-visible string exists twice, wrapped in a toggle:
 
 CSS hides both and reveals one by a class on the wrapper (`.he` or `.en`).
 Use `.toggle-lang` for block-level pairs, `.inline-toggle-lang` for inline.
-Language is persisted in `localStorage['efrat-lang']`, default `he`.
+Language is persisted in `localStorage['efrat-lang']`, default `he`. A link can
+pick it with `?lang=en` or `?lang=he` (handled at the top of `app.js`, before page
+scripts read the setting), e.g. for the English half of a social-media post.
 
 Three rules that matter:
 
@@ -148,7 +150,13 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
 7. Update the counts that are hard-coded elsewhere: `about.html` source lists
    (Hebrew **and** English), `alignment.html` (3 places), `meetings.html` schema,
    and for a 2026 meeting the figures in `wrapped-2026.html` (protocols, agenda
-   items, votes, speaking turns, unanimity % and the sentence under it).
+   items, votes, speaking turns, unanimity % and the sentence under it), and the
+   transcript word total on the homepage (`index.html`, Hebrew and English; it
+   matches the "corpus words" figure `topic_words.py` prints), and the figures in
+   the wrapped page's Facebook preview image: edit `tools/og-image/wrapped-2026.html`,
+   then re-render `efrat-council-site/assets/og-wrapped-2026.png` with headless Edge
+   (`msedge --headless=new --user-data-dir=<temp dir> --window-size=1200,630
+   --force-device-scale-factor=1 --virtual-time-budget=8000 --screenshot=<png> <html>`).
 8. Recompute `topic_words` (`python tools/topic-words/topic_words.py`, after
    mapping the new transcript in its `FILE2MTG`). Link a meeting to a topic
    only if it was actually discussed there: a passing mention inflates that

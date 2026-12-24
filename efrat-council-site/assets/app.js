@@ -1,5 +1,12 @@
 // Shared site logic for language toggle + chart drawing
 (function() {
+  // A link can choose the language: page.html?lang=en (or ?lang=he). It is saved
+  // straight away, before the page's own scripts read 'efrat-lang', and remembered.
+  var urlLang = null;
+  try {
+    var q = new URLSearchParams(location.search).get('lang');
+    if (q === 'en' || q === 'he') { urlLang = q; localStorage.setItem('efrat-lang', q); }
+  } catch (e) {}
   function applyLang(lang) {
     document.documentElement.setAttribute('lang', lang);
     document.querySelectorAll('.toggle-lang, .inline-toggle-lang').forEach(el => {
@@ -12,8 +19,8 @@
     try { localStorage.setItem('efrat-lang', lang); } catch (e) {}
   }
   function initLang() {
-    let saved = 'he';
-    try { saved = localStorage.getItem('efrat-lang') || 'he'; } catch (e) {}
+    let saved = urlLang || 'he';
+    try { saved = urlLang || localStorage.getItem('efrat-lang') || 'he'; } catch (e) {}
     applyLang(saved);
     document.querySelectorAll('.lang-toggle button').forEach(b => {
       b.addEventListener('click', () => {
