@@ -129,19 +129,17 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
 
 ### Adding a meeting
 
-1. `pdftotext -layout "meetings - reference/<file>.pdf" out.txt`, then strip
-   RTL control chars (`U+200E/200F/202A–202E/2066–2069`). On Windows (Git
-   Bash's mingw build) add `-enc UTF-8` and write to a file, or every Hebrew
-   letter is silently dropped. That build also writes speaker labels as
-   `name ]role :]`; the corpus format is `name [role]:`, so convert before
-   counting turns or running the topic-words script. Numbers in the
-   transcript can come out scrambled (`075,4`); use only ones that read
-   unambiguously.
+1. `python tools/topic-words/prepare_transcript.py "efrat-council-site/meetings - reference/<file>.pdf"`
+   extracts the text into `tools/topic-words/corpus/`. It handles the
+   Windows traps: Git Bash's `pdftotext` silently drops every Hebrew letter
+   without `-enc UTF-8`, and writes speaker labels as `name ]role :]` where
+   the tools expect `name [role]:`. Numbers in the transcript can come out
+   scrambled (`075,4`); use only ones that read unambiguously.
 2. Pull agenda items, decisions, attendance, speaker turns per member.
-   Count turns with the topic-words script's speaker pattern (one match per
-   `name [role]:` line, matched on surname); `total_speaker_turns` is the sum
-   over members. Votes list all 11 current members: a member who left
-   mid-meeting is `not_voting`, one who never came is `absent`.
+   `python tools/topic-words/count_turns.py tools/topic-words/corpus/<file>.txt`
+   gives each member's turns; `total_speaker_turns` is their sum. Votes list
+   all 11 current members: a member who left mid-meeting is `not_voting`, one
+   who never came is `absent`.
 3. Insert the meeting object and its votes into `data.js`.
 4. Add the new meeting id to `attendance` **and** `speaker_turns` for **all 17
    members** — including former members, who get `false` / `0`.
@@ -151,8 +149,10 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
    (Hebrew **and** English), `alignment.html` (3 places), `meetings.html` schema,
    and for a 2026 meeting the figures in `wrapped-2026.html` (protocols, agenda
    items, votes, speaking turns, unanimity % and the sentence under it).
-8. Recompute `topic_words`. Link a meeting to a topic only if it was actually
-   discussed there: a passing mention inflates that topic's word count.
+8. Recompute `topic_words` (`python tools/topic-words/topic_words.py`, after
+   mapping the new transcript in its `FILE2MTG`). Link a meeting to a topic
+   only if it was actually discussed there: a passing mention inflates that
+   topic's word count.
 
 Decisions read `פה אחד` / `Unanimous`, or
 `עבר ברוב קולות; נגד: X` / `Passed by majority; against: X`.
@@ -160,15 +160,13 @@ Vote positions are `for | against | abstain | not_voting | absent`.
 
 ### Recomputing topic_words
 
-`topicwords2.py` (kept in the working-session outputs, not the repo; last found
-with its `corpus/` and `topic_meetings.json` under the desktop app's
-`local-agent-mode-sessions/.../outputs/` folder) attributes
-transcript words to topics by keyword, **scoped to each topic's own meetings** —
-that scoping is what keeps generic words like מים or ועדה from over-attributing.
-It runs over a corpus of cleaned transcripts, one per meeting id. The Sept 1,
-2026 transcript is **not** in that corpus folder (it was added from a temporary
-copy): regenerate it from the PDF as in step 1 and map it to `sep1` before the
-next run, or that meeting's words drop out.
+`tools/topic-words/topic_words.py` (see its README) attributes transcript
+words to topics by keyword, **scoped to each topic's own meetings** — that
+scoping is what keeps generic words like מים or ועדה from over-attributing.
+It runs over `tools/topic-words/corpus/`, one cleaned transcript per meeting,
+and reads each topic's meetings straight from `data.js`.
+`python tools/topic-words/topic_words.py --check` confirms the values in
+`data.js` match the script (it did for all 30 topics on 24 Dec 2026).
 
 Caveat worth knowing: the Sept 26 2025 protocol is a **scanned image**, so it
 yields no text and sits outside the corpus. That's why `mayor-us-trip` shows
