@@ -70,6 +70,7 @@
         </h2>
         <div style="color:var(--muted);font-size:1rem;margin-top:4px;">
           <span class="inline-toggle-lang"><span data-lang="he">${m.role.he}</span><span data-lang="en">${m.role.en}</span></span>
+          ${m.list ? `<span class="inline-toggle-lang"><span data-lang="he"> · רשימת ${m.list.he}</span><span data-lang="en"> · ${m.list.en} list</span></span>` : ''}
 
         </div>
       </div>

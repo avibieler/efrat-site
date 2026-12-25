@@ -43,7 +43,7 @@ efrat-council-site/
 `metadata`, `members[]`, `meetings[]`, `votes[]`, `topic_words{}`, `topics[]`,
 `key_moments[]`.
 
-Current scale: **37 meetings, 284 agenda items, 233 votes, 17 members,
+Current scale: **37 meetings, 284 agenda items, 233 votes, 14 members,
 30 topics.** Keep `metadata.meetings_analyzed` in step with `meetings.length`.
 
 ---
@@ -108,6 +108,13 @@ key changes every time. Assert on it rather than hard-coding.
 already has a trailing comma produces `},,` — a `null` entry. Check with
 `arr.filter(x => !x).length === 0`.
 
+**7. Protocol attendance headers can be stale.** The 31 Mar and 15 Apr 2024
+headers list people from the outgoing council (Gnatek, Wolfe, Gershinsky, and
+Spitz months before he joined), which once put three non-members on the site.
+Check attendance against who speaks or is named in votes, and membership
+against the Interior Ministry's official list of those elected
+(gov.il/he/pages/reshumak-elected).
+
 ---
 
 ## Verify before every commit
@@ -143,7 +150,7 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
    all 11 current members: a member who left mid-meeting is `not_voting`, one
    who never came is `absent`.
 3. Insert the meeting object and its votes into `data.js`.
-4. Add the new meeting id to `attendance` **and** `speaker_turns` for **all 17
+4. Add the new meeting id to `attendance` **and** `speaker_turns` for **all 14
    members** — including former members, who get `false` / `0`.
 5. Wire the meeting into the relevant `topics[].meetings`.
 6. Bump `metadata.meetings_analyzed` and `date_range.to` if newer.

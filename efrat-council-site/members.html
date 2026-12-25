@@ -106,6 +106,10 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <span data-lang="he">מיון לפי מספר תורות דיבור בכל הישיבות. לחיצה על כרטיס פותחת פרופיל מלא.</span>
     <span data-lang="en">Sorted by total speaker turns across all meetings. Click any card for the full profile.</span>
   </p>
+  <p class="toggle-lang" style="font-size:0.85rem;color:var(--muted);">
+    <span data-lang="he">הרשימות לפי <a href="https://www.gov.il/he/pages/reshumak-elected" target="_blank" rel="noopener" style="color:var(--accent);">תוצאות הבחירות הרשמיות של משרד הפנים</a> (פברואר 2024). מנחם שפיץ, דנה שפיגל וטליה מרכוס נכנסו בספטמבר 2024 למושבים של אפרת מתחדשת שהתפנו, וחבר שעוזב מוחלף תמיד מאותה רשימה.</span>
+    <span data-lang="en">Lists are from the <a href="https://www.gov.il/he/pages/reshumak-elected" target="_blank" rel="noopener" style="color:var(--accent);">Interior Ministry's official election results</a> (February 2024). Menachem Spitz, Dana Spiegel and Talia Marcus took vacated Efrat Mitchadeshet seats in September 2024; a departing member is always replaced from the same list.</span>
+  </p>
 
 
 
@@ -156,6 +160,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <div class="meta">
             <span class="inline-toggle-lang"><span data-lang="he">${m.role.he}</span><span data-lang="en">${m.role.en}</span></span>
           </div>
+          ${m.list ? `<div class="meta">
+            <span class="inline-toggle-lang"><span data-lang="he">רשימה: ${m.list.he}</span><span data-lang="en">List: ${m.list.en}</span></span>
+          </div>` : ''}
         </div>
       </div>
 
