@@ -55,6 +55,37 @@
     initials(name) {
       return name.split(/\s+/).map(n => n[0]).slice(0, 2).join('').toUpperCase();
     },
+    // One colour per 2024 list, keyed by list.en. Six colours people would call by different
+    // names (blue, brick, green, gold, charcoal, rose), toned to the site. Avoid neighbours such
+    // as blue + purple + lavender: they score well for colour-blindness but are hard to follow.
+    // Brick and green differ in lightness too, so colour-blind readers can separate them.
+    // fg is the readable text on bg. Key order is display order: the mayor's list, then by seats.
+    LIST_COLORS: {
+      'Yachad':             { bg: '#e3b02f', fg: '#1e2a36' },
+      'Efrat Sheli':        { bg: '#2e6fb7', fg: '#ffffff' },
+      'Efrat Mitchadeshet': { bg: '#ad3b27', fg: '#ffffff' },
+      'Efrat BaTnufa':      { bg: '#6fa656', fg: '#1e2a36' },
+      'Yoter LeEfrat':      { bg: '#33373d', fg: '#ffffff' },
+      'Efrat City':         { bg: '#e592a8', fg: '#1e2a36' }
+    },
+    listColor(m) {
+      return (m && m.list && this.LIST_COLORS[m.list.en]) || { bg: 'var(--accent-soft)', fg: 'var(--accent)' };
+    },
+    avatarStyle(m) { const c = this.listColor(m); return 'background:' + c.bg + ';color:' + c.fg + ';'; },
+    // Members grouped by list, in LIST_COLORS order; former members last, grouped the same way
+    byList(members) {
+      const order = Object.keys(this.LIST_COLORS);
+      const rank = m => { const i = m.list ? order.indexOf(m.list.en) : -1; return (m.council_to ? 100 : 0) + (i < 0 ? 99 : i); };
+      return members.map((m, i) => ({ m, i })).sort((a, b) => rank(a.m) - rank(b.m) || a.i - b.i).map(x => x.m);
+    },
+    // Key of list colours, in the same order
+    listKey(members) {
+      const seen = {};
+      return '<div class="list-key">' + this.byList(members).filter(m => m.list && !seen[m.list.en] && (seen[m.list.en] = true)).map(m =>
+        '<span class="lk"><span class="lk-sw" style="background:' + this.listColor(m).bg + ';"></span>' +
+        '<span class="inline-toggle-lang"><span data-lang="he">' + m.list.he + '</span><span data-lang="en">' + m.list.en + '</span></span></span>'
+      ).join('') + '</div>';
+    },
     cellClass(pos) { return 'cell-' + (pos || 'absent'); },
     posLabel(pos, lang) {
       const m = {

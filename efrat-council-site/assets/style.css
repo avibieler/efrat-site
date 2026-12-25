@@ -163,6 +163,11 @@ h2.section-title {
 }
 .card:hover { transform: translateY(-1px); box-shadow: 0 4px 10px rgba(0,0,0,0.06); }
 .card h3 { margin: 0 0 8px; font-size: 1.05rem; }
+
+/* Key of the 2024 election lists; colours come from EfratSite.LIST_COLORS in app.js */
+.list-key { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 10px 0 18px; font-size: 0.85rem; color: var(--ink); }
+.list-key .lk { display: inline-flex; align-items: center; gap: 7px; }
+.list-key .lk-sw { width: 13px; height: 13px; border-radius: 50%; flex-shrink: 0; }
 .card .meta { font-size: 0.82rem; color: var(--muted); margin-bottom: 8px; }
 .card .body { font-size: 0.93rem; color: var(--ink); }
 
@@ -200,6 +205,9 @@ table.votes th { background: #f3eee2; font-size: 0.78rem; text-transform: upperc
 table.votes td.title { text-align: start; font-weight: 500; }
 table.votes tr:last-child td { border-bottom: none; }
 
+/* Physical sides, not border-inline-start: the header names use a vertical writing mode, which turns "inline" sideways */
+table.votes .grp-start { border-left: 2px solid #a9a18f; }
+[lang="he"] table.votes .grp-start { border-left: 0; border-right: 2px solid #a9a18f; }
 .cell-for { background: #dff0e3; color: #1d5836; font-weight: 600; }
 .cell-against { background: #f4d8d4; color: #7a1c1c; font-weight: 600; }
 .cell-abstain { background: #fbeccd; color: #7a5400; font-weight: 600; }

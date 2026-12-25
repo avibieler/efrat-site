@@ -113,6 +113,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
 
 
+  <div id="list-key"></div>
   <div id="member-grid" class="card-grid"></div>
 </main>
 
@@ -141,6 +142,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   // Sort by total speaker turns descending
   const members = COUNCIL_DATA.members.slice().sort((a, b) => sumTurns(b) - sumTurns(a));
 
+  document.getElementById('list-key').innerHTML = EfratSite.listKey(COUNCIL_DATA.members);
+
   members.forEach(m => {
     const total = sumTurns(m);
     const myMeetings = tenureMeetings(m);
@@ -152,7 +155,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     card.innerHTML = `
       <div style="display:flex; align-items:center; gap:10px; margin-bottom:10px;">
-        <div class="avatar" style="width:42px;height:42px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;">${EfratSite.initials(m.en)}</div>
+        <div class="avatar" style="width:42px;height:42px;border-radius:50%;${EfratSite.avatarStyle(m)}display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;">${EfratSite.initials(m.en)}</div>
         <div style="min-width:0;">
           <h3 style="margin:0;">
             <span class="inline-toggle-lang"><span data-lang="he">${m.he}</span><span data-lang="en">${m.en}</span></span>

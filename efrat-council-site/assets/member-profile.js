@@ -63,7 +63,7 @@
     </div>
 
     <section class="hero" style="display:flex;gap:24px;align-items:center;flex-wrap:wrap;">
-      <div class="avatar" style="width:80px;height:80px;border-radius:50%;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.8rem;flex-shrink:0;">${EfratSite.initials(m.en)}</div>
+      <div class="avatar" style="width:80px;height:80px;border-radius:50%;${EfratSite.avatarStyle(m)}display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.8rem;flex-shrink:0;">${EfratSite.initials(m.en)}</div>
       <div style="flex:1;min-width:220px;">
         <h2 style="margin:0;font-size:2rem;">
           <span class="inline-toggle-lang"><span data-lang="he">${m.he}</span><span data-lang="en">${m.en}</span></span>

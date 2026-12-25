@@ -27,7 +27,7 @@
       return `
         <div class="speaker-position">
           <div class="sp-header">
-            <div class="sp-avatar">${EfratSite.initials(m.en)}</div>
+            <div class="sp-avatar" style="${EfratSite.avatarStyle(m)}" title="${m.list ? m.list.he + ' · ' + m.list.en : ''}">${EfratSite.initials(m.en)}</div>
             <div>
               <div class="sp-name">
                 <span class="inline-toggle-lang"><span data-lang="he">${m.he}</span><span data-lang="en">${m.en}</span></span>

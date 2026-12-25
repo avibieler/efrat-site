@@ -79,7 +79,6 @@ const COUNCIL_DATA = {
     },
     {
       id: "menachem-spitz",
-      tenure: [["2024-03-01","2024-05-01"],["2024-09-03",null]],
       council_from: "2024-09-03", council_to: null,
       he: "מנחם שפיץ",
       en: "Menachem Spitz",

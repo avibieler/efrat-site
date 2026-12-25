@@ -118,6 +118,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
   </div>
 
   <h2 class="section-title toggle-lang"><span data-lang="he">מטריצת הצבעה מלאה</span><span data-lang="en">Full vote matrix</span></h2>
+  <p class="toggle-lang" style="font-size:0.85rem;color:var(--muted);margin-bottom:0;">
+    <span data-lang="he">החברים מקובצים לפי הרשימה שבה נבחרו, כפי שמציין הפס הצבעוני מעל כל שם. חברים לשעבר מופיעים בסוף.</span>
+    <span data-lang="en">Members are grouped by the list they were elected on, shown by the coloured bar above each name. Former members come last.</span>
+  </p>
+  <div id="list-key"></div>
   <div class="matrix-wrap">
     <table class="votes" id="vote-matrix"></table>
   </div>
@@ -136,7 +141,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 <script>
 (function() {
   const votes = COUNCIL_DATA.votes;
-  const members = COUNCIL_DATA.members;
+  // Columns are grouped by list, former members last; a divider marks where each group starts
+  const members = EfratSite.byList(COUNCIL_DATA.members);
+  const groupOf = m => (m.council_to ? 'former ' : '') + (m.list ? m.list.en : '');
+  const starts = members.map((m, i) => i === 0 || groupOf(m) !== groupOf(members[i - 1]));
+
+  document.getElementById('list-key').innerHTML = EfratSite.listKey(members);
 
   // ---- Vote matrix ----
   const tbl = document.getElementById('vote-matrix');
@@ -145,8 +155,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <th style="min-width:240px;text-align:start;">
       <span class="inline-toggle-lang"><span data-lang="he">הצבעה</span><span data-lang="en">Vote</span></span>
     </th>
-    ${members.map(m => `
-      <th style="font-size:0.7rem;writing-mode:vertical-rl;text-orientation:mixed;height:120px;">
+    ${members.map((m, i) => `
+      <th class="${starts[i] ? 'grp-start' : ''}" title="${m.list ? m.list.he + ' · ' + m.list.en : ''}" style="font-size:0.7rem;writing-mode:vertical-rl;text-orientation:mixed;height:120px;border-top:7px solid ${EfratSite.listColor(m).bg};">
         <span class="inline-toggle-lang"><span data-lang="he">${m.he}</span><span data-lang="en">${m.en}</span></span>
       </th>
     `).join('')}
@@ -191,9 +201,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
         <span class="inline-toggle-lang"><span data-lang="he">${v.title.he}</span><span data-lang="en">${v.title.en}</span></span>
       </td>
-      ${members.map(m => {
+      ${members.map((m, i) => {
         const pos = v.positions[m.id] || 'absent';
-        return `<td class="cell-${pos}" title="${EfratSite.posLabel(pos,'en')}">${pos === 'for' ? '✓' : pos === 'against' ? '✗' : pos === 'abstain' ? '◐' : pos === 'not_voting' ? '–' : '·'}</td>`;
+        return `<td class="cell-${pos}${starts[i] ? ' grp-start' : ''}" title="${EfratSite.posLabel(pos,'en')}">${pos === 'for' ? '✓' : pos === 'against' ? '✗' : pos === 'abstain' ? '◐' : pos === 'not_voting' ? '–' : '·'}</td>`;
       }).join('')}
     `;
     tbl.appendChild(tr);
