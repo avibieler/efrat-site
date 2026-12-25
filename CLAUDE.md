@@ -115,6 +115,10 @@ Check attendance against who speaks or is named in votes, and membership
 against the Interior Ministry's official list of those elected
 (gov.il/he/pages/reshumak-elected).
 
+**8. Two people named Ben Tzvi.** Avraham Ben Tzvi left the council in March 2024
+and later appears as a resident, though the 31 Mar 2024 transcript still labels
+him `[חבר מועצה]`. His turns are not Shlomo Ben Tzvi's: match the first name.
+
 ---
 
 ## Verify before every commit
@@ -232,9 +236,8 @@ It's a transparency site, so the record has to be defensible:
 
 ## Open items
 
-- **Speaker turns for Yishai Fleisher on Nov 3, 2026 are recorded as 0**, but
-  he gave that meeting's Torah teaching and the transcript has 10 turns for him.
-  Other stored counts differ from a regex recount by a few turns either way.
+- Stored speaker turns differ from a regex recount by a few turns either way in
+  some meetings.
 - `fmtDate` renders dashes (`03-11-26`) though dd/mm/yy was originally asked
   for; deliberate change at some point, unconfirmed.
 - Queued: Reddit-style topic upvotes (Upstash Redis + a Vercel serverless
