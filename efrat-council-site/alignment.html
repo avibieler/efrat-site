@@ -119,8 +119,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
   <h2 class="section-title toggle-lang"><span data-lang="he">מטריצת הצבעה מלאה</span><span data-lang="en">Full vote matrix</span></h2>
   <p class="toggle-lang" style="font-size:0.85rem;color:var(--muted);margin-bottom:0;">
-    <span data-lang="he">החברים מקובצים לפי הרשימה שבה נבחרו, כפי שמציין הפס הצבעוני מעל כל שם. חברים לשעבר מופיעים בסוף.</span>
-    <span data-lang="en">Members are grouped by the list they were elected on, shown by the coloured bar above each name. Former members come last.</span>
+    <span data-lang="he">החברים מקובצים לפי הרשימה שבה נבחרו, כפי שמציין הפס הצבעוני מעל כל שם. חברים לשעבר מופיעים בסוף. לחיצה על הצבעה פותחת את סיכום הנושא שעליו הצביעו.</span>
+    <span data-lang="en">Members are grouped by the list they were elected on, shown by the coloured bar above each name. Former members come last. Click any vote to read a summary of what it was about.</span>
   </p>
   <div id="list-key"></div>
   <div class="matrix-wrap">
@@ -194,12 +194,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const iso = mtg ? mtg.date : '';
     const tagHe = meetingTag(mtg, 'he'), tagEn = meetingTag(mtg, 'en');
     const tr = document.createElement('tr');
+    tr.dataset.href = EfratSite.voteUrl(v);
     tr.innerHTML = `
       <td class="title">
         <div style="font-size:0.7rem;color:var(--muted);">
           <span class="inline-toggle-lang"><span data-lang="he"><span style="white-space:nowrap;">${EfratSite.fmtDateFull(iso, 'he')}</span>${tagHe ? ' · ' + tagHe : ''}</span><span data-lang="en"><span style="white-space:nowrap;">${EfratSite.fmtDateFull(iso, 'en')}</span>${tagEn ? ' · ' + tagEn : ''}</span></span>
         </div>
-        <span class="inline-toggle-lang"><span data-lang="he">${v.title.he}</span><span data-lang="en">${v.title.en}</span></span>
+        <a href="${EfratSite.voteUrl(v)}"><span class="inline-toggle-lang"><span data-lang="he">${v.title.he}</span><span data-lang="en">${v.title.en}</span></span></a>
       </td>
       ${members.map((m, i) => {
         const pos = v.positions[m.id] || 'absent';
@@ -207,6 +208,13 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       }).join('')}
     `;
     tbl.appendChild(tr);
+  });
+
+  // The title is the real link; clicking any ✓ or ✗ in the row goes to the same place
+  tbl.addEventListener('click', e => {
+    const row = e.target.closest('tr[data-href]');
+    if (!row || e.target.closest('a') || String(getSelection())) return;
+    if (e.ctrlKey || e.metaKey) window.open(row.dataset.href); else location.href = row.dataset.href;
   });
 
   // Re-apply lang

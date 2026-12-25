@@ -129,6 +129,7 @@ node --check assets/*.js                     # each file individually
 Then parse `data.js` and assert:
 - counts: meetings / votes / members / topics match expectations
 - no agenda item missing `details.he` or `details.en`
+- every vote's `item` is the `num` of an agenda item in its own meeting
 - no topic pointing at a non-existent meeting or member
 - no `<`, `>` or `&` in text that gets interpolated into `innerHTML`
 - every `.html` ends with `</html>`; no null bytes anywhere
@@ -153,7 +154,9 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
    gives each member's turns; `total_speaker_turns` is their sum. Votes list
    all 11 current members: a member who left mid-meeting is `not_voting`, one
    who never came is `absent`.
-3. Insert the meeting object and its votes into `data.js`.
+3. Insert the meeting object and its votes into `data.js`. Each vote needs
+   `item`: the `num` of the agenda item whose summary explains it. The matrix and
+   member profiles link each vote there (`meetings.html#vote-<id>`).
 4. Add the new meeting id to `attendance` **and** `speaker_turns` for **all 14
    members** — including former members, who get `false` / `0`.
 5. Wire the meeting into the relevant `topics[].meetings`.

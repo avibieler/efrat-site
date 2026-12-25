@@ -86,6 +86,8 @@
         '<span class="inline-toggle-lang"><span data-lang="he">' + m.list.he + '</span><span data-lang="en">' + m.list.en + '</span></span></span>'
       ).join('') + '</div>';
     },
+    // Opens the meetings page at the agenda item that explains this vote (v.item)
+    voteUrl(v) { return 'meetings.html#vote-' + v.id; },
     cellClass(pos) { return 'cell-' + (pos || 'absent'); },
     posLabel(pos, lang) {
       const m = {

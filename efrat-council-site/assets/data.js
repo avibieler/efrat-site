@@ -280,7 +280,7 @@ const COUNCIL_DATA = {
         { num: 9, he: "סקירה: חופש הדיבור של חברי מועצה — עקיבא סילבצקי", en: "Briefing: council members’ freedom of speech: Akiva Silvetzky",
           details: { he: "היועץ המשפטי עקיבא סילבצקי נשא סקירה על גבולות הביטוי של נבחרי ציבור — \"איפה צריכות להידלק הנורות\" — בדגש על דיני לשון הרע בלבד ולא על דיני שמיים. הוא תיאר את האיזון שחוק איסור לשון הרע נועד לקיים: מצד אחד זכותו של אדם לשמו הטוב, שאותה אפשר לפגוע אפילו באמירת אמת; ומצד שני חופש הביטוי. לכך מתווסף משקל נוסף — חברי מועצה הם נבחרי ציבור האמורים למלא את תפקידם ללא מורא, להביע ביקורת ולבדוק דברים, והשקיפות היא אינטרס שיש להגן עליו. ההמלצה המעשית: לשמור על פרופורציה ולהפנות את הדברים לכתובת הנכונה — מי שמבחין במחדל בהתנהגות עובד ופונה למבקר המועצה יהיה מוגן גם אם יתברר בדיעבד שהתלונה לא הייתה מדויקת, משום שפעל במסגרת תפקידו.", en: "Legal adviser Akiva Silvetzky gave a briefing on the limits of elected members’ speech, \"where the warning lights should come on\", confined to defamation law and not, as he put it, to the heavenly court. He described the balance the defamation law is meant to hold: on one side a person’s right to their good name, which can be injured even by a true statement; on the other, freedom of expression. To these is added a further weight: council members are elected representatives who are meant to carry out their role without fear, to voice criticism and to check things, and transparency is an interest deserving protection. His practical advice: keep a sense of proportion and direct matters to the right address: someone who notices a failing in an employee’s conduct and takes it to the council auditor will be protected even if the complaint later proves inaccurate, because they acted within their role." } },
         { num: 10, he: "תב\"רים", en: "Capital budgets",
-          details: { he: "אושרו פה אחד שבעה תב\"רים: 911 — תוכנית המראה ארגונית, ₪250 אלף ממשרד הפנים; 912; 913; 914; 915 — מערכת מצלמות למורדות התאנה; 916; ו-917 — שיפור המוכנות לחירום, ₪71 אלף ממשרד הפנים. ישי פליישר עזב את הישיבה לפני ההצבעות.", en: "Seven capital budgets were approved unanimously: 911: an organisational growth programme, ₪250K from the Interior Ministry; 912; 913; 914; 915: a camera system for Mordot HaTe’ena; 916; and 917: improving emergency readiness, ₪71K from the Interior Ministry. Yishai Fleisher left the meeting before the votes." } },
+          details: { he: "אושרו פה אחד שבעה תב\"רים: 911 — תוכנית המראה ארגונית, ₪250 אלף ממשרד הפנים; 912 — מצלמות ביטחון חיצוניות, ₪150 אלף ממשרד הביטחון; 913 ו-914 — מצלמות חיצוניות נוספות, לפי אותו עיקרון; 915 — מערכת מצלמות למורדות התאנה; 916 — הכיכר בכניסה לאפרת, שדרוג וייפוי עם אלמנט מים, ₪400 אלף ממשרד הפנים ו-₪64 אלף מהמועצה; ו-917 — שיפור המוכנות לחירום, ₪71 אלף ממשרד הפנים. בדיון על המצלמות התריעה אביטל כהן על פגיעה בפרטיות — \"לא ייתכן שאנחנו ממלאים את עצמנו במצלמות\" — והצביעה בעד לאחר שהובהר שמדובר במצלמות חוץ. לגבי הכיכר שאלה אריאלה פרי אם תהיה גבוהה מדי ותסתיר לנהגים, כמו כיכרות אחרות באפרת. ישי פליישר עזב את הישיבה לפני ההצבעות.", en: "Seven capital budgets were approved unanimously: 911: an organisational growth programme, ₪250K from the Interior Ministry; 912: external security cameras, ₪150K from the Defence Ministry; 913 and 914: further external cameras on the same principle; 915: a camera system for Mordot HaTe’ena; 916: the roundabout at the entrance to Efrat, upgraded and beautified with a water feature, ₪400K from the Interior Ministry and ₪64K from the council; and 917: improving emergency readiness, ₪71K from the Interior Ministry. In the discussion on cameras Avital Cohen warned about privacy, \"it cannot be that we are filling ourselves with cameras\", and voted in favour once it was clarified that these are external cameras. On the roundabout, Ariella Perry asked whether it would be too tall for drivers to see past, like others in Efrat. Yishai Fleisher left the meeting before the votes." } },
         { num: 11, he: "עדכוני ראש המועצה", en: "Mayor’s updates",
           details: { he: "עדכונים שוטפים, ובהם דחיית מועד ישיבת אפריל.", en: "Routine updates, including the rescheduling of the April meeting." } }
       ]
@@ -1149,7 +1149,7 @@ const COUNCIL_DATA = {
         { num: 7, he: "תאריכי ישיבות 2025", en: "2025 meeting dates",
           details: { he: "אושרו פה אחד תאריכי ישיבות המליאה לשנת 2025.", en: "The plenum meeting dates for 2025 were approved unanimously." } },
         { num: 8, he: "תב\"רים", en: "TaBaRs",
-          details: { he: "שלושה-עשר תב\"רים. 572 — תוספת של ₪821 אלף ממשרד הפנים, אושר פה אחד. 815 אושר ברוב קולות, כשכולם בעד מלבד שלמה בן צבי שהצביע נגד. 836, 887, 889, 891, 892, 893, 894, 895, 896 ו-897 אושרו. תב\"ר 900 הורד תחילה מסדר היום בהחלטת המליאה, ובהמשך הישיבה הוחזר ואושר פה אחד.", en: "Thirteen capital budgets. 572: an additional ₪821K from the Interior Ministry, approved unanimously. 815 passed by majority, with everyone in favour except Shlomo Ben Tzvi, who voted against. 836, 887, 889, 891, 892, 893, 894, 895, 896 and 897 were approved. Capital budget 900 was first removed from the agenda by decision of the plenum, then brought back later in the meeting and approved unanimously." } },
+          details: { he: "שלושה-עשר תב\"רים. 572 — תוספת של ₪821 אלף ממשרד הפנים למרכז הספורט והבריכה, אושר פה אחד. 815 ו-900 — התייעלות אנרגטית וקולטים סולריים, שנדונו יחד: ₪461 אלף ממשרד הפנים, בתנאי שהמועצה תוסיף ₪405 אלף. צורי דותן טען שקירוי מגרשי ספורט בקולטים אינו רווחי, והמנכ\"לית השיבה שהכסף יופנה לגגות אחרים. 815 אושר ברוב קולות, כשכולם בעד מלבד שלמה בן צבי שהצביע נגד; 900 הורד תחילה מסדר היום בהחלטת המליאה, ובהמשך הישיבה הוחזר ואושר פה אחד. 836 — עמדות טעינה לרכב חשמלי: ₪110 אלף ממשרד האנרגיה וסכום זהה מהמועצה. 887 — פעילות לבטיחות בדרכים לנהגים צעירים, ₪17,500. 891 — סימון כבישים ומעברי חצייה ומתקני בטיחות, ₪116,480. 889, 892, 893 ו-895 — נגישות אקוסטית, שיפוץ כיתה שמקל על השמיעה בה, כ-₪30 אלף לכיתה באישור משרד החינוך: בגן ציון, באלומים, בנווה שמואל ובחטיבה הצעירה של אורות עציון. ראש המועצה העלה להצבעה גם נגישות אקוסטית בתיכון דרך אבות, בלי לנקוב במספר תב\"ר, וכולם הצביעו בעד. 894 — ₪495 אלף לשיפור השירות ברשויות בדיור מואץ, מענק שמעודד רשויות לקלוט תושבים ונכנס להכנסות השוטפות. 896 — גרור תאורה לשכונת הרימון, ₪50 אלף. 897 — רכב חדש לרבש\"צ, ₪150 אלף ממשרד הביטחון בתוספת תמורת מכירת רכב ישן. אביטל כהן הצביעה נגד וביקשה לרשום \"שזה לא אקולוגי להחליף רכב כל שלוש שנים\"; ההחלטה נרשמה בפרוטוקול פה אחד.", en: "Thirteen capital budgets. 572: an additional ₪821K from the Interior Ministry for the sports centre and pool, approved unanimously. 815 and 900: energy efficiency and solar panels, discussed together. The Interior Ministry offered ₪461K on condition that the council add ₪405K. Tzuri Dotan argued that roofing sports courts with panels is not profitable, and the director-general replied that the money would go to other roofs. 815 passed by majority, with everyone in favour except Shlomo Ben Tzvi, who voted against; 900 was first removed from the agenda by decision of the plenum, then brought back later in the meeting and approved unanimously. 836: electric-vehicle charging stations, ₪110K from the Energy Ministry and the same again from the council. 887: road-safety activities for young drivers, ₪17,500. 891: marking roads and pedestrian crossings, and safety devices, ₪116,480. 889, 892, 893 and 895: acoustic accessibility, refitting a classroom so it is easier to hear in, at about ₪30K a room and approved by the Education Ministry, at the Gan Zion kindergarten, Alumim, Neve Shmuel and the junior division of Orot Etzion. The mayor also put acoustic accessibility at the Derech Avot high school to a vote without giving a TaBaR number, and all were in favour. 894: ₪495K for service improvement in authorities with accelerated housing, a grant that encourages towns to take in residents and goes into the council’s regular income. 896: a lighting trailer for the Rimon neighbourhood, ₪50K. 897: a new vehicle for the security coordinator, ₪150K from the Defence Ministry plus the proceeds of selling an old one. Avital Cohen voted against and asked to have it recorded \"that it is not ecological to replace a vehicle every three years\"; the protocol records the decision as unanimous." } },
         { num: 9, he: "ארנונת חניון הקניון בזית", en: "Bazit mall-parking property tax",
           details: { he: "דיון לבקשת אבי חדידה בנושא הנחת הארנונה לחניון הקניון בזית — נושא שחזר למליאה גם באוקטובר ובנובמבר.", en: "A discussion at Avi Hadida’s request on the arnona discount for the Zayit mall car park, a subject that returned to the plenum in both October and November." } }
       ]
@@ -1311,7 +1311,7 @@ const COUNCIL_DATA = {
   votes: [
     {
       id: "vnv3a",
-      meeting: "nov3",
+      meeting: "nov3", item: 3,
       title: { he: "אישור פרוטוקול 6.10.2026", en: "Approval of the 06/10/26 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1319,7 +1319,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vnv3b",
-      meeting: "nov3",
+      meeting: "nov3", item: 4,
       title: { he: "חוק עזר היטל שמירה — הארכה עד 31.12.2028", en: "Shmira-levy by-law: extended to 31/12/2028" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1327,7 +1327,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vnv3c",
-      meeting: "nov3",
+      meeting: "nov3", item: 4,
       title: { he: "חוקי עזר אגרת והיטל ביוב — הארכה עד 31.12.2028", en: "Sewage fee and sewage levy by-laws: extended to 31/12/2028" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1335,7 +1335,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vnv3d",
-      meeting: "nov3",
+      meeting: "nov3", item: 5,
       title: { he: "אישור תאריכי ישיבות המועצה לשנת 2027", en: "Approve the 2027 council meeting dates" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1343,7 +1343,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjl7a",
-      meeting: "jul7",
+      meeting: "jul7", item: 3,
       title: { he: "אישור פרוטוקול 9.6.2026", en: "Approval of the 09/06/26 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1351,7 +1351,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjl7b",
-      meeting: "jul7",
+      meeting: "jul7", item: 5,
       title: { he: "מחיקת קטע מפרוטוקול 9.6.2026", en: "Redact a segment from the 09/06/26 protocol" },
       result: { he: "עבר; חנני פייגין נגד", en: "Passed; Hanani Feigin against" },
       controversy: 1,
@@ -1359,7 +1359,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjl7c",
-      meeting: "jul7",
+      meeting: "jul7", item: 7,
       title: { he: "תב\"ר 515 — אחזקה ושיפוצים לביוב", en: "TaBaR 515: sewage maintenance and repairs" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1367,7 +1367,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjl7d",
-      meeting: "jul7",
+      meeting: "jul7", item: 7,
       title: { he: "תב\"ר 523 — שיקום צנרת", en: "TaBaR 523: pipe rehabilitation" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1375,7 +1375,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjl7e",
-      meeting: "jul7",
+      meeting: "jul7", item: 7,
       title: { he: "תב\"ר 945 — מבנה יביל לביה\"ס \"אריאל\" בתמר", en: "TaBaR 945: portable building for the Ariel school in Tamar" },
       result: { he: "עבר; אביטל כהן ואבי חדידה נגד, דנה שפיגל נמנעה", en: "Passed; Avital Cohen and Avi Hadida against, Dana Spiegel abstained" },
       controversy: 1,
@@ -1383,7 +1383,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjl7f",
-      meeting: "jul7",
+      meeting: "jul7", item: 7,
       title: { he: "תב\"ר 946 — 3 מבנים יבילים לביה\"ס \"אורות יהודה\"", en: "TaBaR 946: 3 portable buildings for the Orot Yehuda school" },
       result: { he: "עבר; טליה מרכוס נגד, אביטל כהן נמנעה", en: "Passed; Talia Marcus against, Avital Cohen abstained" },
       controversy: 1,
@@ -1391,7 +1391,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjl7g",
-      meeting: "jul7",
+      meeting: "jul7", item: 8,
       title: { he: "מינוי דובי שפלר כנציג לאיגוד ערים לאיכות הסביבה", en: "Appoint Dovi Shefler as rep to the environmental cities association" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1399,7 +1399,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10a",
-      meeting: "mar10",
+      meeting: "mar10", item: 3,
       title: { he: "אישור פרוטוקול 6.1.26", en: "Approval of the 06/01/26 protocol" },
       result: { he: "עבר; צורי דותן לא השתתף", en: "Passed; Tzuri Dotan not voting" },
       controversy: 1,
@@ -1407,7 +1407,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10b",
-      meeting: "mar10",
+      meeting: "mar10", item: 4,
       title: { he: "אישור פרוטוקול 3.2.26", en: "Approval of the 03/02/26 protocol" },
       result: { he: "עבר; צורי דותן לא השתתף", en: "Passed; Tzuri Dotan not voting" },
       controversy: 1,
@@ -1415,7 +1415,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10c",
-      meeting: "mar10",
+      meeting: "mar10", item: 5,
       title: { he: "מינוי ישי פליישר לועדת תנועה וגריעתו מועדת ביטחון", en: "Appoint Yishai Fleisher to transport committee, remove from security" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1423,7 +1423,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10d",
-      meeting: "mar10",
+      meeting: "mar10", item: 6,
       title: { he: "תב\"ר 937", en: "TaBaR 937: agriculture-restoring events" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1431,7 +1431,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10e",
-      meeting: "mar10",
+      meeting: "mar10", item: 6,
       title: { he: "תב\"ר 938", en: "TaBaR 938: roads and sidewalks" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1439,7 +1439,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10f",
-      meeting: "mar10",
+      meeting: "mar10", item: 6,
       title: { he: "תב\"ר 939", en: "TaBaR 939: public-space restoration" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1447,7 +1447,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10g",
-      meeting: "mar10",
+      meeting: "mar10", item: 6,
       title: { he: "תב\"ר 942", en: "TaBaR 942: aqueducts observation post" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1455,7 +1455,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10h",
-      meeting: "mar10",
+      meeting: "mar10", item: 6,
       title: { he: "תב\"ר 943", en: "TaBaR 943: Dagan technology systems" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1463,7 +1463,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr10i",
-      meeting: "mar10",
+      meeting: "mar10", item: 6,
       title: { he: "תב\"ר 773", en: "TaBaR 773: agricultural-farm maintenance" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1471,7 +1471,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr4a",
-      meeting: "mar4",
+      meeting: "mar4", item: 5,
       title: { he: "אישור פרוטוקול 4.2.25", en: "Approval of the 04/02/25 protocol" },
       result: { he: "עבר; אבי חדידה ושלמה בן צבי נמנעו", en: "Passed; Avi Hadida and Shlomo Ben Tzvi abstained" },
       controversy: 1,
@@ -1479,7 +1479,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr4b",
-      meeting: "mar4",
+      meeting: "mar4", item: 7,
       title: { he: "מינוי דנה שפיגל ליו\"ר ועדת שפ\"ע", en: "Appoint Dana Spiegel chair of the Shefa committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1487,7 +1487,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr4c",
-      meeting: "mar4",
+      meeting: "mar4", item: 7,
       title: { he: "אישור הרכב המועצה הדתית", en: "Approve the religious-council composition" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1495,15 +1495,15 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr4d",
-      meeting: "mar4",
-      title: { he: "תב\"ר 919", en: "TaBaR 919" },
+      meeting: "mar4", item: 8,
+      title: { he: "תב\"ר 919 — תוכנית \"ישן מול חדש\", משרד השיכון", en: "TaBaR 919: \"old against new\" scheme, Housing Ministry" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "absent", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vmr4e",
-      meeting: "mar4",
+      meeting: "mar4", item: 8,
       title: { he: "תב\"ר 920 — מרכז אומנות", en: "TaBaR 920: art center" },
       result: { he: "עבר; אבי חדידה נגד, חנני פייגין נמנע", en: "Passed; Avi Hadida against, Hanani Feigin abstained" },
       controversy: 2,
@@ -1511,7 +1511,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr4f",
-      meeting: "mar4",
+      meeting: "mar4", item: 8,
       title: { he: "תב\"ר 921 — מחזור", en: "TaBaR 921: recycling" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1519,7 +1519,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmr4g",
-      meeting: "mar4",
+      meeting: "mar4", item: 8,
       title: { he: "תב\"ר 918 — מתי\"א", en: "TaBaR 918: MATIA equipment" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1527,7 +1527,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3a",
-      meeting: "sep3",
+      meeting: "sep3", item: 5,
       title: { he: "מינוי יפה שטרית כנציגת עובדים", en: "Appoint Yaffa Shetrit employee rep" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1535,7 +1535,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3b",
-      meeting: "sep3",
+      meeting: "sep3", item: 5,
       title: { he: "הצטרפות לאשכול יהודה ושומרון", en: "Regularize joining the Judea & Samaria cluster" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1543,7 +1543,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3c",
-      meeting: "sep3",
+      meeting: "sep3", item: 5,
       title: { he: "הארכת חוק היטל שמירת פועלים", en: "Extend the workers-guard-levy by-law" },
       result: { he: "עבר ברוב קולות", en: "Passed by majority" },
       controversy: 1,
@@ -1551,7 +1551,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3d",
-      meeting: "sep3",
+      meeting: "sep3", item: 5,
       title: { he: "הארכת חוק היטל שמירה", en: "Extend the guard-levy by-law" },
       result: { he: "עבר ברוב קולות", en: "Passed by majority" },
       controversy: 1,
@@ -1559,7 +1559,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3e",
-      meeting: "sep3",
+      meeting: "sep3", item: 5,
       title: { he: "מינוי מהנדסת המועצה רחל אשר-הרוש", en: "Appoint council engineer Rachel Asher-Harush" },
       result: { he: "עבר; שלמה בן צבי נמנע, אביטל כהן יצאה", en: "Passed; Shlomo Ben Tzvi abstained, Avital Cohen stepped out" },
       controversy: 1,
@@ -1567,7 +1567,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3f",
-      meeting: "sep3",
+      meeting: "sep3", item: 7,
       title: { he: "אישור תאריכי ישיבות 2025", en: "Approve the 2025 meeting dates" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1575,7 +1575,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3g",
-      meeting: "sep3",
+      meeting: "sep3", item: 8,
       title: { he: "תב\"ר 572", en: "TaBaR 572: Interior Ministry addition" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1583,103 +1583,104 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3h",
-      meeting: "sep3",
-      title: { he: "תב\"ר 815", en: "TaBaR 815" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 815 — התייעלות אנרגטית", en: "TaBaR 815: energy efficiency" },
       result: { he: "עבר; שלמה בן צבי נגד", en: "Passed; Shlomo Ben Tzvi against" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "against", "talia-marcus": "for" }
     },
     {
       id: "vsp3i",
-      meeting: "sep3",
-      title: { he: "תב\"ר 836", en: "TaBaR 836" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 836 — עמדות טעינה לרכב חשמלי", en: "TaBaR 836: electric-vehicle charging stations" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3j",
-      meeting: "sep3",
-      title: { he: "תב\"ר 887", en: "TaBaR 887" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 887 — בטיחות בדרכים לנהגים צעירים", en: "TaBaR 887: road safety for young drivers" },
       result: { he: "אושר", en: "Approved" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3k",
-      meeting: "sep3",
-      title: { he: "תב\"ר 889", en: "TaBaR 889" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 889 — נגישות אקוסטית בגן ציון", en: "TaBaR 889: acoustic accessibility, Gan Zion kindergarten" },
       result: { he: "אושר", en: "Approved" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3l",
-      meeting: "sep3",
-      title: { he: "תב\"ר 891", en: "TaBaR 891" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 891 — סימון כבישים ומתקני בטיחות", en: "TaBaR 891: road markings and safety devices" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3m",
-      meeting: "sep3",
-      title: { he: "תב\"ר 892", en: "TaBaR 892" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 892 — נגישות אקוסטית באלומים", en: "TaBaR 892: acoustic accessibility, Alumim" },
       result: { he: "אושר", en: "Approved" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3n",
-      meeting: "sep3",
-      title: { he: "תב\"ר 893", en: "TaBaR 893" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 893 — נגישות אקוסטית בנווה שמואל", en: "TaBaR 893: acoustic accessibility, Neve Shmuel" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3o",
-      meeting: "sep3",
-      title: { he: "תב\"ר 894", en: "TaBaR 894" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 894 — שיפור השירות ברשויות בדיור מואץ", en: "TaBaR 894: service improvement (accelerated-housing grant)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3p",
-      meeting: "sep3",
-      title: { he: "תב\"ר 895", en: "TaBaR 895" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 895 — נגישות אקוסטית באורות עציון, חטיבה צעירה", en: "TaBaR 895: acoustic accessibility, Orot Etzion junior division" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3q",
-      meeting: "sep3",
-      title: { he: "תב\"ר 896", en: "TaBaR 896" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 896 — גרור תאורה", en: "TaBaR 896: lighting trailer" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3r",
-      meeting: "sep3",
-      title: { he: "תב\"ר 897", en: "TaBaR 897" },
-      result: { he: "פה אחד", en: "Unanimous" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 897 — רכב חדש לרבש\"צ", en: "TaBaR 897: new vehicle for the security coordinator" },
+      result: { he: "עבר ברוב קולות; נגד: אביטל כהן", en: "Passed by majority; against: Avital Cohen" },
+      note: { he: "ההחלטה בפרוטוקול נרשמה פה אחד, אך לפי התמלול אביטל כהן הצביעה נגד.", en: "The protocol records the decision as unanimous, but in the transcript Avital Cohen votes against." },
       controversy: 1,
-      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
+      positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "against", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vsp3s",
-      meeting: "sep3",
-      title: { he: "תב\"ר 900", en: "TaBaR 900" },
+      meeting: "sep3", item: 8,
+      title: { he: "תב\"ר 900 — קולטים סולריים והתייעלות אנרגטית", en: "TaBaR 900: solar panels and energy efficiency" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
       id: "vmy7a",
-      meeting: "may7",
+      meeting: "may7", item: 2,
       title: { he: "אישור פרוטוקול 31.3.24", en: "Approval of the 31/03/24 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1687,7 +1688,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7b",
-      meeting: "may7",
+      meeting: "may7", item: 3,
       title: { he: "אישור אורי צדוק כנציג המועצה", en: "Approve Uri Tzadok continuing as council rep" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1695,7 +1696,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7c",
-      meeting: "may7",
+      meeting: "may7", item: 4,
       title: { he: "שכר מנכ\"לית קבוע על פי חוק", en: "Permanent statutory CEO salary" },
       result: { he: "עבר; אורית סמואלס ועודד רביבי נמנעו", en: "Passed; Orit Samuels and Oded Ravivi abstained" },
       controversy: 1,
@@ -1703,7 +1704,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7d",
-      meeting: "may7",
+      meeting: "may7", item: 5,
       title: { he: "תב\"ר 493", en: "TaBaR 493: Heroism Path monument" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1711,7 +1712,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7e",
-      meeting: "may7",
+      meeting: "may7", item: 5,
       title: { he: "תב\"ר 876", en: "TaBaR 876: technological accessibility" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1719,7 +1720,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7f",
-      meeting: "may7",
+      meeting: "may7", item: 5,
       title: { he: "תב\"ר 877", en: "TaBaR 877: special-education equipment" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1727,7 +1728,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7g",
-      meeting: "may7",
+      meeting: "may7", item: 5,
       title: { he: "תב\"ר 878", en: "TaBaR 878: science basket" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1735,7 +1736,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7h",
-      meeting: "may7",
+      meeting: "may7", item: 5,
       title: { he: "תב\"ר 880", en: "TaBaR 880: acoustic accessibility" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1743,7 +1744,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vmy7i",
-      meeting: "may7",
+      meeting: "may7", item: 6,
       title: { he: "הקדמת מועד ישיבת המועצה הבאה", en: "Advance the next meeting date" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1751,7 +1752,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjn9a",
-      meeting: "jun9",
+      meeting: "jun9", item: 2,
       title: { he: "אישור פרוטוקול ישיבת מועצה 12.5.26", en: "Approval of the May 12, 2026 protocol" },
       result: { he: "עבר; טליה מרכוס לא הצביעה (נעדרה מ-12.5)", en: "Passed; Talia Marcus not voting (missed the May 12 meeting)" },
       controversy: 1,
@@ -1759,7 +1760,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjn9b",
-      meeting: "jun9",
+      meeting: "jun9", item: 3,
       title: { he: "אישור תב\"ר 944 — קידום החינוך הסביבתי", en: "Approve TaBaR 944: environmental-education promotion" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1767,7 +1768,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vjn9c",
-      meeting: "jun9",
+      meeting: "jun9", item: 3,
       title: { he: "אישור תב\"ר 936 — קידום החינוך הסביבתי", en: "Approve TaBaR 936: environmental-education promotion" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1775,7 +1776,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm12a",
-      meeting: "may12",
+      meeting: "may12", item: 2,
       title: { he: "אישור פרוטוקול ישיבת מועצה 14.4.26", en: "Approval of the Apr 14, 2026 protocol" },
       result: { he: "עבר; חנני פייגין נמנע", en: "Passed; Hanani Feigin abstained" },
       controversy: 1,
@@ -1783,7 +1784,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm12b",
-      meeting: "may12",
+      meeting: "may12", item: 3,
       title: { he: "עדכון שכר רויטל קולין ב-2.5%", en: "2.5% salary update for Reuvital Kolin" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1791,7 +1792,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm12c",
-      meeting: "may12",
+      meeting: "may12", item: 4,
       title: { he: "אישור תב\"ר 941 — פעילות נגד אלימות במשפחה", en: "Approve TaBaR 941: domestic-violence prevention" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1799,7 +1800,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm12d",
-      meeting: "may12",
+      meeting: "may12", item: 5,
       title: { he: "אישור העסקת קבלן לגרירת רכבים נטושים (ללא מכרז)", en: "Approve hiring a vehicle-towing contractor (no tender)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1807,7 +1808,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm12e",
-      meeting: "may12",
+      meeting: "may12", item: 6,
       title: { he: "אישור תיקון חוק עזר אגרת מבני ציבור", en: "Approve amendment to the public-buildings fee by-law" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1815,7 +1816,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vs26",
-      meeting: "sep26",
+      meeting: "sep26", item: 1,
       title: { he: "אישור נסיעת ראש המועצה לארה\"ב (משלחת מועצת יש\"ע)", en: "Approve the mayor's trip to the USA (Yesha Council delegation)" },
       result: { he: "עבר; אבי חדידה ומנחם שפיץ נמנעו", en: "Passed; Avi Hadida and Menachem Spitz abstained" },
       controversy: 2,
@@ -1835,7 +1836,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj6b1",
-      meeting: "jan6b",
+      meeting: "jan6b", item: 2,
       title: { he: "אישור פרוטוקול ישיבת מועצה 2.12.25", en: "Approval of the Dec 2, 2025 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1855,7 +1856,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj6b2",
-      meeting: "jan6b",
+      meeting: "jan6b", item: 3,
       title: { he: "אישור הקצאת קרקע לבית כנסת על גג גן הילדים ברחוב נחמיה", en: "Approve land allocation for a synagogue on the kindergarten roof (Nehemiah St.)" },
       result: { he: "עבר (7 בעד); אריאלה פרי נגד", en: "Passed (7 for); Ariella Perry against" },
       controversy: 3,
@@ -1875,7 +1876,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "va14",
-      meeting: "apr14",
+      meeting: "apr14", item: 2,
       title: { he: "אישור פרוטוקול ישיבת המועצה מן המניין 10.3.26", en: "Approval of the Mar 10, 2026 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1895,7 +1896,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf1",
-      meeting: "feb4",
+      meeting: "feb4", item: 4,
       title: { he: "מינוי אבי חדידה ליו\"ר ועדת ביקורת ושלמה בן צבי כחבר", en: "Appoint Avi Hadida audit committee chair, Shlomo Ben Tzvi as member" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1915,7 +1916,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf2",
-      meeting: "feb4",
+      meeting: "feb4", item: 5,
       title: { he: "מינוי אבי וישי לוועדת הפיקוח", en: "Appoint Avi and Yishai to oversight committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1935,7 +1936,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf3",
-      meeting: "feb4",
+      meeting: "feb4", item: 6,
       title: { he: "אישור פרוטוקול 23.12.2024", en: "Approval of Dec 23, 2024 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -1955,7 +1956,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf4",
-      meeting: "feb4",
+      meeting: "feb4", item: 7,
       title: { he: "אישור פרוטוקול 07.01.2025", en: "Approval of Jan 7, 2025 protocol" },
       result: { he: "עבר; אבי חדידה וחנני פייגין נמנעו", en: "Passed; Avi Hadida and Hanani Feigin abstained" },
       controversy: 2,
@@ -1975,7 +1976,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf5",
-      meeting: "feb4",
+      meeting: "feb4", item: 8,
       title: { he: "התנגדות לשינוי שמות רחובות", en: "Opposition to street-name changes" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 2,
@@ -1995,7 +1996,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf6",
-      meeting: "feb4",
+      meeting: "feb4", item: 9,
       title: { he: "חוק עזר אגרת שילוט", en: "Signage fee by-law" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2015,7 +2016,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf7",
-      meeting: "feb4",
+      meeting: "feb4", item: 10,
       title: { he: "אישור מסכי פרסום", en: "Approval of advertising screens" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 2,
@@ -2035,7 +2036,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf8",
-      meeting: "feb4",
+      meeting: "feb4", item: 12,
       title: { he: "תב\"ר 888 - רכב קב\"ט", en: "TaBaR 888: security officer vehicle" },
       result: { he: "עבר; אביטל נגד", en: "Passed; Avital against" },
       controversy: 3,
@@ -2055,8 +2056,8 @@ const COUNCIL_DATA = {
     },
     {
       id: "vf9",
-      meeting: "feb4",
-      title: { he: "תב\"ר 309 - טרקטורון כיבוי אש", en: "TaBaR 309: firefighting ATV" },
+      meeting: "feb4", item: 12,
+      title: { he: "תב\"ר 903 - טרקטורון כיבוי אש", en: "TaBaR 903: firefighting ATV" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
       positions: {
@@ -2075,7 +2076,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "va1",
-      meeting: "apr8",
+      meeting: "apr8", item: 4,
       title: { he: "אישור פרוטוקול 4.3.25", en: "Approval of Mar 4 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2095,7 +2096,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "va2",
-      meeting: "apr8",
+      meeting: "apr8", item: 5,
       title: { he: "פתיחת חשבון בנק לבית ספר החווה החקלאית", en: "Open bank account for Agricultural Farm school" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2115,7 +2116,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "va3",
-      meeting: "apr8",
+      meeting: "apr8", item: 6,
       title: { he: "אישור יו\"ר וחברי ועדת שמות", en: "Approve Names Committee chair and members" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2135,7 +2136,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "va4",
-      meeting: "apr8",
+      meeting: "apr8", item: 9,
       title: { he: "תוספת לקריטריונים להנצחה - שביל הגבורה", en: "Additional memorial criteria: Heroism Path" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2155,7 +2156,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "va5",
-      meeting: "apr8",
+      meeting: "apr8", item: 12,
       title: { he: "צירוף אריאלה פרי לוועדת הנצחה", en: "Add Ariella Perry to memorial committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2175,7 +2176,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm1",
-      meeting: "may6",
+      meeting: "may6", item: 3,
       title: { he: "אישור פרוטוקול 8.4.25", en: "Approval of Apr 8 protocol" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2195,7 +2196,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm2",
-      meeting: "may6",
+      meeting: "may6", item: 4,
       title: { he: "מיחזור הלוואה 14.5 מ ש\"ח", en: "Refinance ₪14.5M loan" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 2,
@@ -2215,7 +2216,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm3",
-      meeting: "may6",
+      meeting: "may6", item: 5,
       title: { he: "תב\"ר 11.26 מ ש\"ח לשיקום דרכים", en: "TaBaR ₪11.26M road rehabilitation" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 2,
@@ -2235,7 +2236,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm4",
-      meeting: "may6",
+      meeting: "may6", item: 6,
       title: { he: "תב\"ר עיצוב ושיפור חזית", en: "TaBaR: facade design and improvement" },
       result: { he: "עבר (7 בעד, 2 נמנעו)", en: "Passed (7 for, 2 abstain)" },
       controversy: 2,
@@ -2255,7 +2256,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm5",
-      meeting: "may6",
+      meeting: "may6", item: 7,
       title: { he: "החלפת מזכירת בית הספר תמר", en: "Replace Tamar school secretary" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2275,7 +2276,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm6",
-      meeting: "may6",
+      meeting: "may6", item: 8,
       title: { he: "שינויים בוועדת שמות", en: "Changes to Names Committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2295,7 +2296,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm7",
-      meeting: "may6",
+      meeting: "may6", item: 9,
       title: { he: "החלפת חבר הנהלת המתנ\"ס", en: "Replace community-center board member" },
       result: { he: "עבר; שלמה נמנע", en: "Passed; Shlomo abstained" },
       controversy: 2,
@@ -2315,7 +2316,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm8",
-      meeting: "may6",
+      meeting: "may6", item: 10,
       title: { he: "מינוי שלמה וצורי לוועדת מכרזים", en: "Appoint Shlomo and Tzuri to selection committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2335,7 +2336,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm9",
-      meeting: "may6",
+      meeting: "may6", item: 11,
       title: { he: "הארכת חוק עזר ביוב עד 31.12.2025", en: "Extend sewage by-law through Dec 31, 2025" },
       result: { he: "אושר", en: "Approved" },
       controversy: 1,
@@ -2355,7 +2356,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vm10",
-      meeting: "may6",
+      meeting: "may6", item: 12,
       title: { he: "אישור חברי ועדת כספים", en: "Approve finance committee members" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2375,7 +2376,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vg1",
-      meeting: "jun10",
+      meeting: "jun10", item: 8,
       title: { he: "אישור פרוטוקול ישיבת 6.5.25", en: "Approval of May 6 meeting protocol" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2388,7 +2389,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vg2",
-      meeting: "jun10",
+      meeting: "jun10", item: 9,
       title: { he: "תב\"ר 1.84M ש\"ח לתנועת העזרא בתמר", en: "TaBaR ₪1.84M for Ezra youth movement in Tamar" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2401,7 +2402,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vg3",
-      meeting: "jun10",
+      meeting: "jun10", item: 10,
       title: { he: "תוכנית פעולה מול מכינת נטע שורק (3 מישורים)", en: "Netah Sorek pre-army academy action plan (3 fronts)" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 2,
@@ -2414,7 +2415,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vg4",
-      meeting: "jun10",
+      meeting: "jun10", item: 11,
       title: { he: "דחיית ישיבת המועצה הבאה ל-15.7", en: "Push next meeting to July 15" },
       result: { he: "עבר 7-1 (1 נמנע)", en: "Passed 7-1 (1 abstain)" },
       controversy: 2,
@@ -2428,7 +2429,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vg5",
-      meeting: "jun10",
+      meeting: "jun10", item: 12,
       title: { he: "הארכת כהונת יוסי קרוטמר ראש אגף חינוך עד סוף דצמבר 2025", en: "Extend Yossi Krotmer (Education Dept head) tenure through Dec 2025" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2441,7 +2442,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj1",
-      meeting: "jul22",
+      meeting: "jul22", item: 4,
       title: { he: "הסדרת תנועה בצומת דוד המלך-רחל אימנו", en: "Traffic regulation at David HaMelech-Rachel Imenu junction" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2461,7 +2462,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj2",
-      meeting: "jul22",
+      meeting: "jul22", item: 5,
       title: { he: "אישור פרוטוקול 10.6.25", en: "Approval of June 10 protocol" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2481,7 +2482,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj3",
-      meeting: "jul22",
+      meeting: "jul22", item: 6,
       title: { he: "אישור מינוי ושכר אמיר בן גל - מנהל אגף חינוך", en: "Approval of Amir Ben Gal as Education Department head" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2501,7 +2502,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj4",
-      meeting: "jul22",
+      meeting: "jul22", item: 7,
       title: { he: "אישור מינוי ושכר נעה דניאל - מבקרת המועצה", en: "Approval of Noa Daniel as council auditor" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2521,7 +2522,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj5",
-      meeting: "jul22",
+      meeting: "jul22", item: 8,
       title: { he: "עדכון תאריך ישיבת מועצה ל-9.9", en: "Reschedule next meeting to Sep 9" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2541,7 +2542,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj6",
-      meeting: "jul22",
+      meeting: "jul22", item: 9,
       title: { he: "תב\"ר 924 - הנגשת אמות המים", en: "TaBaR 924: Roman aqueducts accessibility" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2561,7 +2562,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vj7",
-      meeting: "jul22",
+      meeting: "jul22", item: 10,
       title: { he: "תב\"ר 869 - השמשת קומת המועצה בסנטר אפרת", en: "TaBaR 869: fit out the council floor at Efrat Center" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2581,7 +2582,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp1",
-      meeting: "sep9",
+      meeting: "sep9", item: 5,
       title: { he: "אישור פרוטוקול 22.7.25", en: "Approval of July 22 protocol" },
       result: { he: "עבר; אבי חדידה נמנע", en: "Passed; Avi Hadida abstained" },
       controversy: 1,
@@ -2601,7 +2602,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp2",
-      meeting: "sep9",
+      meeting: "sep9", item: 6,
       title: { he: "תב\"ר 927 - 12K ש\"ח מזהירות בדרכים", en: "TaBaR 927: ₪12K from Road Safety Authority" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2621,7 +2622,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vsp3",
-      meeting: "sep9",
+      meeting: "sep9", item: 7,
       title: { he: "תב\"ר 928-111508 - קייטנות חופש קיץ", en: "TaBaR 928-111508: summer camp funding" },
       result: { he: "עבר; אביטל נגד", en: "Passed; Avital against" },
       controversy: 3,
@@ -2642,7 +2643,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vs1",
-      meeting: "sep30",
+      meeting: "sep30", item: 4,
       title: { he: "עדכון תקציב 2025 - קיצוץ ל-137.79M ש\"ח", en: "2025 Budget Update: cut to ₪137.79M" },
       result: { he: "עבר 5-2 (2 נמנעו)", en: "Passed 5-2 (2 abstain)" },
       controversy: 4,
@@ -2656,7 +2657,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vs2",
-      meeting: "sep30",
+      meeting: "sep30", item: 6,
       title: { he: "הצטרפות לתוכנית ערים בריאות", en: "Joining the Healthy Cities program" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2669,7 +2670,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vs3",
-      meeting: "sep30",
+      meeting: "sep30", item: 7,
       title: { he: "שינוי מורשי חתימה", en: "Change of authorized signatories" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2682,7 +2683,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vs4",
-      meeting: "sep30",
+      meeting: "sep30", item: 8,
       title: { he: "תמר שרייגר ליו\"ר ועדת תחבורה ותנועה", en: "Tamar Schreiger as chair of Transportation Committee" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2695,7 +2696,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vs5",
-      meeting: "sep30",
+      meeting: "sep30", item: 9,
       title: { he: "אישור פרוטוקול ישיבת 25.9.25", en: "Approval of Sep 25 extraordinary protocol" },
       result: { he: "עבר", en: "Passed" },
       controversy: 1,
@@ -2708,7 +2709,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vs6",
-      meeting: "sep30",
+      meeting: "sep30", item: 10,
       title: { he: "תב\"ר 929 - מערכות LPR לשערי היישוב", en: "TaBaR 929: LPR systems at settlement gates" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2721,7 +2722,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn1",
-      meeting: "nov4",
+      meeting: "nov4", item: 4,
       title: { he: "אישור עבודה נוספת של נעה דניאל (קריית ארבע)", en: "Approval of Noa Daniel's additional work at Kiryat Arba" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2734,7 +2735,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn2",
-      meeting: "nov4",
+      meeting: "nov4", item: 5,
       title: { he: "אישור פרוטוקול ישיבת 9.9.25", en: "Approval of Sep 9 meeting protocol" },
       result: { he: "אושר", en: "Approved" },
       controversy: 1,
@@ -2747,7 +2748,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn3",
-      meeting: "nov4",
+      meeting: "nov4", item: 6,
       title: { he: "אישור פרוטוקול ישיבת 30.9.25", en: "Approval of Sep 30 meeting protocol" },
       result: { he: "אושר", en: "Approved" },
       controversy: 1,
@@ -2760,7 +2761,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn4",
-      meeting: "nov4",
+      meeting: "nov4", item: 7,
       title: { he: "חברים נוספים לוועדת רווחה", en: "Additional welfare committee members" },
       result: { he: "אושר", en: "Approved" },
       controversy: 1,
@@ -2773,7 +2774,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn5",
-      meeting: "nov4",
+      meeting: "nov4", item: 8,
       title: { he: "חוק עזר היטל שמירה 2026-2029 (₪13.18/מ\"ר)", en: "Shmira-levy by-law 2026–2029 (₪13.18/m²)" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 2,
@@ -2786,7 +2787,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn6",
-      meeting: "nov4",
+      meeting: "nov4", item: 9,
       title: { he: "8 נציגי ציבור (להצעה לשר לבחירת רב)", en: "8 public representatives (proposed to the minister for rabbi selection)" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 2,
@@ -2799,7 +2800,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vn7",
-      meeting: "nov4",
+      meeting: "nov4", item: 10,
       title: { he: "תב\"ר 930 - רכישת זכויות למבנה קומת המועצה", en: "TaBaR 930: rights purchase for the council-floor building" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2812,7 +2813,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v1",
-      meeting: "dec2",
+      meeting: "dec2", item: 3,
       title: { he: "אישור פרוטוקול 4.11.25", en: "Approval of Nov 4 protocol" },
       result: { he: "פה אחד", en: "Unanimous (of those present at original meeting)" },
       controversy: 1,
@@ -2825,7 +2826,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v2",
-      meeting: "dec2",
+      meeting: "dec2", item: 4,
       title: { he: "אישור תאריכי ישיבות 2026", en: "Approval of 2026 meeting dates" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2833,7 +2834,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v3",
-      meeting: "dec2",
+      meeting: "dec2", item: 5,
       title: { he: "דוח ועדת ביקורת - משרד הפנים 2024", en: "Audit committee report - Interior Ministry 2024" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2841,7 +2842,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v4",
-      meeting: "dec2",
+      meeting: "dec2", item: 5,
       title: { he: "דוח מבקר 2022-23 כולל המלצה למניעת קיזוזי חובות לספקים וארנונה", en: "Audit report 2022-23 INCLUDING the controversial recommendation against debt-offsets" },
       result: { he: "עבר (7-4)", en: "Passed 7-4: the mayor lost this vote" },
       controversy: 5,
@@ -2855,7 +2856,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v5",
-      meeting: "dec2",
+      meeting: "dec2", item: 5,
       title: { he: "דוח מבקר 2023 - נושא מלאי / אינוונטר", en: "Audit report 2023 - inventory issue" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2863,7 +2864,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v6",
-      meeting: "dec2",
+      meeting: "dec2", item: 6,
       title: { he: "חידוש מסגרת חח\"ד 5.5 מ' ש\"ח", en: "Renew ₪5.5M credit facility for 2026" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2871,7 +2872,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v7",
-      meeting: "dec2",
+      meeting: "dec2", item: 7,
       title: { he: "חוק עזר אגרת ביוב 2026", en: "Sewage by-law for 2026" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2879,7 +2880,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v8",
-      meeting: "dec2",
+      meeting: "dec2", item: 9,
       title: { he: "תב\"ר 840 - שיקום כבישים ₪270K", en: "TaBaR 840 - road rehabilitation ₪270K" },
       result: { he: "עבר; נמנע: צורי דותן", en: "Passed; abstain: Tzuri Dotan" },
       controversy: 2,
@@ -2892,7 +2893,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v9",
-      meeting: "dec2",
+      meeting: "dec2", item: 9,
       title: { he: "תב\"ר 873 - חניון מול הבריכה ₪280K", en: "TaBaR 873 - parking lot opposite the pool ₪280K" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2900,7 +2901,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v10",
-      meeting: "dec2",
+      meeting: "dec2", item: 9,
       title: { he: "תב\"ר 919 - שיקום צנרת ישן/חדש ₪2.4M", en: "TaBaR 919 - old-vs-new pipe rehabilitation ₪2.4M" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2908,7 +2909,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v11",
-      meeting: "dec2",
+      meeting: "dec2", item: 9,
       title: { he: "תב\"ר 931 - תוכניות מניעת התמכרויות ₪167K", en: "TaBaR 931 - addiction-prevention programs ₪167K" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2916,7 +2917,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v12",
-      meeting: "dec2",
+      meeting: "dec2", item: 9,
       title: { he: "תב\"ר 572 - מרכז ספורט ₪39.1M", en: "TaBaR 572 - sports center ₪39.1M" },
       result: { he: "עבר", en: "Passed" },
       controversy: 2,
@@ -2924,7 +2925,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v13",
-      meeting: "dec2",
+      meeting: "dec2", item: 9,
       title: { he: "תב\"ר 809 - פעולות למען קהילות ₪838K", en: "TaBaR 809 - community-actions support ₪838K" },
       result: { he: "עבר", en: "Passed" },
       controversy: 2,
@@ -2932,7 +2933,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v14",
-      meeting: "dec2",
+      meeting: "dec2", item: 9,
       title: { he: "תב\"ר 932 - מוגנות ₪120K", en: "TaBaR 932 - protection ₪120K" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2940,7 +2941,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v15",
-      meeting: "dec2",
+      meeting: "dec2", item: 8,
       title: { he: "שימוש בכספי מפעל הפיס לצמצום הגירעון", en: "Use Mifal HaPais funds to reduce the deficit" },
       result: { he: "עבר", en: "Passed" },
       controversy: 2,
@@ -2948,7 +2949,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v16",
-      meeting: "dec2",
+      meeting: "dec2", item: 10,
       title: { he: "5 נציגי הנהגת הורים בוועדת החינוך", en: "5 parent representatives on the education committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -2956,7 +2957,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v17",
-      meeting: "jan6",
+      meeting: "jan6", item: 1,
       title: { he: "אישור תקציב המועצה לשנת 2026 (144,258,000 ₪)", en: "Approval of 2026 council budget (₪144,258,000)" },
       result: { he: "עבר; 7 בעד, 1 נגד (אבי חדידה)", en: "Passed; 7 for, 1 against (Avi Hadida)" },
       controversy: 4,
@@ -2970,7 +2971,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v18",
-      meeting: "feb3",
+      meeting: "feb3", item: 1,
       title: { he: "אישור פרוטוקול ישיבת תקציב 6.1.26", en: "Approval of Jan 6 budget protocol" },
       result: { he: "עבר; נמנע: חנני; לא משתתף: שלמה", en: "Passed; abstain: Hanani; not participating: Shlomo" },
       controversy: 2,
@@ -2983,7 +2984,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v19",
-      meeting: "feb3",
+      meeting: "feb3", item: 2,
       title: { he: "הנחה בארנונה לנכים (תיקון 20)", en: "Property-tax disability discount (amendment 20)" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -2996,7 +2997,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v20",
-      meeting: "feb3",
+      meeting: "feb3", item: 3,
       title: { he: "מדיניות עמדות פרטיות לטעינת רכב חשמלי", en: "Private EV charging-station policy" },
       result: { he: "עבר; נמנע: שלמה בן צבי", en: "Passed; abstain: Shlomo Ben Tzvi" },
       controversy: 3,
@@ -3010,7 +3011,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v21",
-      meeting: "feb3",
+      meeting: "feb3", item: 4,
       title: { he: "תב\"ר 572 - מרכז ספורט/בריכה", en: "TaBaR 572 - sports center/pool" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -3023,7 +3024,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v22",
-      meeting: "feb3",
+      meeting: "feb3", item: 4,
       title: { he: "תב\"ר 934 - מצלמות ומרכיבים טכנולוגיים", en: "TaBaR 934 - cameras and tech components" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -3036,7 +3037,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v23",
-      meeting: "feb3",
+      meeting: "feb3", item: 4,
       title: { he: "תב\"ר 935 - הצטיידות חינוך מיוחד ומתי\"א", en: "TaBaR 935 - special-education and resource-center equipment" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -3049,7 +3050,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "v24",
-      meeting: "feb3",
+      meeting: "feb3", item: 4,
       title: { he: "תב\"ר 936 - שיפור מוכנות לחירום", en: "TaBaR 936 - emergency-readiness improvement" },
       result: { he: "פה אחד", en: "Unanimous (of those present)" },
       controversy: 1,
@@ -3061,7 +3062,7 @@ const COUNCIL_DATA = {
       }
     },
     {
-      id: "vj30_1", meeting: "jun30",
+      id: "vj30_1", meeting: "jun30", item: 1,
       title: { he: "צו ארנונה — תעריף לחניון מקורה בקניון (45 ש״ח/מ״ר)", en: "Property-tax order: covered mall-parking tariff (NIS 45/sqm)" },
       result: { he: "עבר (7 בעד, נגד 1, נמנע 1)", en: "Passed (7 for, 1 against, 1 abstain)" },
       note: { he: "עודד רביבי נגד; אבי חדידה נמנע.", en: "Oded Ravivi against; Avi Hadida abstained." },
@@ -3069,31 +3070,31 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "abstain", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "against" }
     },
     {
-      id: "vj9_1", meeting: "jul9",
+      id: "vj9_1", meeting: "jul9", item: 2,
       title: { he: "דו״ח ביקורת 2021–2022 — אבטחת מידע ופרוטוקולים", en: "Audit report 2021–2022: information security & protocols" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vj9_2", meeting: "jul9",
+      id: "vj9_2", meeting: "jul9", item: 3,
       title: { he: "תב״ר 881 — פעולות למען קהילות", en: "TaBaR 881: community actions" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vj9_3", meeting: "jul9",
+      id: "vj9_3", meeting: "jul9", item: 3,
       title: { he: "תב״ר 883 — בטיחות בדרכים 2024", en: "TaBaR 883: road safety 2024" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vj9_4", meeting: "jul9",
+      id: "vj9_4", meeting: "jul9", item: 3,
       title: { he: "תב״ר 886 — סיוע לרשויות לצורכי הגנה", en: "TaBaR 886: assistance to authorities for defense" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vj9_5", meeting: "jul9",
+      id: "vj9_5", meeting: "jul9", item: 3,
       title: { he: "תב״ר נוסף (כ-640 אלף ש״ח)", en: "Further TaBaR (~NIS 640K)" },
       result: { he: "עבר; צורי דותן נמנע", en: "Passed; Tzuri Dotan abstained" },
       note: { he: "אביטל כהן לא נכחה בהצבעה זו.", en: "Avital Cohen was not present for this vote." },
@@ -3101,49 +3102,49 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "abstain", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "not_voting", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vj9_6", meeting: "jul9",
+      id: "vj9_6", meeting: "jul9", item: 4,
       title: { he: "פתיחת חשבון בנק בבנק המזרחי", en: "Open a bank account at Bank Mizrahi" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vj9_7", meeting: "jul9",
+      id: "vj9_7", meeting: "jul9", item: 5,
       title: { he: "אישור פרוטוקול 3.6.2024", en: "Approval of the June 3, 2024 protocol" },
       result: { he: "עבר; אבי חדידה לא השתתף (נעדר מישיבת 3.6)", en: "Passed; Avi Hadida not voting (was absent from the June 3 meeting)" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "not_voting", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vj9_8", meeting: "jul9",
+      id: "vj9_8", meeting: "jul9", item: 8,
       title: { he: "מינוי תושבים לחברי ועדות", en: "Appoint residents to committees" },
       result: { he: "עבר; אבי חדידה ושלמה בן צבי נמנעו", en: "Passed; Avi Hadida and Shlomo Ben Tzvi abstained" }, controversy: 2,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "abstain", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "abstain", "oded-ravivi": "for", "tamar-amar": "for" }
     },
     {
-      id: "vo8_1", meeting: "oct8",
+      id: "vo8_1", meeting: "oct8", item: 6,
       title: { he: "אישור פרוטוקול ישיבת 3.9.2024", en: "Approval of the Sep 3, 2024 protocol" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_2", meeting: "oct8",
+      id: "vo8_2", meeting: "oct8", item: 8,
       title: { he: "החלפת מורשי חתימה — אורות עציון בנים", en: "Change of signatories: Orot Etzion Boys" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_3", meeting: "oct8",
+      id: "vo8_3", meeting: "oct8", item: 11,
       title: { he: "מינוי אביטל כהן ליו״ר ועדה", en: "Appoint Avital Cohen as committee chair" },
       result: { he: "עבר; מנחם שפיץ ודנה שפיגל נמנעו", en: "Passed; Menachem Spitz and Dana Spiegel abstained" }, controversy: 2,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "abstain", "menachem-spitz": "abstain", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_4", meeting: "oct8",
+      id: "vo8_4", meeting: "oct8", item: 11,
       title: { he: "הסמכת ועדת הנצחה", en: "Authorize the commemoration committee" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_5", meeting: "oct8",
+      id: "vo8_5", meeting: "oct8", item: 11,
       title: { he: "מינוי נציגים למועצה הדתית (4 שמות)", en: "Appoint Religious-Council representatives (4 names)" },
       result: { he: "עבר (נגד 2, נמנע 1)", en: "Passed (2 against, 1 abstain)" },
       note: { he: "מנחם שפיץ ושלמה בן צבי נגד; טליה מרכוס נמנעה.", en: "Menachem Spitz and Shlomo Ben Tzvi against; Talia Marcus abstained." },
@@ -3151,91 +3152,91 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "against", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "against", "talia-marcus": "abstain" }
     },
     {
-      id: "vo8_6", meeting: "oct8",
+      id: "vo8_6", meeting: "oct8", item: 12,
       title: { he: "תב״ר 493 — חידוש מבני ציבור", en: "TaBaR 493: public-building renewal" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_7", meeting: "oct8",
+      id: "vo8_7", meeting: "oct8", item: 12,
       title: { he: "תב״ר 548 — אורות עציון בנים", en: "TaBaR 548: Orot Etzion Boys" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_8", meeting: "oct8",
+      id: "vo8_8", meeting: "oct8", item: 12,
       title: { he: "תב״ר 773 — חווה חקלאית", en: "TaBaR 773: agricultural farm" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_9", meeting: "oct8",
+      id: "vo8_9", meeting: "oct8", item: 12,
       title: { he: "תב״ר 795 — הנגשת ראייה פרטנית", en: "TaBaR 795: individual vision accessibility" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_10", meeting: "oct8",
+      id: "vo8_10", meeting: "oct8", item: 12,
       title: { he: "תב״ר 823 — כיתת ותיקים", en: "TaBaR 823: seniors classroom" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_11", meeting: "oct8",
+      id: "vo8_11", meeting: "oct8", item: 12,
       title: { he: "תב״ר 875 — שביל הגבורה", en: "TaBaR 875: Heroism Trail" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vo8_12", meeting: "oct8",
+      id: "vo8_12", meeting: "oct8", item: 5,
       title: { he: "תב״ר 902 — הלוואת נופי כרמים", en: "TaBaR 902: Nofei Kramim loan" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "dana-spiegel": "for", "menachem-spitz": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vn5_1", meeting: "nov5",
+      id: "vn5_1", meeting: "nov5", item: 3,
       title: { he: "אישור פרוטוקול ישיבת 8.10.2024", en: "Approval of the Oct 8, 2024 protocol" },
       result: { he: "עבר; אבי חדידה לא השתתף (נעדר מישיבת 8.10)", en: "Passed; Avi Hadida not voting (was absent from the Oct 8 meeting)" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "not_voting", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vn5_2", meeting: "nov5",
+      id: "vn5_2", meeting: "nov5", item: 4,
       title: { he: "תב״ר חמ״לי צח״ש", en: "TaBaR: emergency command posts" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vn5_3", meeting: "nov5",
+      id: "vn5_3", meeting: "nov5", item: 4,
       title: { he: "תב״ר 905 — מערכת תצפית ניידת", en: "TaBaR 905: mobile observation post" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vn5_4", meeting: "nov5",
+      id: "vn5_4", meeting: "nov5", item: 4,
       title: { he: "תב״ר 906 — גרור סולר", en: "TaBaR 906: diesel trailer" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vn5_5", meeting: "nov5",
+      id: "vn5_5", meeting: "nov5", item: 4,
       title: { he: "תב״ר 907 — ציוד לצח״י אפרת", en: "TaBaR 907: Efrat rescue equipment" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vn5_6", meeting: "nov5",
+      id: "vn5_6", meeting: "nov5", item: 4,
       title: { he: "תב״ר 908 — רפורמה ברישוי עסקים", en: "TaBaR 908: business-licensing reform" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vn5_7", meeting: "nov5",
+      id: "vn5_7", meeting: "nov5", item: 7,
       title: { he: "מינוי אריאלה פרי ליו״ר ועדת הנחות", en: "Appoint Ariella Perry chair of the discounts committee" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "hanani-feigin": "for", "avi-hadida": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "talia-marcus": "for" }
     },
     {
-      id: "vj3_1", meeting: "jun3",
+      id: "vj3_1", meeting: "jun3", item: 1,
       title: { he: "אישור פרוטוקול ישיבת 7.5.2024", en: "Approval of the May 7, 2024 protocol" },
       result: { he: "עבר", en: "Passed" },
       note: { he: "עודד רביבי ואורית סמואלס הגיעו לאחר ההצבעה.", en: "Oded Ravivi and Orit Samuels arrived after the vote." },
@@ -3243,7 +3244,7 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avital-cohen": "for", "ariella-perry": "for", "oded-ravivi": "not_voting", "orit-samuels": "not_voting" }
     },
     {
-      id: "vj25app_1", meeting: "jun25app",
+      id: "vj25app_1", meeting: "jun25app", item: 1,
       title: { he: "קביעת יו״ר לוועדות השונות", en: "Appoint chairs of the various committees" },
       result: { he: "עבר (6 בעד, 2 נגד, נמנע 1)", en: "Passed (6 for, 2 against, 1 abstain)" },
       note: { he: "עודד רביבי ושלמה בן צבי נגד; תמר עמר נמנעה.", en: "Oded Ravivi and Shlomo Ben Tzvi against; Tamar Amar abstained." },
@@ -3251,7 +3252,7 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "against", "oded-ravivi": "against", "tamar-amar": "abstain" }
     },
     {
-      id: "vj25app_2", meeting: "jun25app",
+      id: "vj25app_2", meeting: "jun25app", item: 2,
       title: { he: "מינוי חברי דירקטוריון לחכ״ל ולמתנ״ס", en: "Appoint board directors (CHC & community center)" },
       result: { he: "עבר", en: "Passed" },
       note: { he: "עודד רביבי נגד; תמר עמר נמנעה.", en: "Oded Ravivi against; Tamar Amar abstained." },
@@ -3259,7 +3260,7 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "against", "tamar-amar": "abstain" }
     },
     {
-      id: "vj25app_3", meeting: "jun25app",
+      id: "vj25app_3", meeting: "jun25app", item: 3,
       title: { he: "מינוי יו״ר ועדת רפואה (יהונתן מרקוס)", en: "Appoint medical-committee chair (Yonatan Marcus)" },
       result: { he: "עבר", en: "Passed" },
       note: { he: "עודד רביבי נגד; שלמה בן צבי ותמר עמר נמנעו.", en: "Oded Ravivi against; Shlomo Ben Tzvi and Tamar Amar abstained." },
@@ -3267,7 +3268,7 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "abstain", "oded-ravivi": "against", "tamar-amar": "abstain" }
     },
     {
-      id: "vj25app_4", meeting: "jun25app",
+      id: "vj25app_4", meeting: "jun25app", item: 4,
       title: { he: "מינוי סגן וממלא מקום ראש המועצה (צורי דותן)", en: "Appoint deputy/acting mayor (Tzuri Dotan)" },
       result: { he: "עבר (5 בעד, 3 נגד)", en: "Passed (5 for, 3 against)" },
       note: { he: "עודד רביבי, תמר עמר ושלמה בן צבי נגד.", en: "Oded Ravivi, Tamar Amar and Shlomo Ben Tzvi against." },
@@ -3275,7 +3276,7 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "not_voting", "hanani-feigin": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "against", "oded-ravivi": "against", "tamar-amar": "against" }
     },
     {
-      id: "vj25arn_1", meeting: "jun25arn",
+      id: "vj25arn_1", meeting: "jun25arn", item: 1,
       title: { he: "תוספת חריגה לארנונת מגורים ועסקים", en: "Exceptional surcharge on residential & business property tax" },
       result: { he: "עבר (6 בעד, 3 נגד, נמנע 1)", en: "Passed (6 for, 3 against, 1 abstain)" },
       note: { he: "שלמה בן צבי, אבי חדידה ועודד רביבי נגד; תמר עמר נמנעה.", en: "Shlomo Ben Tzvi, Avi Hadida and Oded Ravivi against; Tamar Amar abstained." },
@@ -3283,7 +3284,7 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "against", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "against", "oded-ravivi": "against", "tamar-amar": "abstain" }
     },
     {
-      id: "vj25bud_1", meeting: "jun25bud",
+      id: "vj25bud_1", meeting: "jun25bud", item: 1,
       title: { he: "אישור תקציב 2024", en: "Approval of the 2024 budget" },
       result: { he: "עבר (6 בעד, 4 נגד)", en: "Passed (6 for, 4 against)" },
       note: { he: "עודד רביבי, תמר עמר, אבי חדידה ושלמה בן צבי נגד.", en: "Oded Ravivi, Tamar Amar, Avi Hadida and Shlomo Ben Tzvi against." },
@@ -3291,37 +3292,37 @@ const COUNCIL_DATA = {
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "against", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "against", "oded-ravivi": "against", "tamar-amar": "against" }
     },
     {
-      id: "va15_1", meeting: "apr15",
+      id: "va15_1", meeting: "apr15", item: 2,
       title: { he: "אישור פרוטוקול ישיבת 4.12.2023", en: "Approval of the Dec 4, 2023 protocol" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for", "menachem-spitz": "absent" }
     },
     {
-      id: "va15_2", meeting: "apr15",
+      id: "va15_2", meeting: "apr15", item: 3,
       title: { he: "אישור פרוטוקול ישיבת 1.1.2024", en: "Approval of the Jan 1, 2024 protocol" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for", "menachem-spitz": "absent" }
     },
     {
-      id: "va15_3", meeting: "apr15",
+      id: "va15_3", meeting: "apr15", item: 4,
       title: { he: "אישור דובי שפלר כנציג לאשכול יו״ש", en: "Approve Dovi Shefler as rep to the J&S cluster" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for", "menachem-spitz": "absent" }
     },
     {
-      id: "va15_4", meeting: "apr15",
+      id: "va15_4", meeting: "apr15", item: 5,
       title: { he: "אישור תאריכי ישיבות מועצה 2024", en: "Approve the 2024 council-meeting schedule" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for", "menachem-spitz": "absent" }
     },
     {
-      id: "va15_5", meeting: "apr15",
+      id: "va15_5", meeting: "apr15", item: 6,
       title: { he: "חוקי עזר — אגרה והיטל ביוב", en: "By-laws: sewage fee and levy" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for", "menachem-spitz": "absent" }
     },
     {
-      id: "va15_6", meeting: "apr15",
+      id: "va15_6", meeting: "apr15", item: 7,
       title: { he: "תב״רים", en: "Capital budgets (TaBaRs)" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "avi-hadida": "for", "avital-cohen": "for", "ariella-perry": "for", "yishai-fleisher": "for", "shlomo-bentzvi": "for", "oded-ravivi": "for", "tamar-amar": "for", "menachem-spitz": "absent" }
@@ -3329,67 +3330,67 @@ const COUNCIL_DATA = {
 
     /* ===== Dec 3, 2024 meeting ===== */
     {
-      id: "vd3_1", meeting: "dec3",
+      id: "vd3_1", meeting: "dec3", item: 4,
       title: { he: "מינוי יו\"רים וחברי הוועדות", en: "Appointment of committee chairs and members" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_2", meeting: "dec3",
+      id: "vd3_2", meeting: "dec3", item: 4,
       title: { he: "אישור הרכב ועדת ההנהלה", en: "Approval of the executive committee composition" },
       result: { he: "עבר ברוב קולות; נגד: אביטל כהן", en: "Passed by majority; against: Avital Cohen" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "against", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_3", meeting: "dec3",
+      id: "vd3_3", meeting: "dec3", item: 5,
       title: { he: "מינוי חברי המועצה הדתית", en: "Appointment of Religious Council members" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_4", meeting: "dec3",
+      id: "vd3_4", meeting: "dec3", item: 6,
       title: { he: "מינוי חברי ועדת החינוך", en: "Appointment of education committee members" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_5", meeting: "dec3",
+      id: "vd3_5", meeting: "dec3", item: 7,
       title: { he: "אישור פרוטוקול ישיבת המליאה 15.04.2024", en: "Approval of the 15-04-24 plenum protocol" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_6", meeting: "dec3",
+      id: "vd3_6", meeting: "dec3", item: 8,
       title: { he: "אישור פרוטוקול ישיבת המליאה 05.11.2024", en: "Approval of the 05-11-24 plenum protocol" },
       result: { he: "עבר ברוב קולות; נגד: חנני פייגין, צורי דותן, אביטל כהן", en: "Passed by majority; against: Hanani Feigin, Tzuri Dotan, Avital Cohen" }, controversy: 2,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "against", "hanani-feigin": "against", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "against", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_7", meeting: "dec3",
+      id: "vd3_7", meeting: "dec3", item: 9,
       title: { he: "הארכת תוקף חוקי עזר אגרת ביוב והיטל ביוב עד 30.06.2025", en: "Extension of sewage fee & levy by-laws to 30-06-25" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_8", meeting: "dec3",
+      id: "vd3_8", meeting: "dec3", item: 10,
       title: { he: "החלפת מורשה חתימה — בית ספר חטיבה צעירה", en: "Change of signatory: young-division school" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_9", meeting: "dec3",
+      id: "vd3_9", meeting: "dec3", item: 11,
       title: { he: "תב\"ר 909 — שיקום חמ\"לי צח\"ש אפרת", en: "TaBaR 909: Efrat emergency-squad command-post renewal" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_10", meeting: "dec3",
+      id: "vd3_10", meeting: "dec3", item: 11,
       title: { he: "תב\"ר 910 — פיתוח יחידות צעירים", en: "TaBaR 910: young-adult units development" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
     },
     {
-      id: "vd3_11", meeting: "dec3",
+      id: "vd3_11", meeting: "dec3", item: 12,
       title: { he: "אישור נתן ירון כחבר ועדת התנועה", en: "Approve Natan Yaron as traffic-committee member" },
       result: { he: "עבר ברוב קולות; נגד: צורי דותן", en: "Passed by majority; against: Tzuri Dotan" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "against", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "absent", "shlomo-bentzvi": "absent", "yishai-fleisher": "absent" }
@@ -3397,7 +3398,7 @@ const COUNCIL_DATA = {
 
     /* ===== Dec 23, 2024 special budget meeting ===== */
     {
-      id: "vd23_1", meeting: "dec23",
+      id: "vd23_1", meeting: "dec23", item: 1,
       title: { he: "אישור תקציב המועצה לשנת 2025 — 138.66 מיליון ש\"ח (תקן 233.45 משרות)", en: "Approval of the 2025 budget: ₪138.66M (233.45 staff positions)" },
       result: { he: "עבר (8 בעד, 2 נגד); נגד: אבי חדידה ושלמה בן צבי; ישי פליישר (בזום) לא השתתף בהצבעה", en: "Passed (8 for, 2 against); against: Avi Hadida and Shlomo Ben Tzvi; Yishai Fleisher (on Zoom) did not vote" }, controversy: 3,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "hanani-feigin": "for", "ariella-perry": "for", "talia-marcus": "for", "menachem-spitz": "for", "dana-spiegel": "for", "avital-cohen": "for", "avi-hadida": "against", "shlomo-bentzvi": "against", "yishai-fleisher": "not_voting" }
@@ -3405,80 +3406,80 @@ const COUNCIL_DATA = {
 
     /* ===== Jan 7, 2025 meeting ===== */
     {
-      id: "vj7_1", meeting: "jan7",
+      id: "vj7_1", meeting: "jan7", item: 4,
       title: { he: "אישור פרוטוקול ישיבת מליאה 3.12", en: "Approval of the 03-12-24 plenum protocol" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "for", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_2", meeting: "jan7",
+      id: "vj7_2", meeting: "jan7", item: 8,
       title: { he: "המשך העסקת מנהל אגף החינוך עד אוגוסט 2025", en: "Continued employment of the education-department head to Aug 2025" },
       result: { he: "עבר ברוב קולות; נגד: אביטל כהן", en: "Passed by majority; against: Avital Cohen" }, controversy: 1,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "against", "yishai-fleisher": "for", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_3", meeting: "jan7",
+      id: "vj7_3", meeting: "jan7", item: 6,
       title: { he: "צירוף דנה שפיגל לוועדת מכרזים", en: "Adding Dana Spiegel to the tenders committee" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "for", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_4", meeting: "jan7",
+      id: "vj7_4", meeting: "jan7", item: 6,
       title: { he: "מינוי חברים לוועדת כספים", en: "Appointment of finance-committee members" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "for", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_5", meeting: "jan7",
+      id: "vj7_5", meeting: "jan7", item: 5,
       title: { he: "דחיית ישיבת המועצה של אפריל מ-1.4 ל-8.4", en: "Moving the April council meeting from Apr 1 to Apr 8" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "for", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_6", meeting: "jan7",
+      id: "vj7_6", meeting: "jan7", item: 10,
       title: { he: "תב\"ר 911 — תוכנית המראה ארגונית (250 אלף ש\"ח, משרד הפנים)", en: "TaBaR 911: organizational take-off program (₪250K, Interior Ministry)" },
       result: { he: "פה אחד; ישי פליישר עזב לפני ההצבעות", en: "Unanimous; Yishai Fleisher left before the votes" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_7", meeting: "jan7",
-      title: { he: "תב\"ר 912", en: "TaBaR 912" },
+      id: "vj7_7", meeting: "jan7", item: 10,
+      title: { he: "תב\"ר 912 — מצלמות ביטחון חיצוניות (150 אלף ש\"ח, משרד הביטחון)", en: "TaBaR 912: external security cameras (₪150K, Defence Ministry)" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_8", meeting: "jan7",
-      title: { he: "תב\"ר 913", en: "TaBaR 913" },
+      id: "vj7_8", meeting: "jan7", item: 10,
+      title: { he: "תב\"ר 913 — מצלמות ביטחון חיצוניות", en: "TaBaR 913: external security cameras" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_9", meeting: "jan7",
-      title: { he: "תב\"ר 914", en: "TaBaR 914" },
+      id: "vj7_9", meeting: "jan7", item: 10,
+      title: { he: "תב\"ר 914 — מצלמות ביטחון חיצוניות", en: "TaBaR 914: external security cameras" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_10", meeting: "jan7",
+      id: "vj7_10", meeting: "jan7", item: 10,
       title: { he: "תב\"ר 915 — מערכת מצלמות למורדות התאנה", en: "TaBaR 915: camera system for Mordot HaTe'ena" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_11", meeting: "jan7",
-      title: { he: "תב\"ר 916", en: "TaBaR 916" },
+      id: "vj7_11", meeting: "jan7", item: 10,
+      title: { he: "תב\"ר 916 — הכיכר בכניסה לאפרת", en: "TaBaR 916: roundabout at the entrance to Efrat" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
-      id: "vj7_12", meeting: "jan7",
+      id: "vj7_12", meeting: "jan7", item: 10,
       title: { he: "תב\"ר 917 — שיפור מוכנות לחירום (71 אלף ש\"ח, משרד הפנים)", en: "TaBaR 917: emergency-readiness upgrade (₪71K, Interior Ministry)" },
       result: { he: "פה אחד", en: "Unanimous" }, controversy: 0,
       positions: { "dovi-shefler": "for", "tzuri-dotan": "for", "dana-spiegel": "for", "avital-cohen": "for", "yishai-fleisher": "not_voting", "talia-marcus": "for", "menachem-spitz": "for", "ariella-perry": "for", "hanani-feigin": "absent", "avi-hadida": "absent", "shlomo-bentzvi": "absent" }
     },
     {
       id: "voc6a",
-      meeting: "oct6",
+      meeting: "oct6", item: 2,
       title: { he: "אישור פרוטוקול ישיבת מועצה מן המניין 1.9.2026", en: "Approval of the 01/09/26 council protocol" },
       result: { he: "עבר ברוב קולות; טליה מרכוס לא השתתפה בהצבעה (לא נכחה בישיבת ספטמבר)", en: "Passed by majority; Talia Marcus did not vote (she was not present at the September meeting)" },
       controversy: 1,
@@ -3486,7 +3487,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6b",
-      meeting: "oct6",
+      meeting: "oct6", item: 6,
       title: { he: "צירוף נציגי הורי ילדי צמי\"ד לוועדות המועצה", en: "Adding special-needs parent representatives to council committees" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3494,7 +3495,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6c",
-      meeting: "oct6",
+      meeting: "oct6", item: 7,
       title: { he: "הוצאת מכתב בנושא הצבת מספרי בתים על הבניינים", en: "Issuing a letter on placing house numbers on buildings" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3502,7 +3503,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6d",
-      meeting: "oct6",
+      meeting: "oct6", item: 8,
       title: { he: "תב\"ר 950 - שיפור המוכנות לחירום 2026 (₪59 אלף)", en: "TaBaR 950: emergency readiness 2026 (₪59K)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3510,7 +3511,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6e",
-      meeting: "oct6",
+      meeting: "oct6", item: 8,
       title: { he: "תב\"ר 951 - מעלון הנגשה בעשה חיל (₪112,100)", en: "TaBaR 951: accessibility stair-lift at Ose Chayil (₪112,100)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3518,7 +3519,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6f",
-      meeting: "oct6",
+      meeting: "oct6", item: 8,
       title: { he: "תב\"ר 857 - תכנון צומת רחל אימנו (מוקטן ל-₪40 אלף)", en: "TaBaR 857: Rachel Imenu junction planning (reduced to ₪40K)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3526,7 +3527,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6g",
-      meeting: "oct6",
+      meeting: "oct6", item: 8,
       title: { he: "תב\"ר 875 - שיפוץ אנדרטת שביל הגבורה (₪164,640)", en: "TaBaR 875: Heroism Path monument refurbishment (₪164,640)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3534,7 +3535,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6h",
-      meeting: "oct6",
+      meeting: "oct6", item: 8,
       title: { he: "תב\"ר 884 - תשתיות למטה הנוער (₪25 אלף מוחזרים לקרן)", en: "TaBaR 884: youth-headquarters infrastructure (₪25K returned to the fund)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3542,7 +3543,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "voc6i",
-      meeting: "oct6",
+      meeting: "oct6", item: 8,
       title: { he: "תב\"ר 919 - קרנות ביוב (₪1,311,000 משרד השיכון + ₪1 מיליון מקרן הביוב)", en: "TaBaR 919: sewage funds (₪1,311,000 Housing Ministry + ₪1M from the sewage fund)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3550,7 +3551,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1a",
-      meeting: "sep1",
+      meeting: "sep1", item: 2,
       title: { he: "אישור פרוטוקול 7.7.2026", en: "Approval of the 07/07/26 protocol" },
       result: { he: "עבר ברוב קולות; נמנע: אבי חדידה (לא הספיק לקרוא); דנה שפיגל אינה מופיעה ברשימת המצביעים", en: "Passed by majority; abstained: Avi Hadida (had not managed to read it); Dana Spiegel is not listed among the voters" },
       controversy: 1,
@@ -3558,7 +3559,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1b",
-      meeting: "sep1",
+      meeting: "sep1", item: 4,
       title: { he: "הקמת ועדה לטיפול בחוות עיטם ובמכינת נטע שורק בתמר", en: "Set up a committee on Eitam Farm and the Neta Sorek academy site in Tamar" },
       result: { he: "עבר ברוב קולות; נגד: ישי פליישר, אביטל כהן", en: "Passed by majority; against: Yishai Fleisher, Avital Cohen" },
       controversy: 3,
@@ -3566,7 +3567,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1c",
-      meeting: "sep1",
+      meeting: "sep1", item: 5,
       title: { he: "מינוי קרן אבלו לוועדת החינוך", en: "Appoint Keren Avlo to the education committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3574,7 +3575,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1d",
-      meeting: "sep1",
+      meeting: "sep1", item: 6,
       title: { he: "צירוף משה זרצקי לוועדת צעירים", en: "Add Moshe Zaretsky to the young-adults committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3582,7 +3583,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1e",
-      meeting: "sep1",
+      meeting: "sep1", item: 7,
       title: { he: "מינוי אריאלה פרי ליו\"ר ועדת הרווחה", en: "Appoint Ariella Perry chair of the welfare committee" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3590,7 +3591,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1f",
-      meeting: "sep1",
+      meeting: "sep1", item: 8,
       title: { he: "לקיחת אשראי של עד 17 מיליון ש\"ח להשלמה וסגירה של תב\"רים ולפיתוח", en: "Take credit of up to ₪17M to complete and close TaBaRs and for development" },
       result: { he: "עבר ברוב קולות; נגד: אביטל כהן; אבי חדידה יצא לפני ההצבעה", en: "Passed by majority; against: Avital Cohen; Avi Hadida left before the vote" },
       controversy: 3,
@@ -3598,7 +3599,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1g",
-      meeting: "sep1",
+      meeting: "sep1", item: 9,
       title: { he: "שינוי מורשה חתימה בבית ספר אלומים", en: "Change of signatory at the Alumim school" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3606,7 +3607,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1h",
-      meeting: "sep1",
+      meeting: "sep1", item: 10,
       title: { he: "המלצת ועדת השמות: רחוב קדם", en: "Names committee recommendation: Kedem Street" },
       result: { he: "עבר ברוב קולות (4 בעד, 3 נגד); נגד: אביטל כהן, ישי פליישר, צורי דותן; נמנע: חנני פייגין", en: "Passed by majority (4 for, 3 against); against: Avital Cohen, Yishai Fleisher, Tzuri Dotan; abstained: Hanani Feigin" },
       controversy: 3,
@@ -3614,7 +3615,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1i",
-      meeting: "sep1",
+      meeting: "sep1", item: 11,
       title: { he: "עדכון שכר: יהודית אפללו", en: "Salary update: Yehudit Aflalo" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3622,7 +3623,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1j",
-      meeting: "sep1",
+      meeting: "sep1", item: 11,
       title: { he: "עדכון שכר: אמיר בן גל", en: "Salary update: Amir Ben Gal" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3630,7 +3631,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1k",
-      meeting: "sep1",
+      meeting: "sep1", item: 11,
       title: { he: "עדכון שכר: אביטל ביטן (מינואר 2027)", en: "Salary update: Avital Bitan (from January 2027)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3638,7 +3639,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1l",
-      meeting: "sep1",
+      meeting: "sep1", item: 11,
       title: { he: "עדכון שכר: רחל אשר-הרוש", en: "Salary update: Rachel Asher-Harosh" },
       result: { he: "עבר ברוב קולות; נגד: חנני פייגין, צורי דותן; נמנעה: אריאלה פרי", en: "Passed by majority; against: Hanani Feigin, Tzuri Dotan; abstained: Ariella Perry" },
       controversy: 2,
@@ -3646,7 +3647,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1m",
-      meeting: "sep1",
+      meeting: "sep1", item: 12,
       title: { he: "תב\"ר 947: פרויקט אנרגיה ברשות (300 אלף ש\"ח)", en: "TaBaR 947: council energy project (₪300K)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3654,7 +3655,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1n",
-      meeting: "sep1",
+      meeting: "sep1", item: 12,
       title: { he: "תב\"ר 948: מכונה לאיסוף מכלי משקה", en: "TaBaR 948: drink-container collection machine" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3662,7 +3663,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1o",
-      meeting: "sep1",
+      meeting: "sep1", item: 12,
       title: { he: "תב\"ר 523: שיקום צנרת (אישור מחדש)", en: "TaBaR 523: pipe rehabilitation (re-approval)" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,
@@ -3670,7 +3671,7 @@ const COUNCIL_DATA = {
     },
     {
       id: "vse1p",
-      meeting: "sep1",
+      meeting: "sep1", item: 12,
       title: { he: "תב\"ר 949: רכב ביטחון לקרקעות", en: "TaBaR 949: security vehicle for council lands" },
       result: { he: "פה אחד", en: "Unanimous" },
       controversy: 1,

@@ -203,6 +203,9 @@ table.votes th, table.votes td {
 }
 table.votes th { background: #f3eee2; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.03em; color: var(--muted); font-weight: 600; }
 table.votes td.title { text-align: start; font-weight: 500; }
+table.votes tr[data-href] { cursor: pointer; }
+table.votes tr[data-href]:hover td.title { background: #f9f5ea; }
+table.votes tr[data-href]:hover td.title a { text-decoration: underline; }
 table.votes tr:last-child td { border-bottom: none; }
 
 /* Physical sides, not border-inline-start: the header names use a vertical writing mode, which turns "inline" sideways */
@@ -690,6 +693,13 @@ details.expand-item .item-body {
 }
 [lang="he"] details.expand-item .item-body { padding: 4px 38px 18px 18px; }
 details.expand-item .item-body p:first-child { margin-top: 12px; }
+details.expand-item { scroll-margin-top: 14px; }
+
+/* The vote a visitor followed from the matrix or a member profile, shown above its summary */
+.linked-vote { margin: 14px 0; padding: 10px 14px; background: var(--accent-soft); border-inline-start: 4px solid var(--accent); border-radius: 4px; }
+.linked-vote .lv-label { font-size: 0.78rem; color: var(--muted); }
+.linked-vote .lv-title { font-weight: 700; }
+.linked-vote .lv-note { margin-top: 4px; font-size: 0.86rem; color: var(--muted); }
 
 .speaker-position {
   background: #fff;

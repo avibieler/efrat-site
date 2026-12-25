@@ -131,6 +131,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     const votesInMeeting = COUNCIL_DATA.votes.filter(v => v.meeting === meeting.id);
     const card = document.createElement('details');
     card.className = 'expand-item meeting-card';
+    card.id = 'meeting-' + meeting.id;
     card.style.cssText = 'background:#fff;border:1px solid var(--line);border-radius:8px;margin-bottom:16px;box-shadow:var(--shadow);overflow:hidden;';
     const speakerSummary = COUNCIL_DATA.members
       .map(m => ({ m, n: m.speaker_turns[meeting.id] || 0 }))
@@ -177,7 +178,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </h4>
         <div style="font-size:0.92rem;">
           ${meeting.agenda.map(a => `
-            <details class="expand-item">
+            <details class="expand-item" id="item-${meeting.id}-${a.num}">
               <summary>
                 <span class="item-num">${a.num}.</span>
                 <span class="item-title">
@@ -240,10 +241,36 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     list.appendChild(card);
   });
 
+  // meetings.html#vote-<id> (linked from the vote matrix and member profiles) opens the meeting
+  // and the agenda item that explains the vote, with the vote and its result on top.
+  function openLinkedVote() {
+    document.querySelectorAll('.linked-vote').forEach(el => el.remove());
+    const v = COUNCIL_DATA.votes.find(x => '#vote-' + x.id === location.hash);
+    const item = v && document.getElementById('item-' + v.meeting + '-' + v.item);
+    if (!item) return;
+    const lang = document.documentElement.lang === 'en' ? 'en' : 'he';
+    const t = (he, en) => `<span class="inline-toggle-lang ${lang}"><span data-lang="he">${he}</span><span data-lang="en">${en}</span></span>`;
+    const date = COUNCIL_DATA.meetings.find(m => m.id === v.meeting).date;
+    const box = document.createElement('div');
+    box.className = 'linked-vote';
+    box.innerHTML = `
+      <div class="lv-label">${t('ההצבעה שבחרתם · ' + EfratSite.fmtDateFull(date, 'he'), 'The vote you selected · ' + EfratSite.fmtDateFull(date, 'en'))}</div>
+      <div class="lv-title">${t(v.title.he, v.title.en)}</div>
+      <div>${t('תוצאה: ' + v.result.he, 'Result: ' + v.result.en)}</div>
+      ${v.note ? `<div class="lv-note">${t(v.note.he, v.note.en)}</div>` : ''}`;
+    item.querySelector('.item-body').prepend(box);
+    document.getElementById('meeting-' + v.meeting).open = true;
+    item.open = true;
+    item.scrollIntoView({ block: 'start' });
+  }
+
   const saved = (function(){ try { return localStorage.getItem('efrat-lang') || 'he'; } catch(e){ return 'he'; }})();
   document.querySelectorAll('.toggle-lang, .inline-toggle-lang').forEach(el => {
     el.classList.add(saved);
   });
+
+  openLinkedVote();
+  window.addEventListener('hashchange', openLinkedVote);
 })();
 </script>
 </body>

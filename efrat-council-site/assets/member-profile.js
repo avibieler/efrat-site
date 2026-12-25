@@ -165,7 +165,7 @@
         ${myVotes.map(({v, pos}) => `
           <tr>
             <td class="title">
-              <span class="inline-toggle-lang"><span data-lang="he">${v.title.he}</span><span data-lang="en">${v.title.en}</span></span>
+              <a href="../${EfratSite.voteUrl(v)}"><span class="inline-toggle-lang"><span data-lang="he">${v.title.he}</span><span data-lang="en">${v.title.en}</span></span></a>
             </td>
             <td class="cell-${pos || 'absent'}">
               <span class="inline-toggle-lang">
