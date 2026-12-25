@@ -88,6 +88,22 @@
     },
     // Opens the meetings page at the agenda item that explains this vote (v.item)
     voteUrl(v) { return 'meetings.html#vote-' + v.id; },
+    // The address to share. Each vote has its own small page (built by tools/share-pages/build.js),
+    // because a link preview can only show the tags of the page it points to.
+    shareUrl(v, lang) { return 'https://www.hareiefrat.com/v/' + (lang === 'en' ? 'en/' : '') + v.id + '.html'; },
+    // WhatsApp + Facebook links for a vote, one pair per language. iconsOnly drops the labels.
+    shareLinks(v, iconsOnly) {
+      const iso = COUNCIL_DATA.meetings.find(m => m.id === v.meeting).date;
+      const pair = lang => {
+        const he = lang === 'he', url = this.shareUrl(v, lang);
+        const text = [he ? 'איך הצביעה מועצת אפרת?' : 'How did Efrat’s council vote?', '*' + v.title[lang] + '*',
+          this.fmtDateFull(iso, lang) + ' · ' + v.result[lang], v.note ? v.note[lang] : '', url].filter(Boolean).join('\n');
+        const a = (cls, href, name, tip) => '<a class="share-link ' + cls + '" target="_blank" rel="noopener" title="' + tip + '" aria-label="' + tip + '" href="' + href + '">' + (iconsOnly ? '' : name) + '</a>';
+        return a('share-wa', 'https://wa.me/?text=' + encodeURIComponent(text), he ? 'וואטסאפ' : 'WhatsApp', he ? 'שיתוף בוואטסאפ' : 'Share on WhatsApp') +
+          a('share-fb', 'https://www.facebook.com/sharer/sharer.php?u=' + encodeURIComponent(url), he ? 'פייסבוק' : 'Facebook', he ? 'שיתוף בפייסבוק' : 'Share on Facebook');
+      };
+      return '<span class="share-links' + (iconsOnly ? ' icons' : '') + ' inline-toggle-lang"><span data-lang="he">' + (iconsOnly ? '' : '<span class="share-label">שיתוף:</span>') + pair('he') + '</span><span data-lang="en">' + (iconsOnly ? '' : '<span class="share-label">Share:</span>') + pair('en') + '</span></span>';
+    },
     cellClass(pos) { return 'cell-' + (pos || 'absent'); },
     posLabel(pos, lang) {
       const m = {

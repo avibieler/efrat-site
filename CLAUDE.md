@@ -36,6 +36,8 @@ efrat-council-site/
     supply-data.js   supply-chart.js      WhatsApp listings
     population-data.js population-chart.js
     outage-data.js   outage-calendar.js
+  v/<vote id>.html  v/en/<vote id>.html   one page per vote, so a shared link gets its
+                          own preview; generated, don't edit by hand (see below)
   meetings - reference/   the source protocol PDFs
 ```
 
@@ -133,6 +135,7 @@ Then parse `data.js` and assert:
 - no topic pointing at a non-existent meeting or member
 - no `<`, `>` or `&` in text that gets interpolated into `innerHTML`
 - every `.html` ends with `</html>`; no null bytes anywhere
+- `node tools/share-pages/build.js --check` reports nothing out of date
 
 A render check is worth it for anything touching the templates: rebuild the
 innerHTML string the page builds, confirm tags balance and no text was lost.
@@ -171,7 +174,9 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
    then re-render `efrat-council-site/assets/og-wrapped-2026.png` with headless Edge
    (`msedge --headless=new --user-data-dir=<temp dir> --window-size=1200,630
    --force-device-scale-factor=1 --virtual-time-budget=8000 --screenshot=<png> <html>`).
-8. Recompute `topic_words` (`python tools/topic-words/topic_words.py`, after
+8. Rebuild the share pages: `node tools/share-pages/build.js`. Run it after any change
+   to a vote's title, result or note too.
+9. Recompute `topic_words` (`python tools/topic-words/topic_words.py`, after
    mapping the new transcript in its `FILE2MTG`). Link a meeting to a topic
    only if it was actually discussed there: a passing mention inflates that
    topic's word count.
@@ -179,6 +184,16 @@ innerHTML string the page builds, confirm tags balance and no text was lost.
 Decisions read `פה אחד` / `Unanimous`, or
 `עבר ברוב קולות; נגד: X` / `Passed by majority; against: X`.
 Vote positions are `for | against | abstain | not_voting | absent`.
+
+### Share buttons
+
+`EfratSite.shareLinks(v)` in `app.js` makes the WhatsApp and Facebook links, in the
+vote box and the votes table on `meetings.html`. They point at `v/…`, not at
+`meetings.html#vote-…`: Facebook takes only an address, and builds its card from that
+page's tags, so a `#` link would give every vote the same card. The pages forward
+visitors with JavaScript, which preview crawlers don't run. All of them share one
+image, `assets/og-vote.png`, rendered from `tools/og-image/vote.html` the same way as
+the wrapped page's.
 
 ### Recomputing topic_words
 

@@ -199,6 +199,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
           <tr>
             <th style="text-align:start;"><span class="inline-toggle-lang"><span data-lang="he">נושא</span><span data-lang="en">Item</span></span></th>
             <th><span class="inline-toggle-lang"><span data-lang="he">תוצאה</span><span data-lang="en">Result</span></span></th>
+            <th><span class="inline-toggle-lang"><span data-lang="he">שיתוף</span><span data-lang="en">Share</span></span></th>
           </tr>
           ${votesInMeeting.map(v => `
             <tr>
@@ -211,6 +212,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
               <td>
                 <span class="inline-toggle-lang"><span data-lang="he">${v.result.he}</span><span data-lang="en">${v.result.en}</span></span>
               </td>
+              <td>${EfratSite.shareLinks(v, true)}</td>
             </tr>
           `).join('')}
         </table>
@@ -257,7 +259,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
       <div class="lv-label">${t('ההצבעה שבחרתם · ' + EfratSite.fmtDateFull(date, 'he'), 'The vote you selected · ' + EfratSite.fmtDateFull(date, 'en'))}</div>
       <div class="lv-title">${t(v.title.he, v.title.en)}</div>
       <div>${t('תוצאה: ' + v.result.he, 'Result: ' + v.result.en)}</div>
-      ${v.note ? `<div class="lv-note">${t(v.note.he, v.note.en)}</div>` : ''}`;
+      ${v.note ? `<div class="lv-note">${t(v.note.he, v.note.en)}</div>` : ''}
+      <div class="lv-share">${EfratSite.shareLinks(v)}</div>`;
+    box.querySelector('.share-links').classList.add(lang);
     item.querySelector('.item-body').prepend(box);
     document.getElementById('meeting-' + v.meeting).open = true;
     item.open = true;
